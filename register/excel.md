@@ -1,6 +1,6 @@
 # Excel
 
-Last updated: 2026-11-26
+Last updated: 2026-11-29
 
 ## Current features
 
@@ -46,12 +46,26 @@ End users can edit and transform workbooks on iPhone with natural-language reque
 
 With Edit with Copilot in Excel, users can ask questions of governed Power BI semantic models through Fabric IQ. Copilot can create live PivotTables connected to Fabric, so the numbers come from the organization's shared model instead of copied data.
 
+### Grouped Copilot cards in Show Changes
+- **Status:** Preview
+- **Last change:** 2026-11-29, rolling out to Insiders on Excel for Windows
+- **More info:** [What's New in Excel (November 2026)](https://techcommunity.microsoft.com/blog/excelblog/whats-new-in-excel-november-2026/4573867)
+
+The Show Changes pane groups the edits Copilot made in a workbook into summary cards. End users can see at a glance what Copilot changed before they continue. Available to Insiders on Excel for Windows.
+
 ### Navigate to workbook changes from Copilot chat
 - **Status:** Rolling out
 - **Last change:** 2026-11-05, 2026-11-04, chat responses link to changed sheets, tables and ranges
 - **More info:** [Microsoft 365 Copilot release notes](https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes)
 
 Copilot chat responses in Excel now include clickable links that take you to the new or changed sheets, tables, ranges and objects in the workbook. It helps end users check what Copilot changed. Available on Windows, Web and Mac.
+
+### PivotTable grouping with Copilot
+- **Status:** Preview
+- **Last change:** 2026-11-29, rolling out to Insiders on Excel for Windows, Mac and web
+- **More info:** [What's New in Excel (November 2026)](https://techcommunity.microsoft.com/blog/excelblog/whats-new-in-excel-november-2026/4573867)
+
+End users can ask Copilot in Excel to group PivotTable data by dates, numeric ranges or custom groups, for example to roll daily sales up into months. The source data does not change. Available to Insiders on Excel for Windows, Mac and web.
 
 ## Retired / replaced
 

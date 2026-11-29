@@ -1,6 +1,6 @@
 # Dataverse
 
-Last updated: 2026-11-26
+Last updated: 2026-11-29
 
 ## Current features
 
@@ -38,6 +38,13 @@ Admins review Dataverse storage in the Power Platform admin center under Manage,
 - **More info:** [Filter-based security in Microsoft Dataverse (preview)](https://learn.microsoft.com/en-us/power-platform/admin/filter-based-security)
 
 Admins grant row-level access based on record data, such as a territory or city, instead of ownership. FetchXML record filters linked to a table create filter privileges that are assigned through security roles. A new Filtered ownership type uses only these filters, and on user, team or organization owned tables they add access on top of the existing model. A simplified experience in the Power Platform maker portal will let admins and makers create and manage the filters.
+
+### Link to Microsoft Fabric
+- **Status:** GA
+- **Last change:** 2026-11-24, cross-region links generally available; Update connection rolling out to all regions by end of November 2026
+- **More info:** [Configure your environment and link to Microsoft Fabric](https://learn.microsoft.com/en-us/power-apps/maker/data-platform/fabric-link-to-data-platform)
+
+Makers and admins link a Dataverse environment to Microsoft Fabric so Dataverse data is available in OneLake for analytics without copying it with separate pipelines. The Fabric capacity and workspace can be in a different region or Azure geography than the environment. The connection of an existing link can be changed with Update connection, without unlinking and recreating it; Microsoft recommends workspace identity.
 
 ### Power Platform dataflows in Dataverse for Teams
 - **Status:** Retiring

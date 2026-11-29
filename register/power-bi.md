@@ -1,6 +1,6 @@
 # Power BI
 
-Last updated: 2026-11-24
+Last updated: 2026-11-29
 
 ## Current features
 
@@ -157,6 +157,13 @@ The standalone Copilot experience in Power BI on the web, in Teams and in Power 
 - **More info:** [See What's New in the November 2026 Power BI Update](https://learn.microsoft.com/en-us/power-bi/fundamentals/whats-new)
 
 Report creators save visual formatting as reusable style presets, make a preset the default and distribute presets through report themes. Manual style overrides can be reset without removing conditional formatting or actions.
+
+### Workspace outbound access protection for semantic models and reports
+- **Status:** GA
+- **Last change:** 2026-11-24, generally available for semantic models and interactive reports
+- **More info:** [Workspace outbound access protection for semantic models](https://learn.microsoft.com/en-us/fabric/security/workspace-outbound-access-protection-semantic-models)
+
+Workspace admins can turn on outbound access protection so semantic models only connect to data sources allowed by data connection rules. Interactive reports can query semantic models in other workspaces only when the report workspace has an exception for that workspace. Paginated reports, dashboards and scorecards cannot be used in protected workspaces. Requires a Fabric capacity (F SKU).
 
 ## Retired / replaced
 
