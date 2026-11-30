@@ -1,6 +1,6 @@
 # Power Automate
 
-Last updated: 2026-11-25
+Last updated: 2026-11-30
 
 ## Current features
 
@@ -18,26 +18,12 @@ Shared desktop flows that use connector actions can run attended or unattended f
 
 Makers compare two versions of a desktop flow side by side, with color-coded added, changed and removed steps, variables and properties. Uses version snapshots stored in Dataverse.
 
-### Copilot in the designer for cloud and agent flows
-- **Status:** Retiring
-- **Last change:** 2026-11-14, retirement on 2026-11-30 announced
-- **More info:** [Important changes (deprecations) coming in Power Platform](https://learn.microsoft.com/en-us/power-platform/important-changes-coming)
-
-The Copilot pane in the flow designer lets makers build and edit cloud flows and agent flows by chatting, ask about a flow, get help with expressions and troubleshoot errors. From 30 November 2026 it can no longer be opened. Existing flows are not changed, and Microsoft points makers to the Power Automate plugin in an approved AI assistant such as GitHub Copilot.
-
 ### Delinea Secret Server credentials for desktop flows
 - **Status:** Roadmap
 - **Last change:** 2026-11-12, added to roadmap, planned for March 2027
 - **More info:** [Microsoft 365 Roadmap item 579974](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=579974)
 
 Power Automate will support Delinea Secret Server as an external credential provider for desktop flows. Organizations can use credentials kept in Delinea for machine sign-in and credential retrieval in attended and unattended runs.
-
-### Describe it to design it
-- **Status:** Retiring
-- **Last change:** 2026-11-11, retires on 2026-11-30
-- **More info:** [Important changes (deprecations) coming in Power Platform](https://learn.microsoft.com/en-us/power-platform/important-changes-coming)
-
-Describe it to design it lets makers create a cloud flow by describing in plain language what they want to automate. From 30 November 2026 makers can no longer create new flows this way. Existing flows are not deleted or moved, and makers can still use the visual designer and templates. Microsoft points to the Power Automate plugin in an approved AI assistant, such as GitHub Copilot, for creating flows from descriptions.
 
 ### Desktop flow libraries
 - **Status:** Roadmap
@@ -92,3 +78,5 @@ When a UI or web selector in a desktop flow no longer finds its element, Power A
 
 | Feature | Date | Successor | More info |
 |---|---|---|---|
+| Copilot in the designer for cloud and agent flows | 2026-11-30 | Power Automate plugin in an approved AI assistant such as GitHub Copilot | [Important changes (deprecations) coming in Power Platform](https://learn.microsoft.com/en-us/power-platform/important-changes-coming) |
+| Describe it to design it | 2026-11-30 | Power Automate plugin in an approved AI assistant such as GitHub Copilot | [Important changes (deprecations) coming in Power Platform](https://learn.microsoft.com/en-us/power-platform/important-changes-coming) |

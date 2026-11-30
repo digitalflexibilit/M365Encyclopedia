@@ -1,6 +1,6 @@
 # Power BI
 
-Last updated: 2026-11-29
+Last updated: 2026-11-30
 
 ## Current features
 
@@ -45,6 +45,13 @@ Report creators can set a solid fill for the plot area of bar, column, line, are
 - **More info:** [Surge protection](https://learn.microsoft.com/en-us/fabric/enterprise/surge-protection)
 
 Semantic models now report capacity unit usage continuously during long-running background operations instead of mostly at completion. Surge protection can then reject or delay work earlier. No settings change is needed. Used by capacity admins.
+
+### Data freshness and sensitivity labels in Teams link preview cards
+- **Status:** GA
+- **Last change:** 2026-11-23, listed in What's new in Power BI collaboration and integration for November 2026
+- **More info:** [What's new in Power BI collaboration and integration](https://learn.microsoft.com/en-us/power-bi/collaborate-share/office-integration/whats-new#november-2026)
+
+When someone pastes a link to a Power BI report, app, dashboard or workspace in a Teams chat or channel, the preview card now also shows when the data was last updated and the item's sensitivity label, when available. Chat participants can judge how current and how sensitive the content is before opening it. No setup is needed.
 
 ### Embed workspace apps in SharePoint Online
 - **Status:** GA

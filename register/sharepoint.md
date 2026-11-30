@@ -1,6 +1,6 @@
 # SharePoint
 
-Last updated: 2026-11-28
+Last updated: 2026-11-30
 
 ## Current features
 
@@ -66,6 +66,13 @@ Copilot can work with PDFs at page and section level, such as extracting section
 - **More info:** [Microsoft 365 Copilot release notes](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes)
 
 When a SharePoint document library or folder is attached to Microsoft 365 Copilot, or its URL is given, Copilot now uses the column metadata of that library. This makes answers about the documents more accurate. End users use it in Copilot on the web with a Microsoft 365 Copilot license.
+
+### Copilot UX components (SharePoint Framework)
+- **Status:** GA
+- **Last change:** 2026-11-24, components can now be packaged as plugins for Copilot Cowork and standard Copilot chat; mobile support (iOS, Android, Teams mobile) rolling out
+- **More info:** [Overview of Copilot UX components](https://learn.microsoft.com/en-us/sharepoint/dev/spfx/copilot/overview-copilot-apps)
+
+Developers use SharePoint Framework (SPFx) 1.24 or later to build interactive UI components that render inside Microsoft 365 Copilot, packaged with a declarative agent in a .sppkg file and hosted from the tenant's SharePoint App Catalog. Since 24 November 2026 components can also be packaged manually with skills as a plugin, so Copilot shows the right component based on the user's intent without opening a specific agent; admins deploy or block plugins under Agents > Tools in the Microsoft 365 admin center. Users need a Microsoft 365 Copilot license, and there are no consumption-based charges for the components themselves.
 
 ### Everyone except external users permissions report
 - **Status:** GA
@@ -157,6 +164,13 @@ The list agent creates a Microsoft List from a natural-language prompt and gener
 - **More info:** [SharePoint Tools for Work IQ](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/sharepoint-iq)
 
 Gives Copilot and agents more than 60 SharePoint operations, such as working with lists and libraries, organizing files, approvals, version history and knowledge bases. Developers and makers use them through the Work IQ MCP interface with the WorkIQ.Read or WorkIQ.Act permission, and admins must enable Work IQ. Users' own SharePoint permissions and tenant policies still apply. Usage is billed in Copilot Credits.
+
+### Single-page app model for SharePoint sites
+- **Status:** Roadmap
+- **Last change:** 2026-11-24, preview planned in SPFx 1.25 (December 2026 to January 2027), general availability planned in SPFx 1.26
+- **More info:** [SharePoint Framework roadmap](https://learn.microsoft.com/en-us/sharepoint/dev/spfx/roadmap)
+
+A new SharePoint Framework model in which an SPFx solution controls a site's full welcome page as a single-page application, instead of only a section of a SharePoint page. The site keeps its libraries, lists, permissions and other features. Intended for developers who build custom site experiences; Microsoft says the solutions can also be exposed in Teams and Copilot.
 
 ### Tenant-wide version trimming
 - **Status:** Preview
