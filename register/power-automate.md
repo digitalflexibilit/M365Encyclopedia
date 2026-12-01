@@ -1,8 +1,22 @@
 # Power Automate
 
-Last updated: 2026-11-30
+Last updated: 2026-12-01
 
 ## Current features
+
+### AI assisted authoring for desktop flows
+- **Status:** Roadmap
+- **Last change:** 2026-12-01, added to the Microsoft 365 Roadmap: preview January 2027, general availability April 2027
+- **More info:** [Microsoft 365 Roadmap item 581787](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=581787)
+
+An assistant in the desktop flow designer points out errors, design problems and rule violations in plain language and guides makers to fix them. Makers can also ask questions about a flow, get summaries and add or change steps by describing them. Every change is reviewed before it is applied.
+
+### AI assisted testing for desktop flows
+- **Status:** Roadmap
+- **Last change:** 2026-12-01, added to the Microsoft 365 Roadmap: preview January 2027, general availability May 2027
+- **More info:** [Microsoft 365 Roadmap item 581788](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=581788)
+
+Power Automate for desktop creates test cases for desktop flows automatically and updates them when the flow changes. Makers review the proposed tests before they are applied. Initially for environments in the United States region.
 
 ### Bring your own connection in cloud-triggered desktop flow runs
 - **Status:** Roadmap
@@ -17,6 +31,13 @@ Shared desktop flows that use connector actions can run attended or unattended f
 - **More info:** [Compare flow versions](https://learn.microsoft.com/en-us/power-platform/release-plan/2026wave1/power-automate/compare-versions)
 
 Makers compare two versions of a desktop flow side by side, with color-coded added, changed and removed steps, variables and properties. Uses version snapshots stored in Dataverse.
+
+### Computer vision for UI elements in desktop flows
+- **Status:** Roadmap
+- **Last change:** 2026-12-01, added to the Microsoft 365 Roadmap: preview January 2027, general availability March 2027
+- **More info:** [Microsoft 365 Roadmap item 581789](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=581789)
+
+Desktop flows can find buttons, fields and other screen elements by how they look, not only by the app's internal structure. Makers can automate screens that were hard to reach, such as remote desktop, virtual desktop, Citrix sessions and custom-drawn interfaces, in the usual desktop flow designer.
 
 ### Delinea Secret Server credentials for desktop flows
 - **Status:** Roadmap

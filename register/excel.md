@@ -1,15 +1,15 @@
 # Excel
 
-Last updated: 2026-11-29
+Last updated: 2026-12-01
 
 ## Current features
 
 ### Accounting skills in Copilot in Excel
-- **Status:** Preview
-- **Last change:** 2026-11-26, rolling out to the Frontier program in Excel and Cowork
+- **Status:** GA
+- **Last change:** 2026-12-01, Microsoft 365 Roadmap item 578864 marked as launched (general availability); 2026-11-26, rolling out to the Frontier program in Excel and Cowork
 - **More info:** [Use built-in skills and skills created by Microsoft with Copilot in Excel](https://support.microsoft.com/excel/copilot/copilot-in-excel-built-in-skills)
 
-Microsoft-built skills help finance users with period-end close, account reconciliation, journal entries, financial statements, audit and compliance support, tax preparation and budget and variance analysis. Users find them in the Accounting folder of the Manage plugins dialog. Copilot does not give professional accounting advice, so output must be checked. Available through the Frontier program.
+Microsoft-built skills help finance users with period-end close, account reconciliation, journal entries, financial statements, audit and compliance support, tax preparation and budget and variance analysis. Users find them in the Accounting folder of the Manage plugins dialog. Copilot does not give professional accounting advice, so output must be checked. Generally available in Excel and Cowork after a Frontier preview.
 
 ### Copilot in read-only workbooks
 - **Status:** Rolling out

@@ -1,6 +1,6 @@
 # Microsoft 365 Copilot
 
-Last updated: 2026-11-28
+Last updated: 2026-12-01
 
 ## Current features
 
@@ -88,6 +88,13 @@ The Regenerate action gives an alternative answer to the latest prompt, with Try
 
 A Microsoft Graph API that lets admins manage spending policies, configure service access and notifications, and read tenant and user level Copilot Credit consumption. It reports credits only, not prices or invoices.
 
+### Copilot Cowork in government clouds
+- **Status:** Rolling out
+- **Last change:** 2026-12-01, generally available in GCC since November 2026, GCC High planned for December 2026
+- **More info:** [Copilot Cowork is now generally available in GCC](https://techcommunity.microsoft.com/blog/publicsectorblog/copilot-cowork-is-now-generally-available-in-gcc-delegate-multi-step-work-inside/4574184)
+
+Copilot Cowork runs inside the GCC boundary for US government customers, using OpenAI models hosted in Azure Government; Anthropic models are not used there. Users need a Microsoft 365 Copilot license, with no separate Cowork license, and usage is billed through Copilot Credits. GCC High support follows.
+
 ### Copilot Managed Runtime
 - **Status:** GA
 - **Last change:** 2026-11-17, generally available, Fabric storage option in Frontier preview
@@ -132,10 +139,17 @@ The Copilot Dashboard and Viva Insights Advanced Analysis show new usage metrics
 
 ### Copilot Workspaces
 - **Status:** Rolling out
-- **Last change:** 2026-11-25, workspace suggestions, catch-up on changes and workspace memory added to the Microsoft 365 Roadmap (items 579889 and 580869): preview November 2026, general availability December 2026; 2026-11-17, Copilot Notebooks renamed to Copilot Workspaces, with team collaboration added; phased rollout started late October 2026
+- **Last change:** 2026-12-01, workspace suggestions, activity summaries and Work IQ workspace memory rolled out to the Frontier program, worldwide rollout planned for December 2026; 2026-11-25, workspace suggestions, catch-up on changes and workspace memory added to the Microsoft 365 Roadmap (items 579889 and 580869): preview November 2026, general availability December 2026; 2026-11-17, Copilot Notebooks renamed to Copilot Workspaces, with team collaboration added; phased rollout started late October 2026
 - **More info:** [Copilot Notebooks is now Copilot Workspaces](https://support.microsoft.com/en-us/microsoft-365-copilot/copilot-notebooks-to-copilot-workspaces)
 
 Workspaces are a shared place where a team collects files, pages and Copilot chats and works on them together with Copilot. Members can see who else is in the workspace, work across several documents at once and invite people from the Invite button. Personal work stays in Projects on the Home tab, and items can be moved from a project into a workspace to share them. Copilot will suggest relevant workspaces, show what changed and what is still open, and remember workspace details, preferences and recurring instructions across sessions. Existing notebooks convert automatically with their content and sharing, and no features are removed. Replaces Notebooks in Microsoft 365 Copilot.
+
+### Copy with sources setting
+- **Status:** Roadmap
+- **Last change:** 2026-12-01, added to the Microsoft 365 Roadmap, planned for December 2026
+- **More info:** [Microsoft 365 Roadmap item 581795](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=581795)
+
+A Copy with sources setting lets users choose whether citations are included when they copy a Copilot response. It is on by default, so copied text keeps its sources; users turn it off when they want clean text to paste elsewhere.
 
 ### Cowork and Chat in Home
 - **Status:** GA
@@ -164,6 +178,13 @@ Lets Cowork use the end user's local Microsoft Edge browser to complete web step
 - **More info:** [Customize Copilot Cowork](https://learn.microsoft.com/en-us/copilot/cowork/cowork-customize)
 
 The Plugins page in Copilot Cowork is the single place where end users browse, install and share plugins and skills, and create new skills through a guided conversation. It was called the Customize page when it launched with Cowork general availability in June 2026; only the name changed.
+
+### Cowork proactive task recommendations
+- **Status:** Preview
+- **Last change:** 2026-12-01, rolled out to the Frontier program in November 2026
+- **More info:** [What's New in Microsoft Copilot | November 2026](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--november-2026/4576395)
+
+Cowork uses Work IQ signals from email, meetings and Teams chats to suggest tasks worth delegating, such as preparing for a customer call or answering a thread that waits on the user. Suggestions appear below the composer and one click starts the task. Available to end users in the Frontier program.
 
 ### Cowork projects
 - **Status:** GA
@@ -200,6 +221,13 @@ Fabric IQ grounds Copilot Chat and Cowork in trusted business data, including Po
 
 Two new OpenAI models for Copilot. GPT-6.2 Sol is rolling out to eligible users in Copilot Chat, Copilot Cowork, Copilot Studio and Copilot in Word, Excel and PowerPoint. GPT-6.2 Astra is rolling out in Cowork and Copilot Studio, and Frontier users also get it in Copilot Chat and the Office apps. Admins manage model availability in the Microsoft 365 admin center.
 
+### HR Documents and Policies plugin
+- **Status:** GA
+- **Last change:** 2026-12-01, rolled out in November 2026
+- **More info:** [What's New in Microsoft Copilot | November 2026](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--november-2026/4576395)
+
+A plugin for Cowork and Word that gives HR teams source-grounded answers about their own documents, drafts from approved templates and reviews files against guidance. It flags conflicts between policies and checks whether a document is ready to be signed or published.
+
 ### HubSpot connector in Researcher
 - **Status:** Rolling out
 - **Last change:** 2026-11-05, 2026-11-04, Researcher can use the HubSpot connector
@@ -209,10 +237,17 @@ Researcher can add HubSpot data to its responses through the HubSpot connector. 
 
 ### Learning agent in Microsoft 365 Copilot
 - **Status:** Rolling out
-- **Last change:** 2026-11-25, personalized AI upskilling notifications in Teams added to the Microsoft 365 Roadmap (item 579905): preview November 2026, general availability December 2026; 2026-11-21, AI upskilling tab, AI Skills Navigator playlists, starter prompts, prompt coaching and admin AI policy (Frontier) announced 2026-11-17
+- **Last change:** 2026-12-01, admin-led Copilot onboarding announced: Frontier in December 2026, worldwide in January 2027; 2026-11-25, personalized AI upskilling notifications in Teams added to the Microsoft 365 Roadmap (item 579905): preview November 2026, general availability December 2026; 2026-11-21, AI upskilling tab, AI Skills Navigator playlists, starter prompts, prompt coaching and admin AI policy (Frontier) announced 2026-11-17
 - **More info:** [Overview of Learning agent](https://learn.microsoft.com/en-us/viva/learning/learning-agent-overview)
 
-An agent in Microsoft Copilot that gives employees personalized microlearning and structured learning paths, including Copilot upskilling tips, plans and assessments. An AI upskilling tab, AI Skills Navigator playlists and prompt coaching help users practice Copilot in their own work, personalized with Work IQ memory. The agent will also send Teams notifications with learning suggestions based on the user's role, Copilot adoption stage and usage. End users add it from the agent store, and admins deploy it in the Microsoft 365 admin center, assign training and, in Frontier, add their AI usage policy. A Microsoft Copilot license is needed, and Viva Learning Premium unlocks advanced features.
+An agent in Microsoft Copilot that gives employees personalized microlearning and structured learning paths, including Copilot upskilling tips, plans and assessments. An AI upskilling tab, AI Skills Navigator playlists and prompt coaching help users practice Copilot in their own work, personalized with Work IQ memory. The agent will also send Teams notifications with learning suggestions based on the user's role, Copilot adoption stage and usage. End users add it from the agent store, and admins deploy it in the Microsoft 365 admin center, assign training and, in Frontier, add their AI usage policy. A Microsoft Copilot license is needed, and Viva Learning Premium unlocks advanced features. Admins can also run guided Copilot onboarding with short, role-based activities on prompting, work scenarios and AI safety, tailored to each user's experience and license.
+
+### Microsoft 365 Insights Agent
+- **Status:** GA
+- **Last change:** 2026-12-01, rolled out in November 2026
+- **More info:** [Microsoft 365 Insights Agent overview](https://learn.microsoft.com/en-us/plugins/insights-agent-overview)
+
+An agent in Copilot Chat that answers plain-language questions about agent usage in the tenant, such as daily, weekly and monthly active users, retention, stickiness and growth, and compares two agents. Agent owners can also read ratings and verbatim feedback when an admin turns on Agent feedback sharing in the Microsoft 365 admin center. Included with a Microsoft 365 Copilot license; programmatic access through Work IQ uses Copilot Credits.
 
 ### Office in Copilot
 - **Status:** GA

@@ -1,6 +1,6 @@
 # Other Microsoft 365 apps
 
-Last updated: 2026-11-28
+Last updated: 2026-12-01
 
 ## Current features
 
@@ -38,6 +38,13 @@ Employees can discover and take part in Viva Engage communities from inside Team
 - **More info:** [Release Notes for Microsoft 365 Copilot](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes)
 
 Adds expanded Cowork adoption and impact metrics to the Copilot and Consumption dashboards in Viva Insights, with export and advanced-insights queries. Admins and analysts use it to see how Cowork is used.
+
+### Enhanced prompt categories in the Copilot Dashboard
+- **Status:** Roadmap
+- **Last change:** 2026-12-01, added to the Microsoft 365 Roadmap, planned for December 2026
+- **More info:** [Microsoft 365 Roadmap item 581736](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=581736)
+
+The Copilot Dashboard in Viva Insights classifies Copilot Chat prompts of licensed users into 13 categories and 41 subcategories, to show how people use Copilot Chat in their work. Admins and analysts use it to understand adoption. Replaces the four legacy prompt categories (Ask and find, Catch up, Draft and brainstorm, Other).
 
 ### Microsoft Classroom
 - **Status:** Roadmap

@@ -1,6 +1,6 @@
 # Admin and governance
 
-Last updated: 2026-11-27
+Last updated: 2026-12-01
 
 ## Current features
 
@@ -314,10 +314,10 @@ Microsoft Purview DLP policies can inspect supported network traffic through Azu
 
 ### Sensitivity label inheritance for Teams meeting artifacts
 - **Status:** Roadmap
-- **Last change:** 2026-11-25, added to the Microsoft 365 Roadmap, planned for December 2026
+- **Last change:** 2026-12-01, Teams Roadmap item 582254 added for worldwide, GCC, GCC High and DoD, planned for January 2027 on desktop and mobile; 2026-11-25, added to the Microsoft 365 Roadmap, planned for December 2026
 - **More info:** [Microsoft 365 Roadmap item 581739](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=581739)
 
-Teams meeting recordings, transcripts and Loop notes can be set to inherit the sensitivity label of the meeting automatically, so meeting content is protected without manual labeling.
+Teams meeting recordings, transcripts and Loop notes can be set to inherit the sensitivity label of the meeting automatically, so meeting content is protected without manual labeling. Copilot and agent answers based on transcripts then reflect the meeting's label. Admins turn it on in the sensitivity label policy.
 
 ### Shadow AI in the Microsoft 365 admin center
 - **Status:** Preview

@@ -1,6 +1,6 @@
 # SharePoint
 
-Last updated: 2026-11-30
+Last updated: 2026-12-01
 
 ## Current features
 
@@ -17,6 +17,13 @@ A heatmap for SharePoint admins that shows where agents access SharePoint and On
 - **More info:** [Monitor agent access to SharePoint and OneDrive](https://learn.microsoft.com/en-us/sharepoint/insights-on-agent-access)
 
 Shows SharePoint admins how agents, such as SharePoint agents, declarative agents and custom agents, read and search content across SharePoint and OneDrive, based on audit logs. Admins see the sites with the most agents and the top agents per site, and can apply Restricted access control or Restricted content discovery from the report. Found in the SharePoint admin center under Reports, Agent insights, or through PowerShell. Without SharePoint Advanced Management, admins must first enable data collection.
+
+### AI input widget and content preview in Copilot
+- **Status:** Rolling out
+- **Last change:** 2026-12-01, rolled out in November 2026
+- **More info:** [Microsoft 365 Roadmap item 574106](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=574106)
+
+Users of Copilot in SharePoint see saved and unsaved preview content beside the chat, and can fill in HTML forms that Copilot creates and send their answers back to the chat. It helps review and refine what Copilot builds before saving it.
 
 ### App Intelligence for SharePoint and OneDrive
 - **Status:** Roadmap
@@ -143,6 +150,13 @@ A setting that limits Agentic Users to sharing sites and content only with their
 - **More info:** [SharePoint Admin Agent overview](https://learn.microsoft.com/en-us/sharepoint/content-governance-agent)
 
 An AI agent for SharePoint admins that answers natural-language questions about the tenant, such as oversharing, storage, inactive sites and agent access, and suggests remediation steps. Admins open it in the Copilot app, in Teams or through Copilot in the SharePoint admin center. A Content Governance Hub on the Home tab of the SharePoint admin center brings its assessments, findings and tasks together, expected GA in December 2026. A Governance Hub for site owners, in public preview, shows owners their pending governance reviews. Needs SharePoint Advanced Management and the SharePoint Advanced Management Administrator role.
+
+### SharePoint context enhancements in Work IQ
+- **Status:** Preview
+- **Last change:** 2026-12-01, rolled out to public preview in November 2026
+- **More info:** [What's New in Microsoft Copilot | November 2026](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--november-2026/4576395)
+
+Custom agents get deeper understanding of SharePoint documents through Work IQ, including Markdown content, images and thumbnails, summaries and semantic lookup within files. Makers use it to give agents better context to complete tasks.
 
 ### SharePoint extra storage pay-as-you-go
 - **Status:** Preview

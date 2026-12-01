@@ -1,6 +1,6 @@
 # OneNote
 
-Last updated: 2026-11-19
+Last updated: 2026-12-01
 
 ## Current features
 
@@ -13,10 +13,10 @@ Copilot Notebooks bring notes, Office files and Copilot chats into one workspace
 
 ### Copilot turns notes into Office drafts
 - **Status:** Preview
-- **Last change:** 2026-11-19, announced at Ignite 2026 in Frontier public preview
+- **Last change:** 2026-12-01, rolled out to the Frontier program, with synthesis and simple tasks across a page, section, notebook or all notebooks; 2026-11-19, announced at Ignite 2026 in Frontier public preview
 - **More info:** [Office at Ignite 2026: From apps to agentic system of work](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/office-at-ignite-2026-from-apps-to-agentic-system-of-work/4572226)
 
-Copilot in OneNote can turn a set of notes into a first-draft Word document, an Excel timeline or a PowerPoint proposal. End users in the Frontier program use it to move from meeting or project notes to a shareable file. A Microsoft 365 Copilot license is needed.
+Copilot in OneNote can turn a set of notes into a first-draft Word document, an Excel timeline or a PowerPoint proposal. End users in the Frontier program use it to move from meeting or project notes to a shareable file. A Microsoft 365 Copilot license is needed. Copilot can also synthesize notes or carry out simple tasks across a page, a section, a notebook or all notebooks.
 
 ### OneNote support in Copilot Cowork
 - **Status:** Rolling out

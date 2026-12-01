@@ -1,6 +1,6 @@
 # PowerPoint
 
-Last updated: 2026-11-25
+Last updated: 2026-12-01
 
 ## Current features
 
@@ -10,6 +10,13 @@ Last updated: 2026-11-25
 - **More info:** [Release Notes for Microsoft 365 Copilot](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes)
 
 When creating a presentation, users can attach an existing deck so Copilot applies its theme and styles, or attach an image that Copilot works into the slides. Used by end users with a Microsoft 365 Copilot license.
+
+### Brand Kits in PowerPoint
+- **Status:** Rolling out
+- **Last change:** 2026-12-01, logos in Brand Kits and duplicating, sharing and editing kits rolled out in November 2026
+- **More info:** [Create and manage official Brand kits in the Microsoft Copilot app](https://support.microsoft.com/en-us/microsoft-365-copilot/create-and-manage-official-brand-kits-in-the-microsoft-365-copilot-app)
+
+Brand Kits hold an organization's PowerPoint templates, colors, fonts, images, logos and brand guidance, and Copilot in PowerPoint applies a selected kit to the decks it creates. Users can duplicate a kit, share it with specific people and edit its templates in place. Creating kits needs a Microsoft Copilot (Premium) license.
 
 ### Copilot web sources and enterprise assets in PowerPoint
 - **Status:** Rolling out
@@ -38,6 +45,20 @@ Presenters can move and resize the speaker notes, set a fixed notes text size an
 - **More info:** [Release Notes for Microsoft 365 Copilot](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes)
 
 When creating a presentation, Copilot in PowerPoint recognizes files saved in SharePoint libraries and OneDrive folders that are named in the prompt. Users no longer attach them by hand. A Microsoft 365 Copilot license is needed.
+
+### Sales skills in PowerPoint and Cowork
+- **Status:** Rolling out
+- **Last change:** 2026-12-01, rolled out in November 2026
+- **More info:** [Use sales skills in PowerPoint and Cowork](https://support.microsoft.com/powerpoint/copilot/use-sales-skills-in-powerpoint-and-cowork)
+
+Microsoft-built sales skills help sellers create pitches, account briefs, proposal responses and customer review decks, and help with deal catch-up, meeting prep and pipeline prioritization. Users turn on the Sales plugin in PowerPoint or add the Sales for Cowork plugin. A Microsoft Copilot license is needed; Dynamics 365 data has extra prerequisites.
+
+### Work sources in Copilot in PowerPoint
+- **Status:** Rolling out
+- **Last change:** 2026-12-01, rolled out in November 2026
+- **More info:** [What's New in Microsoft Copilot | November 2026](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--november-2026/4576395)
+
+Copilot in PowerPoint can build slides from email, meetings, Teams chats and people, not only from files. Users pick a source in the prompt box and ask, for example, for a recap deck of a meeting with decisions and owners.
 
 ## Retired / replaced
 

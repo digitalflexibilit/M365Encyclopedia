@@ -1,12 +1,12 @@
 # Microsoft Teams
 
-Last updated: 2026-11-28
+Last updated: 2026-12-01
 
 ## Current features
 
 ### Add tag members to channels automatically
-- **Status:** Roadmap
-- **Last change:** 2026-11-26, on the Microsoft 365 Roadmap, in development
+- **Status:** Rolling out
+- **Last change:** 2026-12-01, rolling out (Microsoft 365 Roadmap status changed from in development); 2026-11-26, on the Microsoft 365 Roadmap, in development
 - **More info:** [Microsoft 365 Roadmap item 577174](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=577174)
 
 Team owners can link channels to a tag, so people added to the tag automatically become members of those channels. It keeps channel membership in line with changing groups and reduces manual work.
@@ -59,6 +59,13 @@ In Teams mobile, typing in the search bar shows an option to ask Copilot next to
 - **More info:** [Microsoft 365 Roadmap item 570468](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=570468)
 
 In Meeting options, organizers only see the automatic recording and transcription choices that their meeting policies allow. A new "Record only" choice starts recording automatically without transcription. If policy turns off both recording and transcription, the automatic setting is hidden.
+
+### Consecutive interpretation in Interpreter
+- **Status:** Rolling out
+- **Last change:** 2026-12-01, rolled out in November 2026
+- **More info:** [Manage Interpreter agent for your organization](https://learn.microsoft.com/microsoftteams/interpreter-agent-teams)
+
+A turn-based Interpreter mode for Teams meetings: after each speaker finishes, Interpreter speaks the translation for everyone, which suits small bilingual discussions of up to 50 people. The organizer turns it on in Teams desktop and picks two languages, and all participants hear the interpretation without their own Copilot license. The organizer needs a Microsoft Copilot license, and usage is billed in Copilot Credits.
 
 ### Copilot Chat after a call in Queues
 - **Status:** Rolling out
@@ -179,12 +186,33 @@ Teams detects possible impersonation by meeting participants or organizers and s
 
 The on-device admin settings on Teams Rooms on Android get a clearer structure, grouping and navigation. Admins can find and change device settings from the console more easily.
 
+### In-room attendee recognition on Teams Rooms on Android
+- **Status:** Roadmap
+- **Last change:** 2026-12-01, added to the Microsoft 365 Roadmap, planned for February 2027
+- **More info:** [Microsoft 365 Roadmap item 581892](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=581892)
+
+In meetings on Teams Rooms on Android with Cloud IntelliFrame, Teams recognizes enrolled people in the room, adds them to the meeting roster and frames them on camera, so remote attendees see who is present. Users enroll a face profile in Teams settings, the organization must allow facial recognition, and a Teams Rooms Pro license is needed.
+
+### Intelligent call delegation
+- **Status:** Preview
+- **Last change:** 2026-12-01, rolled out to public preview in November 2026
+- **More info:** [Manage Intelligent call delegation in Microsoft Teams](https://learn.microsoft.com/microsoftteams/intelligent-call-delegation)
+
+An AI voice agent answers a user's incoming Teams calls, asks why the caller is calling, routes urgent calls through, sends suspected spam to voicemail and can schedule follow-ups through Microsoft Bookings. Users monitor calls live and get a summary afterwards. Admins control it with Intelligent call delegation policies in the Teams admin center. Users need a Microsoft Copilot license, and usage is billed in Copilot Credits through a spending policy.
+
 ### Intelligent recap without saving the transcript
 - **Status:** GA
 - **Last change:** 2026-11-12, roadmap status Launched, October 2026
 - **More info:** [Microsoft 365 Roadmap item 558286](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=558286)
 
 Organizers can choose in meeting options, before or during the meeting, to generate the intelligent recap without keeping the transcript after the meeting. The AI summary stays available, but chapters, topics, mentions and audio recap may not. Uses Copilot in Teams meetings.
+
+### Interactive slides in PowerPoint Live
+- **Status:** Rolling out
+- **Last change:** 2026-12-01, rolled out in November 2026
+- **More info:** [What's New in Microsoft Copilot | November 2026](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--november-2026/4576395)
+
+Meeting attendees can explore interactive content in a PowerPoint Live presentation on their own, such as a project timeline or a dashboard, without changing what the presenter or others see.
 
 ### Keep calls visible in a separate window on the web
 - **Status:** Rolling out
@@ -215,8 +243,8 @@ A shared countdown timer for meetings in Microsoft Teams Rooms on Windows. Peopl
 A redesigned meeting toolbar keeps common actions within reach and separates Leave from the other controls. End users can pin, unpin and rearrange controls to personalize the toolbar, and the full set of controls is easier to browse.
 
 ### Onboarding workflow for new team members
-- **Status:** Roadmap
-- **Last change:** 2026-11-26, on the Microsoft 365 Roadmap, in development
+- **Status:** Rolling out
+- **Last change:** 2026-12-01, rolling out (Microsoft 365 Roadmap status changed from in development); 2026-11-26, on the Microsoft 365 Roadmap, in development
 - **More info:** [Microsoft 365 Roadmap item 573452](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=573452)
 
 When people join a team, they are automatically added to the channels that are relevant to them. It helps team owners onboard new members without adding them to channels by hand.
