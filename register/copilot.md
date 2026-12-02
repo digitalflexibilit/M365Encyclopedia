@@ -1,6 +1,6 @@
 # Microsoft 365 Copilot
 
-Last updated: 2026-12-01
+Last updated: 2026-12-02
 
 ## Current features
 
@@ -139,10 +139,10 @@ The Copilot Dashboard and Viva Insights Advanced Analysis show new usage metrics
 
 ### Copilot Workspaces
 - **Status:** Rolling out
-- **Last change:** 2026-12-01, workspace suggestions, activity summaries and Work IQ workspace memory rolled out to the Frontier program, worldwide rollout planned for December 2026; 2026-11-25, workspace suggestions, catch-up on changes and workspace memory added to the Microsoft 365 Roadmap (items 579889 and 580869): preview November 2026, general availability December 2026; 2026-11-17, Copilot Notebooks renamed to Copilot Workspaces, with team collaboration added; phased rollout started late October 2026
+- **Last change:** 2026-12-02, sections for shared content (Roadmap ID 582069) and adding an existing Project as a reference (Roadmap ID 582068) added to the Microsoft 365 Roadmap, planned for January 2027; 2026-12-01, workspace suggestions, activity summaries and Work IQ workspace memory rolled out to the Frontier program, worldwide rollout planned for December 2026; 2026-11-25, workspace suggestions, catch-up on changes and workspace memory added to the Microsoft 365 Roadmap (items 579889 and 580869): preview November 2026, general availability December 2026; 2026-11-17, Copilot Notebooks renamed to Copilot Workspaces, with team collaboration added; phased rollout started late October 2026
 - **More info:** [Copilot Notebooks is now Copilot Workspaces](https://support.microsoft.com/en-us/microsoft-365-copilot/copilot-notebooks-to-copilot-workspaces)
 
-Workspaces are a shared place where a team collects files, pages and Copilot chats and works on them together with Copilot. Members can see who else is in the workspace, work across several documents at once and invite people from the Invite button. Personal work stays in Projects on the Home tab, and items can be moved from a project into a workspace to share them. Copilot will suggest relevant workspaces, show what changed and what is still open, and remember workspace details, preferences and recurring instructions across sessions. Existing notebooks convert automatically with their content and sharing, and no features are removed. Replaces Notebooks in Microsoft 365 Copilot.
+Workspaces are a shared place where a team collects files, pages and Copilot chats and works on them together with Copilot. Members can see who else is in the workspace, work across several documents at once and invite people from the Invite button. Personal work stays in Projects on the Home tab, and items can be moved from a project into a workspace to share them. Copilot will suggest relevant workspaces, show what changed and what is still open, and remember workspace details, preferences and recurring instructions across sessions. Members will be able to group content into named sections and link an existing Project so Copilot can use its files without copying them. Existing notebooks convert automatically with their content and sharing, and no features are removed. Replaces Notebooks in Microsoft 365 Copilot.
 
 ### Copy with sources setting
 - **Status:** Roadmap
@@ -202,10 +202,17 @@ Cowork can suggest tasks for and call declarative agents that an organization ha
 
 ### Dynamics 365 plugins in Copilot
 - **Status:** GA
-- **Last change:** 2026-11-17, Sales and ERP plugins generally available
+- **Last change:** 2026-12-02, Customer Service plugin in Cowork listed in the Copilot release notes as available after an admin enables it; 2026-11-17, Sales and ERP plugins generally available
 - **More info:** [What's new in Copilot Cowork at Ignite 2026](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/whats-new-in-copilot-cowork-at-ignite-2026/4572242)
 
-Plugins that bring Dynamics 365 Sales, Customer Service and finance and operations skills into Copilot Cowork, PowerPoint and Excel. The Sales plugin covers account briefs, pitch decks, business reviews, proposals and pipeline insights, and the ERP plugin adds finance skills such as month-end close support. Users need a Copilot license and access to the Dynamics 365 data.
+Plugins that bring Dynamics 365 Sales, Customer Service and finance and operations skills into Copilot Cowork, PowerPoint and Excel. The Sales plugin covers account briefs, pitch decks, business reviews, proposals and pipeline insights, and the ERP plugin adds finance skills such as month-end close support. The Customer Service plugin, delivered through the Service app, lets representatives in Cowork prioritize cases, get case briefs with SLA context, draft replies from knowledge articles and prepare escalations, with checkpoints before changes are written to Dynamics 365. Users need a Copilot license and access to the Dynamics 365 data.
+
+### Export Copilot responses to Office and PDF
+- **Status:** Roadmap
+- **Last change:** 2026-12-02, added to the Microsoft 365 Roadmap, planned for December 2026
+- **More info:** [Microsoft 365 Roadmap item 582253](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582253)
+
+Users can export a Copilot Chat response to Word, Excel, PowerPoint or PDF. The export is generated by the model, so the content is reshaped to fit the target format and can then be edited and shared like any other file. Planned for desktop and web.
 
 ### Fabric IQ grounding for Copilot
 - **Status:** GA
@@ -213,6 +220,13 @@ Plugins that bring Dynamics 365 Sales, Customer Service and finance and operatio
 - **More info:** [Introducing the new Copilot with Home, Code and Autopilot](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/)
 
 Fabric IQ grounds Copilot Chat and Cowork in trusted business data, including Power BI semantic models. Business users get answers based on governed data without leaving Copilot.
+
+### Federated Copilot connector actions
+- **Status:** Rolling out
+- **Last change:** 2026-12-02, listed in the Microsoft 365 Copilot release notes of 1 December 2026
+- **More info:** [Federated connectors overview](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview)
+
+Federated Copilot connectors, which read data from third-party services through MCP in real time, can now also create, update and delete data in those services from Copilot Chat, for example turning an email into an issue or updating a CRM record. Actions run with the user's own permissions, and each write or delete needs the user's approval (allow once, for the conversation, or always). Admins review a connector's tools and can disable it in the Microsoft 365 admin center; Researcher stays read-only.
 
 ### GPT-6.2 Sol and GPT-6.2 Astra models
 - **Status:** Rolling out

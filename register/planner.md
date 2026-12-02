@@ -1,6 +1,6 @@
 # Planner
 
-Last updated: 2026-11-27
+Last updated: 2026-12-02
 
 ## Current features
 
@@ -11,12 +11,26 @@ Last updated: 2026-11-27
 
 Capacity view shows a timeline of who is working on what in a plan. Plan owners and team members use it to see how work is spread across the team and spot people who are overloaded or have room for more work.
 
+### Custom templates in shared and private channels
+- **Status:** Roadmap
+- **Last change:** 2026-12-02, added to the Microsoft 365 Roadmap, planned for February 2027
+- **More info:** [Microsoft 365 Roadmap item 582255](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582255)
+
+Users can create, publish and reuse custom Planner templates in shared and private channels in Microsoft Teams, not only in standard channels. This helps teams start new plans in a consistent way.
+
+### Keyword search across task details
+- **Status:** Roadmap
+- **Last change:** 2026-12-02, added to the Microsoft 365 Roadmap, planned for December 2026
+- **More info:** [Microsoft 365 Roadmap item 582252](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582252)
+
+The keyword filter in Planner will search beyond task titles, including labels, bucket, dates, priority, custom fields, notes, checklists and attachments, and highlight the matches. It also works in My Day and My Tasks.
+
 ### Planner Agent
 - **Status:** Rolling out
-- **Last change:** 2026-11-12, AI-generated status reports rolling out (Roadmap ID 567886); 2026-09, Planner Agent chat added; 2026-08, Planner Agent in group-based basic plans
+- **Last change:** 2026-12-02, Planner Agent chat added to basic plans (Copilot release notes of 1 December 2026); 2026-11-12, AI-generated status reports rolling out (Roadmap ID 567886); 2026-09, Planner Agent chat added; 2026-08, Planner Agent in group-based basic plans
 - **More info:** [Turn off or restrict access to Planner Agent and Planner Agent chat in Planner](https://learn.microsoft.com/planner/turn-off-planner-agent)
 
-Planner Agent automates plan creation, task execution and status reporting for teams, and is available in basic and premium group-based plans. Planner Agent chat in premium plans lets users ask questions and update tasks in natural language. Users can ask Planner Agent for a status report on overall status, progress, risks and next steps, and set the audience, tone, length and sections. Users need a Microsoft Copilot license, and admins control access with Set-PlannerConfiguration -AllowPlannerCopilot. Replaces Copilot in Planner.
+Planner Agent automates plan creation, task execution and status reporting for teams, and is available in basic and premium group-based plans. Planner Agent chat, now in basic as well as premium plans, lets users ask questions and update tasks in natural language. Users can ask Planner Agent for a status report on overall status, progress, risks and next steps, and set the audience, tone, length and sections. Users need a Microsoft Copilot license, and admins control access with Set-PlannerConfiguration -AllowPlannerCopilot. Replaces Copilot in Planner.
 
 ### Planner Plugin for Copilot Cowork
 - **Status:** GA

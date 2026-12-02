@@ -1,6 +1,6 @@
 # Power Pages
 
-Last updated: 2026-11-24
+Last updated: 2026-12-02
 
 ## Current features
 
@@ -31,6 +31,13 @@ Lets AI agents such as Microsoft 365 Copilot create, read, update and delete Dat
 - **More info:** [Create and edit non-SPA Power Pages sites with Agentic Coding tools](https://www.microsoft.com/en-us/power-platform/blog/power-pages/create-and-edit-non-spa-power-pages-sites-with-agentic-coding-tools/)
 
 The Power Pages plugin (version 3.0.0 or later) for GitHub Copilot CLI or Claude Code can now create and edit traditional Power Pages sites built with web templates and Liquid, not only single-page app sites. Makers can add pages and navigation, edit content snippets, web templates, multilingual content and styling, and review a plan before deploying with PAC CLI. The site must use the enhanced data model.
+
+### Power Pages sites in Monitor
+- **Status:** Roadmap
+- **Last change:** 2026-12-02, added to the Microsoft 365 Roadmap: preview December 2026, general availability January 2027
+- **More info:** [Microsoft 365 Roadmap item 581786](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=581786)
+
+Admins see Power Pages sites in Monitor in the Power Platform admin center, next to apps, flows and agents. Each site shows daily session count, average session duration and page load time with 30 days of history. Only tenant-level analytics must be turned on; alerts for sites come later.
 
 ### Power Pages sites in Power Platform inventory
 - **Status:** Preview

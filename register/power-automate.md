@@ -1,6 +1,6 @@
 # Power Automate
 
-Last updated: 2026-12-01
+Last updated: 2026-12-02
 
 ## Current features
 
@@ -73,6 +73,13 @@ Desktop flows will start directly when a supported event happens, without an int
 - **More info:** [Use flowchart mode in Power Automate for desktop (preview)](https://learn.microsoft.com/en-us/power-automate/desktop-flows/flowchart-flow-designer)
 
 A visual canvas with nodes and connections for building and debugging desktop flows in Power Automate for desktop. During debugging the active step is highlighted and makers can jump to errors. Used by makers who prefer a visual view over the action list.
+
+### Invoke LLM in desktop flows
+- **Status:** Roadmap
+- **Last change:** 2026-12-02, expanded action added to the Microsoft 365 Roadmap: preview January 2027, general availability March 2027
+- **More info:** [Microsoft 365 Roadmap item 582057](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582057)
+
+The Invoke LLM action in Power Automate for desktop lets makers send prompts and files to their own model through Microsoft Foundry or an OpenAI-compatible endpoint, hosted in the cloud, on-premises or locally, and use the answer in later steps. With Foundry, the model can also call MCP servers available in Power Platform, such as Work IQ. Prompts and files go to the configured endpoint, so organizations must check it meets their data handling rules.
 
 ### Power Automate plugin for GitHub Copilot CLI and Claude Code
 - **Status:** GA

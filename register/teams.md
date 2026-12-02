@@ -1,6 +1,6 @@
 # Microsoft Teams
 
-Last updated: 2026-12-01
+Last updated: 2026-12-02
 
 ## Current features
 
@@ -60,6 +60,13 @@ In Teams mobile, typing in the search bar shows an option to ask Copilot next to
 
 In Meeting options, organizers only see the automatic recording and transcription choices that their meeting policies allow. A new "Record only" choice starts recording automatically without transcription. If policy turns off both recording and transcription, the automatic setting is hidden.
 
+### Breakout rooms on Teams Rooms on Android
+- **Status:** Rolling out
+- **Last change:** 2026-12-02, roadmap status changed to rolling out, December 2026
+- **More info:** [Microsoft 365 Roadmap item 569447](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=569447)
+
+A Teams Rooms on Android device can be assigned to a breakout room and moved between the main meeting and breakout rooms like other participants. This helps organizers run breakout sessions that include people in a meeting room.
+
 ### Consecutive interpretation in Interpreter
 - **Status:** Rolling out
 - **Last change:** 2026-12-01, rolled out in November 2026
@@ -87,6 +94,13 @@ Admins can customize part of the notification text that users see when a call is
 - **More info:** [Microsoft 365 Roadmap item 576609](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=576609)
 
 Admins set meeting settings, including protection settings, that apply automatically when users schedule a Teams meeting from Outlook or the Teams calendar. Organizers then do not need to set meeting options by hand. Only organizers with a Teams Premium license can use default meeting templates.
+
+### Event Highlights
+- **Status:** Roadmap
+- **Last change:** 2026-12-02, added to the Microsoft 365 Roadmap, planned for January 2027
+- **More info:** [Microsoft 365 Roadmap item 581727](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=581727)
+
+After a large event (previously called a town hall), organizers can use AI to create highlights from the event transcript and publish them from the event details in the Events app. Attendees and people who missed the event can catch up on the key moments.
 
 ### Event registrations up to 20,000
 - **Status:** Roadmap
@@ -319,6 +333,13 @@ Attendees at Teams events with up to 100,000 people can send and see reactions a
 
 Call queue agents and supervisors see live call queue metrics in the Queues app on iOS and Android. They can check queue activity and decide on their availability without switching to the desktop app.
 
+### Refreshed Copilot experience in Teams
+- **Status:** Rolling out
+- **Last change:** 2026-12-02, listed in the Microsoft 365 Copilot release notes of 1 December 2026
+- **More info:** [Microsoft 365 Copilot release notes](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes)
+
+Copilot in Teams moves to a chat-centered design that matches the refreshed Microsoft Copilot app, with simpler navigation, an improved chat experience and new ways to organize work. It applies to Teams on Windows, Mac, web, iOS and Android.
+
 ### Report suspicious guest invitations
 - **Status:** Rolling out
 - **Last change:** 2026-11-18, rolling out worldwide between early and mid-November 2026 (MC1530615)
@@ -347,6 +368,13 @@ On Microsoft Teams Rooms on Android with two displays, content shared through HD
 
 On mobile, a SharePoint page or news link selected in a Teams chat or channel opens in the SharePoint app in Teams, when the user has access to it, instead of the mobile browser.
 
+### Side conversations during meetings
+- **Status:** Roadmap
+- **Last change:** 2026-12-02, listed on the Microsoft 365 Roadmap, planned for January 2027
+- **More info:** [Microsoft 365 Roadmap item 573156](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=573156)
+
+Participants can start one-to-one or small-group conversations from inside a meeting to ask questions or coordinate next steps without interrupting the main discussion. Planned for desktop, web and mobile in commercial and government clouds.
+
 ### Synthetic audio and video detection in meetings
 - **Status:** Preview
 - **Last change:** 2026-11-18, public preview documented
@@ -374,6 +402,13 @@ Town hall attendees on Windows virtual desktops such as Azure Virtual Desktop, W
 - **More info:** [Microsoft 365 Roadmap item 80239](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=80239)
 
 Two presenters can share a screen or window at the same time in a Teams meeting, and participants see both streams side by side. This makes it easier to compare content from two people.
+
+### Two shared screens side by side on Teams Rooms on Android
+- **Status:** Roadmap
+- **Last change:** 2026-12-02, added to the Microsoft 365 Roadmap, planned for January 2027
+- **More info:** [Microsoft 365 Roadmap item 582103](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582103)
+
+Teams Rooms on Android can show up to two shared screens side by side, with an expanded view to focus on one and a label for who is presenting each screen. Layouts are tuned for rooms with one or two displays. Needs Teams Rooms Pro.
 
 ### View files and conversations side by side
 - **Status:** Roadmap

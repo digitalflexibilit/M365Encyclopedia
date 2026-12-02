@@ -1,13 +1,13 @@
 # SharePoint
 
-Last updated: 2026-12-01
+Last updated: 2026-12-02
 
 ## Current features
 
 ### Agent access heatmap
-- **Status:** Roadmap
-- **Last change:** 2026-11-17, announced at Ignite 2026, GA expected in December 2026
-- **More info:** [Microsoft 365 Copilot and AI Agent readiness and resiliency with SharePoint Content Governance](https://techcommunity.microsoft.com/blog/spblog/microsoft-365-copilot-and-ai-agent-readiness-and-resiliency-with-sharepoint-cont/4573034)
+- **Status:** GA
+- **Last change:** 2026-12-02, Microsoft 365 Roadmap item 565027 marked as launched for worldwide, GCC, GCC High and DoD; 2026-11-17, announced at Ignite 2026, GA expected in December 2026
+- **More info:** [Microsoft 365 Roadmap item 565027](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=565027)
 
 A heatmap for SharePoint admins that shows where agents access SharePoint and OneDrive content, broken down by sensitivity label, department and agent platform. It helps admins spot risky agent access before it becomes oversharing.
 

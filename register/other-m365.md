@@ -1,6 +1,6 @@
 # Other Microsoft 365 apps
 
-Last updated: 2026-12-01
+Last updated: 2026-12-02
 
 ## Current features
 
@@ -25,6 +25,13 @@ Global, AI and Viva Insights admins will manage who can use Viva Insights Copilo
 
 Eligible organizations can use agent insights in Viva Insights without an Agent 365 license. They still need at least 50 Microsoft 365 Copilot licenses. Analysts and leaders use it to see how agents are used.
 
+### Clipchamp videos from PowerPoint with Copilot
+- **Status:** Roadmap
+- **Last change:** 2026-12-02, added to the Microsoft 365 Roadmap, planned for December 2026
+- **More info:** [Microsoft 365 Roadmap item 582054](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582054)
+
+Users can turn a PowerPoint presentation into a shareable video with Copilot and Clipchamp, directly from PowerPoint on Windows and Mac. It helps reuse existing decks as video content.
+
 ### Communities in Teams
 - **Status:** GA
 - **Last change:** 2026-11-17, generally available, announced at Ignite 2026
@@ -45,6 +52,13 @@ Adds expanded Cowork adoption and impact metrics to the Copilot and Consumption 
 - **More info:** [Microsoft 365 Roadmap item 581736](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=581736)
 
 The Copilot Dashboard in Viva Insights classifies Copilot Chat prompts of licensed users into 13 categories and 41 subcategories, to show how people use Copilot Chat in their work. Admins and analysts use it to understand adoption. Replaces the four legacy prompt categories (Ask and find, Catch up, Draft and brainstorm, Other).
+
+### Inline images in Viva Engage posts
+- **Status:** Roadmap
+- **Last change:** 2026-12-02, added to the Microsoft 365 Roadmap, planned for January 2027
+- **More info:** [Microsoft 365 Roadmap item 581740](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=581740)
+
+Viva Engage users can insert images inside the body of a discussion post, between paragraphs of text, instead of only as attachments at the bottom of the post.
 
 ### Microsoft Classroom
 - **Status:** Roadmap

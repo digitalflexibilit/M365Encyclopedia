@@ -8,23 +8,23 @@ Maintained daily by a Claude Code routine. The rules are in [CLAUDE.md](CLAUDE.m
 
 | App | Features | Last updated |
 |---|---|---|
-| [Microsoft 365 Copilot](register/copilot.md) | 52 | 2026-12-01 |
+| [Microsoft 365 Copilot](register/copilot.md) | 54 | 2026-12-02 |
 | [Copilot Studio](register/copilot-studio.md) | 28 | 2026-11-25 |
-| [Teams](register/teams.md) | 55 | 2026-12-01 |
+| [Teams](register/teams.md) | 60 | 2026-12-02 |
 | [Outlook](register/outlook.md) | 15 | 2026-11-26 |
 | [Word](register/word.md) | 3 | 2026-11-30 |
-| [Excel](register/excel.md) | 9 | 2026-12-01 |
+| [Excel](register/excel.md) | 10 | 2026-12-02 |
 | [PowerPoint](register/powerpoint.md) | 8 | 2026-12-01 |
 | [OneNote](register/onenote.md) | 3 | 2026-12-01 |
-| [SharePoint](register/sharepoint.md) | 27 | 2026-12-01 |
+| [SharePoint](register/sharepoint.md) | 27 | 2026-12-02 |
 | [OneDrive](register/onedrive.md) | 5 | 2026-11-26 |
 | [Loop](register/loop.md) | 1 | 2026-11-11 |
-| [Planner](register/planner.md) | 6 | 2026-11-27 |
-| [Other Microsoft 365 apps](register/other-m365.md) | 11 | 2026-12-01 |
+| [Planner](register/planner.md) | 8 | 2026-12-02 |
+| [Other Microsoft 365 apps](register/other-m365.md) | 13 | 2026-12-02 |
 | [Power Apps](register/power-apps.md) | 22 | 2026-11-25 |
-| [Power Automate](register/power-automate.md) | 13 | 2026-12-01 |
+| [Power Automate](register/power-automate.md) | 14 | 2026-12-02 |
 | [Power BI](register/power-bi.md) | 24 | 2026-11-30 |
-| [Power Pages](register/power-pages.md) | 6 | 2026-11-24 |
+| [Power Pages](register/power-pages.md) | 7 | 2026-12-02 |
 | [Dataverse](register/dataverse.md) | 8 | 2026-11-29 |
 | [AI Builder](register/ai-builder.md) | 1 | 2026-10-21 |
 | [Admin & governance](register/admin-governance.md) | 52 | 2026-12-01 |

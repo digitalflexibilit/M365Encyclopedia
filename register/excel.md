@@ -1,6 +1,6 @@
 # Excel
 
-Last updated: 2026-12-01
+Last updated: 2026-12-02
 
 ## Current features
 
@@ -38,6 +38,13 @@ When a user hovers over a formula error indicator, a card explains what the erro
 - **More info:** [Microsoft 365 Roadmap item 577177](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=577177)
 
 End users can edit and transform workbooks on iPhone with natural-language requests. Copilot keeps working on a task in the cloud after the user leaves the app and sends a notification when it is done. Chat mode remains available for questions that do not change the workbook.
+
+### Entities and dot functions
+- **Status:** Preview
+- **Last change:** 2026-12-02, rolling out to Microsoft 365 Insiders in Beta Channel on Windows and Mac and in Excel for the web
+- **More info:** [Data types and dot functions in Excel](https://support.microsoft.com/excel/data-types-dot-functions)
+
+Users can build their own data types in the grid: an entity bundles related details, such as a product or project, into one cell value that formulas can use. Entities are created with the ENTITY function or from table rows, and read or changed with dot functions such as .GetFields() and .SetFields(). FORMATNUMBER lets a number carry its own display format, and values can carry metadata such as who quoted a price.
 
 ### Fabric IQ in Excel
 - **Status:** Preview
