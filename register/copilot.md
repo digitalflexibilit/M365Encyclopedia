@@ -1,8 +1,15 @@
 # Microsoft 365 Copilot
 
-Last updated: 2026-12-02
+Last updated: 2026-12-03
 
 ## Current features
+
+### Account targeting skills in Cowork
+- **Status:** Roadmap
+- **Last change:** 2026-12-03, added to the Microsoft 365 Roadmap (items 582569, 582570 and 582571): preview February 2027, general availability June 2027
+- **More info:** [Microsoft 365 Roadmap item 582569](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582569)
+
+Three Cowork skills help marketers and sellers plan outreach from Dynamics 365 data. Account Context turns a plain-language outreach goal into a proposed account list from Dynamics 365 Customer Insights, Sales and Customer Service data and leaves out accounts with an open case or opportunity. Target Group suggests the decision makers to contact in each account, and a segmentation skill adds the confirmed contacts to a static Customer Insights - Journeys segment. The user reviews and confirms each step.
 
 ### App Blocks
 - **Status:** Rolling out
@@ -118,7 +125,7 @@ The refreshed Edge new tab page combines search, chat, Copilot-suggested actions
 
 ### Copilot Pages
 - **Status:** Preview
-- **Last change:** 2026-11-26, opening and editing pages in Teams added to the Microsoft 365 Roadmap (item 580886), planned for January 2027; 2026-11-25, on-page Copilot edits through comments and interactive reports and dashboards added to the Microsoft 365 Roadmap (items 580449 and 580445): preview November 2026, general availability December 2026; 2026-11-17, announced at Ignite 2026, Frontier public preview
+- **Last change:** 2026-12-03, opening and editing pages in Teams (item 580886) now planned as preview January 2027 and general availability February 2027, including GCC, GCC High and DoD; 2026-11-26, opening and editing pages in Teams added to the Microsoft 365 Roadmap (item 580886), planned for January 2027; 2026-11-25, on-page Copilot edits through comments and interactive reports and dashboards added to the Microsoft 365 Roadmap (items 580449 and 580445): preview November 2026, general availability December 2026; 2026-11-17, announced at Ignite 2026, Frontier public preview
 - **More info:** [Office at Ignite 2026: From apps to agentic system of work](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/office-at-ignite-2026-from-apps-to-agentic-system-of-work/4572226)
 
 Copilot turns a prompt and source material into an interactive report, brief, dashboard or animation. Agents can keep the data in the page up to date in the background. Users can leave comments on a page to ask Copilot questions or request specific edits, and people and Copilot can work on the page at the same time with visible presence. End users with Microsoft 365 Copilot get it through the Frontier program. Pages shared in a Teams chat or channel will open in Teams, in the main window or a new window, for editing and discussion.
@@ -227,6 +234,13 @@ Fabric IQ grounds Copilot Chat and Cowork in trusted business data, including Po
 - **More info:** [Federated connectors overview](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview)
 
 Federated Copilot connectors, which read data from third-party services through MCP in real time, can now also create, update and delete data in those services from Copilot Chat, for example turning an email into an issue or updating a CRM record. Actions run with the user's own permissions, and each write or delete needs the user's approval (allow once, for the conversation, or always). Admins review a connector's tools and can disable it in the Microsoft 365 admin center; Researcher stays read-only.
+
+### Google Workspace plugins for Copilot
+- **Status:** GA
+- **Last change:** 2026-12-03, plugins for Google Drive, Sheets, Tasks, Calendar and Contacts announced, available in the Copilot Plugin Catalog
+- **More info:** [Expanding the availability of Copilot](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/expanding-the-availability-of-copilot/4578077)
+
+Copilot plugins connect to Google Drive, Sheets, Tasks, Calendar and Contacts, so organizations that use Google Workspace can work with that content in Copilot. Admins and users find the plugins in the Copilot Plugin Catalog. It was announced together with the option to buy Copilot without a Microsoft 365 subscription.
 
 ### GPT-6.2 Sol and GPT-6.2 Astra models
 - **Status:** Rolling out

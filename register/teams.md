@@ -1,6 +1,6 @@
 # Microsoft Teams
 
-Last updated: 2026-12-02
+Last updated: 2026-12-03
 
 ## Current features
 
@@ -47,8 +47,8 @@ Admins can set a list of external meeting bots, such as notetakers, that may joi
 Users can add alternative text to images they share in Teams from OneDrive and SharePoint. Screen reader users then get a description of the image.
 
 ### Ask Copilot from Search on mobile
-- **Status:** Rolling out
-- **Last change:** 2026-11-12, roadmap status changed to rolling out, November 2026
+- **Status:** GA
+- **Last change:** 2026-12-03, roadmap status changed to launched; 2026-11-12, roadmap status changed to rolling out, November 2026
 - **More info:** [Microsoft 365 Roadmap item 571299](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=571299)
 
 In Teams mobile, typing in the search bar shows an option to ask Copilot next to the search results, and Ask Copilot on the results page turns the query into a Copilot conversation with follow-up questions.
@@ -66,6 +66,13 @@ In Meeting options, organizers only see the automatic recording and transcriptio
 - **More info:** [Microsoft 365 Roadmap item 569447](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=569447)
 
 A Teams Rooms on Android device can be assigned to a breakout room and moved between the main meeting and breakout rooms like other participants. This helps organizers run breakout sessions that include people in a meeting room.
+
+### Connect meetings to existing Planner plans
+- **Status:** Roadmap
+- **Last change:** 2026-12-03, on the Microsoft 365 Roadmap, general availability planned for March 2027
+- **More info:** [Microsoft 365 Roadmap item 561490](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=561490)
+
+Teams meetings create a Planner plan for meeting tasks automatically. With this change, users can link a meeting to an existing Planner plan instead, so tasks from a series of meetings about one project are tracked in one plan.
 
 ### Consecutive interpretation in Interpreter
 - **Status:** Rolling out
@@ -94,6 +101,13 @@ Admins can customize part of the notification text that users see when a call is
 - **More info:** [Microsoft 365 Roadmap item 576609](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=576609)
 
 Admins set meeting settings, including protection settings, that apply automatically when users schedule a Teams meeting from Outlook or the Teams calendar. Organizers then do not need to set meeting options by hand. Only organizers with a Teams Premium license can use default meeting templates.
+
+### Desk utilization analytics in the Teams Pro Management portal
+- **Status:** Rolling out
+- **Last change:** 2026-12-03, roadmap status changed to rolling out, December 2026
+- **More info:** [Microsoft 365 Roadmap item 570648](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=570648)
+
+Teams admins see utilization analytics for bookable desks in the Teams Pro Management portal, like the analytics for meeting rooms. A desk needs at least one associated peripheral device and a Teams Shared Space or Teams Shared Space - Single Space license.
 
 ### Event Highlights
 - **Status:** Roadmap
@@ -256,6 +270,13 @@ A shared countdown timer for meetings in Microsoft Teams Rooms on Windows. Peopl
 
 A redesigned meeting toolbar keeps common actions within reach and separates Leave from the other controls. End users can pin, unpin and rearrange controls to personalize the toolbar, and the full set of controls is easier to browse.
 
+### New sharing panel in meetings
+- **Status:** Roadmap
+- **Last change:** 2026-12-03, on the Microsoft 365 Roadmap: preview January 2027, general availability February 2027, including GCC, GCC High and DoD
+- **More info:** [Microsoft 365 Roadmap item 502520](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=502520)
+
+A redesigned sharing panel in Teams meetings makes common tasks such as sharing a window simpler and makes the other sharing options and file sharing easier to find. It is the default place to find and share content in a meeting.
+
 ### Onboarding workflow for new team members
 - **Status:** Rolling out
 - **Last change:** 2026-12-01, rolling out (Microsoft 365 Roadmap status changed from in development); 2026-11-26, on the Microsoft 365 Roadmap, in development
@@ -276,6 +297,13 @@ In Teams desktop, users can choose to open channels at the last message they rea
 - **More info:** [Release notes for Microsoft Teams](https://learn.microsoft.com/en-us/officeupdates/teams-admin)
 
 Users can temporarily pause all notifications without changing saved notification settings.
+
+### Pause and resume screen sharing
+- **Status:** Roadmap
+- **Last change:** 2026-12-03, added to the Microsoft 365 Roadmap, planned for January 2027
+- **More info:** [Microsoft 365 Roadmap item 582049](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582049)
+
+Presenters in a Teams meeting can pause their screen share, change the content privately and resume from the sharing toolbar, without stopping and restarting the share. Attendees keep seeing the last frame while sharing is paused.
 
 ### Personal message reminders
 - **Status:** Rolling out
@@ -398,7 +426,7 @@ Town hall attendees on Windows virtual desktops such as Azure Virtual Desktop, W
 
 ### Two presenters sharing at the same time
 - **Status:** Roadmap
-- **Last change:** 2026-11-14, roadmap date moved to January 2027
+- **Last change:** 2026-12-03, roadmap dates now preview January 2027 and general availability February 2027; 2026-11-14, roadmap date moved to January 2027
 - **More info:** [Microsoft 365 Roadmap item 80239](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=80239)
 
 Two presenters can share a screen or window at the same time in a Teams meeting, and participants see both streams side by side. This makes it easier to compare content from two people.

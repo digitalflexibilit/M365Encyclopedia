@@ -1,6 +1,6 @@
 # Admin and governance
 
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 ## Current features
 
@@ -209,7 +209,7 @@ A Local Agents page in the Microsoft 365 admin center shows developer AI tools f
 
 ### Low-latency Monitor alerts
 - **Status:** Preview
-- **Last change:** 2026-11-11, public preview in all commercial clouds by 2026-11-20
+- **Last change:** 2026-12-03, general availability planned for March 2027 on the Microsoft 365 Roadmap (item 581785); 2026-11-11, public preview in all commercial clouds by 2026-11-20
 - **More info:** [Alerts in Monitor](https://learn.microsoft.com/en-us/power-platform/admin/monitoring/alerts#monitor-critical-resources-with-low-latency-alerts-preview)
 
 Admins set an alert rule's data review period to 1 hour, so Monitor evaluates the metric every hour instead of once a day. It covers metrics for canvas, code, model-driven and Copilot Managed Runtime apps, cloud flows and agents, with a 24-hour hourly chart. Up to 10 hourly rules per admin center, and Managed Environments requirements apply.
@@ -236,11 +236,18 @@ From 15 November 2026 new developer environments must be managed, with one per u
 Admins set how long Microsoft 365 Backup keeps restore points per policy: from 3 months up to 10 years for SharePoint and OneDrive, and up to 2 years for Exchange. Existing policies default to 1 year. Shortening the window deletes older restore points only after a 30-day grace period.
 
 ### Microsoft 365 Copilot add-on SKU rename
-- **Status:** Rolling out
-- **Last change:** 2026-10-16, current offers renamed with (add-on); standalone offers from 2026-12-01
-- **More info:** [October 2026 announcements - Partner Center](https://learn.microsoft.com/en-us/partner-center/announcements/2026-october)
+- **Status:** GA
+- **Last change:** 2026-12-03, since 2026-12-01 organizations can buy Copilot without a Microsoft 365 subscription; 2026-10-16, current offers renamed with (add-on)
+- **More info:** [Expanding the availability of Copilot](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/expanding-the-availability-of-copilot/4578077)
 
-From 16 October 2026 the Copilot offers that need a base subscription carry (add-on) in the name. From 1 December 2026 new Copilot and Copilot Business offers can be bought without a base subscription, at the same price.
+From 16 October 2026 the Copilot offers that need a base subscription carry (add-on) in the name. From 1 December 2026 new Copilot and Copilot Business offers can be bought without a base subscription, at the same price. The standalone offer includes Chat, Copilot Cowork, Code, Autopilot and Copilot in Word, Excel and PowerPoint. Work IQ grounding and Copilot in Outlook, Teams, OneNote and SharePoint need a Microsoft 365 license.
+
+### Microsoft 365 Copilot for Education without prerequisites
+- **Status:** GA
+- **Last change:** 2026-12-03, Copilot EDU Faculty and Student SKUs relaunched without prerequisite licenses
+- **More info:** [December 2026 announcements - Partner Center](https://learn.microsoft.com/en-us/partner-center/announcements/2026-december)
+
+From 1 December 2026 the Microsoft 365 Copilot EDU Faculty and EDU Student SKUs can be bought without a prerequisite license. The December price list shows a wrong price for these SKUs, so new volume licensing customers use the November price list until the fix on 1 January 2027.
 
 ### Microsoft Agent 365
 - **Status:** GA
@@ -251,17 +258,17 @@ A control plane for AI agents with governance, observability and security for th
 
 ### Monitor alert routing to connector destinations
 - **Status:** Preview
-- **Last change:** 2026-11-10, public preview announced in the October/November feature update
+- **Last change:** 2026-12-03, general availability planned for February 2027 on the Microsoft 365 Roadmap (item 581767); 2026-11-10, public preview announced in the October/November feature update
 - **More info:** [Create alerts for your resources](https://learn.microsoft.com/en-us/power-platform/admin/monitoring/alerts)
 
 A "When an alert fires" trigger in the Power Platform for Admins V2 connector lets admins route Power Platform Monitor alerts through Power Automate to any connector-backed destination, such as a Teams channel or a ticketing system. Used by admins who watch the health of critical apps and flows.
 
 ### Monitor metrics export API
 - **Status:** Preview
-- **Last change:** 2026-11-10, announced in the October/November feature update
+- **Last change:** 2026-12-03, general availability planned for February 2027 on the Microsoft 365 Roadmap (item 581784), with export through the Power Platform API or PAC CLI; 2026-11-10, announced in the October/November feature update
 - **More info:** [Export Monitor metrics by using the API](https://learn.microsoft.com/en-us/power-platform/admin/monitoring/monitor-data-export)
 
-A REST API returns Monitor's daily metric aggregates for Power Platform resources in OpenTelemetry (OTLP JSON) format. Admins store the data themselves to keep it beyond Monitor's 30-day window, share it with colleagues or combine it with other operational data in tools such as Datadog or Splunk.
+A REST API returns Monitor's daily metric aggregates for Power Platform resources in OpenTelemetry (OTLP JSON) format. Admins store the data themselves to keep it beyond Monitor's 30-day window, share it with colleagues or combine it with other operational data in tools such as Datadog or Splunk. Export will also be possible with the Power Platform CLI (PAC CLI).
 
 ### Multi-tenant agent management
 - **Status:** Preview
@@ -346,6 +353,13 @@ Admins choose which types of skills Copilot Studio agents can reference, per env
 - **More info:** [Microsoft 365 Copilot and AI Agent readiness and resiliency with SharePoint Content Governance](https://techcommunity.microsoft.com/blog/spblog/microsoft-365-copilot-and-ai-agent-readiness-and-resiliency-with-sharepoint-cont/4573034)
 
 Microsoft 365 Backup can protect Teams channels, recover a channel together with its SharePoint content and restore deleted or edited channel messages within 30 days. New channels in a protected team are protected automatically. Hard deletion is not yet covered.
+
+### Unified classification management in Purview
+- **Status:** Roadmap
+- **Last change:** 2026-12-03, on the Microsoft 365 Roadmap: preview October 2026, general availability January 2027
+- **More info:** [Microsoft 365 Roadmap item 570844](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=570844)
+
+Microsoft Purview brings all classifiers, including sensitive information types, Exact Data Match, fingerprint types and trainable classifiers, into one place. Compliance admins discover, create, validate and manage classifiers there instead of in separate pages.
 
 ### Unified finance and operations user and role management
 - **Status:** Roadmap

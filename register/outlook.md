@@ -1,6 +1,6 @@
 # Outlook
 
-Last updated: 2026-11-26
+Last updated: 2026-12-03
 
 ## Current features
 
@@ -10,6 +10,13 @@ Last updated: 2026-11-26
 - **More info:** [Microsoft 365 Copilot release notes](https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes)
 
 When several Copilot-enabled accounts are added to new Outlook, the Calendar Copilot side pane shows an account dropdown. End users use it to see and switch the active account.
+
+### Admin policy for offline days of email
+- **Status:** Roadmap
+- **Last change:** 2026-12-03, on the Microsoft 365 Roadmap, planned for December 2026, worldwide and GCC
+- **More info:** [Microsoft 365 Roadmap item 570069](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=570069)
+
+In the new Outlook for Windows, tenant admins can set the default for Days of email to save under Settings, General, Offline, and decide whether users can change it. This lets admins control how much mail is stored on devices.
 
 ### Copilot Chat in shared and delegate mailboxes
 - **Status:** Rolling out

@@ -1,6 +1,6 @@
 # Other Microsoft 365 apps
 
-Last updated: 2026-12-02
+Last updated: 2026-12-03
 
 ## Current features
 
@@ -45,6 +45,13 @@ Employees can discover and take part in Viva Engage communities from inside Team
 - **More info:** [Release Notes for Microsoft 365 Copilot](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes)
 
 Adds expanded Cowork adoption and impact metrics to the Copilot and Consumption dashboards in Viva Insights, with export and advanced-insights queries. Admins and analysts use it to see how Cowork is used.
+
+### Copilot in Clipchamp Player
+- **Status:** Roadmap
+- **Last change:** 2026-12-03, added to the Microsoft 365 Roadmap, planned for December 2026
+- **More info:** [Microsoft 365 Roadmap item 580874](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=580874)
+
+Clipchamp Player on the web gets an updated Copilot experience. Viewers can ask questions about a video, pick out key information and interact with the content in the familiar Microsoft 365 Copilot interface without leaving the player.
 
 ### Enhanced prompt categories in the Copilot Dashboard
 - **Status:** Roadmap

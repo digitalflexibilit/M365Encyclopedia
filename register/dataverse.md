@@ -1,6 +1,6 @@
 # Dataverse
 
-Last updated: 2026-11-29
+Last updated: 2026-12-03
 
 ## Current features
 
@@ -59,6 +59,13 @@ The preview dataflows integration with Dataverse for Teams is retiring in phases
 - **More info:** [Restore deleted Microsoft Dataverse table records](https://learn.microsoft.com/power-platform/admin/restore-deleted-table-records)
 
 Admins can turn on Keep deleted Dataverse records in an environment and keep deleted rows for 1 to 90 days. Deleted rows can then be restored from the Power Platform admin center or the Environment Settings app. Kept rows count toward storage until removed, and only rows deleted after the setting is on can be restored.
+
+### Users without licenses in activity recipient fields
+- **Status:** Preview
+- **Last change:** 2026-12-03, general availability on the Microsoft 365 Roadmap for January 2027 (item 574121)
+- **More info:** [Add users without licenses to activity recipient fields (preview)](https://learn.microsoft.com/en-us/power-platform/admin/add-unlicensed-users-activities)
+
+Admins can let any active Microsoft Entra user be added to activity recipient fields, such as email To and Cc or appointment attendees, in model-driven and Dynamics 365 apps without a Dataverse or Power Apps license. Dataverse creates a disabled user record, so the person gets no app access. A Power Platform admin turns it on per environment under Settings, Product, Features, after users get read access to the Microsoft Entra ID table.
 
 ## Retired / replaced
 

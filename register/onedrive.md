@@ -1,8 +1,15 @@
 # OneDrive
 
-Last updated: 2026-11-26
+Last updated: 2026-12-03
 
 ## Current features
+
+### AI photo editing
+- **Status:** GA
+- **Last change:** 2026-12-03, Fix, Imagine and Restyle announced as available on iOS, Android and the web for Microsoft 365 Personal, Family and Premium
+- **More info:** [Transparency note for AI editing in OneDrive](https://support.microsoft.com/en-us/onedrive/transparency-note-for-ai-editing-in-onedrive)
+
+OneDrive for iOS, Android and the web can edit photos with AI. Fix sharpens, reduces noise, restores old photos and removes distractions, Imagine changes the setting, outfit, weather or season, and Restyle applies an artistic style. Users can also describe an edit in their own words and pick from three previews. It is for Microsoft 365 Personal, Family and Premium subscribers, and availability can vary by region.
 
 ### Archiving and sync controls
 - **Status:** Roadmap
