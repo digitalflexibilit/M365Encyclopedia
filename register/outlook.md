@@ -1,6 +1,6 @@
 # Outlook
 
-Last updated: 2026-12-03
+Last updated: 2026-12-04
 
 ## Current features
 
@@ -17,6 +17,13 @@ When several Copilot-enabled accounts are added to new Outlook, the Calendar Cop
 - **More info:** [Microsoft 365 Roadmap item 570069](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=570069)
 
 In the new Outlook for Windows, tenant admins can set the default for Days of email to save under Settings, General, Offline, and decide whether users can change it. This lets admins control how much mail is stored on devices.
+
+### Calendar lock screen widget for iOS
+- **Status:** Roadmap
+- **Last change:** 2026-12-04, added to the Microsoft 365 Roadmap, planned for January 2027 (worldwide, GCC and GCC High)
+- **More info:** [Microsoft 365 Roadmap item 582705](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582705)
+
+An Outlook calendar widget for the iPhone and iPad lock screen shows the next meeting, its start time and location without opening Outlook. Tapping the widget opens the meeting or the calendar.
 
 ### Copilot Chat in shared and delegate mailboxes
 - **Status:** Rolling out
@@ -53,6 +60,13 @@ Users can run custom engine agents from the agent pane in Outlook on the web to 
 
 In new Outlook for Windows, users can add their own text to an email's follow-up flag to note the next step. This reminds them why they flagged the message.
 
+### Custom MailTips in Outlook mobile
+- **Status:** Roadmap
+- **Last change:** 2026-12-04, added to the Microsoft 365 Roadmap, planned for January 2027 (worldwide, GCC, GCC High and DoD)
+- **More info:** [Microsoft 365 Roadmap item 582585](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582585)
+
+Outlook for iOS and Android will show custom MailTips that an organization configures in Exchange Online. The tips give users extra information about recipients while they write an email, so they can decide before sending. Admins set up the MailTips in Exchange Online.
+
 ### Folder pane remembers expanded folders
 - **Status:** Roadmap
 - **Last change:** 2026-11-11, added to roadmap, planned for February 2027
@@ -80,6 +94,13 @@ End users can select several or all of their inbox rules and delete, enable or d
 - **More info:** [Microsoft 365 Copilot release notes](https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes)
 
 When users sort the message list by a field other than From, Subject or Date Received, Outlook on Windows shows a column with the sort value. Sorting by Flag Due Date is also supported.
+
+### Prepare with Copilot from a meeting invitation
+- **Status:** Roadmap
+- **Last change:** 2026-12-04, added to the Microsoft 365 Roadmap, planned for January 2027 (worldwide, GCC and GCC High)
+- **More info:** [Microsoft 365 Roadmap item 582703](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582703)
+
+When a user opens an email that contains a meeting invitation, a Copilot card at the top of the message offers a short meeting brief of three to four key points, based on related emails, documents and chats the user can access. The user can continue in Copilot Chat for more detail. It helps end users prepare for a meeting without leaving the inbox.
 
 ### Recoverable items storage usage
 - **Status:** Roadmap

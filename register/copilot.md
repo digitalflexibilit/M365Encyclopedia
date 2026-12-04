@@ -1,6 +1,6 @@
 # Microsoft 365 Copilot
 
-Last updated: 2026-12-03
+Last updated: 2026-12-04
 
 ## Current features
 
@@ -45,6 +45,13 @@ Cowork applies an organization's named brand kit, with colors, fonts and brand v
 - **More info:** [Business apps in Work IQ](https://learn.microsoft.com/en-us/power-apps/maker/data-platform/business-applications-work-iq)
 
 Brings business context from Dynamics 365 and Power Apps into Copilot and agents, with governed actions. Used by makers and admins who want agents to act on business data. Copilot Cowork users will also be able to reach business applications through Work IQ and use business skills to complete business processes. Power Apps model-driven apps can be used through the Work IQ tool in Copilot Studio or through Work IQ MCP chat to list, read, create, update and delete records, with explicit user confirmation before changes are submitted.
+
+### Business skill learning from existing systems
+- **Status:** Preview
+- **Last change:** 2026-12-04, added to the Microsoft 365 Roadmap: preview November 2026, general availability February 2027
+- **More info:** [Microsoft 365 Roadmap item 579976](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=579976)
+
+Copilot analyzes an organization's Power Automate flows, business process flows, Dataverse plug-ins and Dataverse schema and suggests business skills that describe its procedures and rules. Makers and admins review and refine each suggestion and decide when to activate it, and no suggested skill becomes active without approval. It saves writing every business skill for agents from scratch.
 
 ### Business skills in Work IQ MCP
 - **Status:** Roadmap

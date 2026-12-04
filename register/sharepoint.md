@@ -1,6 +1,6 @@
 # SharePoint
 
-Last updated: 2026-12-02
+Last updated: 2026-12-04
 
 ## Current features
 
@@ -62,10 +62,10 @@ From March 1, 2027 no tenant can create classic publishing sites or turn on the 
 
 ### Copilot in SharePoint PDF, version history and Advanced Autofill
 - **Status:** Rolling out
-- **Last change:** 2026-10, PDF page and section tools, version history restore, Advanced Autofill
+- **Last change:** 2026-12-04, create a PDF from content or a blank layout and convert Office documents to PDF from the Copilot conversation (December 2026 update); 2026-10, PDF page and section tools, version history restore, Advanced Autofill
 - **More info:** [What’s new in Copilot in SharePoint: October 2026](https://techcommunity.microsoft.com/blog/spblog/what%E2%80%99s-new-in-copilot-in-sharepoint-october-2026/4535423)
 
-Copilot can work with PDFs at page and section level, such as extracting sections, reordering pages and splitting a file. It can read a file’s version history, explain what changed and restore an earlier version. Autofill fills library columns from a description, and Advanced Autofill needs Copilot Credits. End users need a Microsoft 365 Copilot license.
+Copilot can work with PDFs at page and section level, such as extracting sections, reordering pages and splitting a file, create a new PDF and convert Office documents such as Word reports to PDF. It can read a file’s version history, explain what changed and restore an earlier version. Autofill fills library columns from a description, and Advanced Autofill needs Copilot Credits. End users need a Microsoft 365 Copilot license.
 
 ### Copilot metadata understanding for libraries and folders
 - **Status:** Rolling out
@@ -102,12 +102,26 @@ The FAQ web part now offers a standard, non-AI experience for creating, editing 
 
 Admins can archive individual inactive files instead of whole sites. A policy sets how many months without access count as inactive, which file types are included and which SharePoint sites or OneDrive accounts are in scope, and a what-if mode reports what would be archived first. Policies are created with New-SPOFileArchivePolicy or through the SharePoint Admin Agent.
 
+### HTML list views with Copilot
+- **Status:** Rolling out
+- **Last change:** 2026-12-04, announced in What's New in Copilot in SharePoint: December 2026
+- **More info:** [What's New in Copilot in SharePoint: December 2026](https://techcommunity.microsoft.com/blog/spblog/whats-new-in-copilot-in-sharepoint-december-2026/4535424)
+
+Copilot in SharePoint turns a list or library into a live dashboard or report that is saved as a view and updates as items change. Generated pages can use built-in charts, diagrams, maps, 3D scenes and animations, and users can edit the HTML by hand and preview it before publishing. Included with a Microsoft 365 Copilot license.
+
 ### HTML pages with Copilot
 - **Status:** Preview
 - **Last change:** 2026-10-31, public preview from early October, general availability planned mid-November to late December 2026
 - **More info:** [Create, edit and publish HTML pages in SharePoint](https://support.microsoft.com/en-us/sharepoint/create-edit-publish-html-pages)
 
 Authors create an HTML page with Copilot or upload their own HTML to the Site Pages library, then edit, publish and share it alongside ASPX pages. Creating or editing with Copilot needs a Microsoft 365 Copilot license. Site owners can control it with the Allow HTML files setting.
+
+### Interactive forms with Copilot
+- **Status:** Rolling out
+- **Last change:** 2026-12-04, announced in What's New in Copilot in SharePoint: December 2026
+- **More info:** [What's New in Copilot in SharePoint: December 2026](https://techcommunity.microsoft.com/blog/spblog/whats-new-in-copilot-in-sharepoint-december-2026/4535424)
+
+Copilot in SharePoint builds a guided form over a list or library that writes the answers back to SharePoint on submit, and the form can be saved as a skill or a list button. It can also turn an approved document template into a fill-in form and set up collection forms that gather documents into a library. Included with a Microsoft 365 Copilot license.
 
 ### Multi-Geo default geo move
 - **Status:** Preview

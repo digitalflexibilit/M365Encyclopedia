@@ -1,6 +1,6 @@
 # Microsoft Teams
 
-Last updated: 2026-12-03
+Last updated: 2026-12-04
 
 ## Current features
 
@@ -87,6 +87,13 @@ A turn-based Interpreter mode for Teams meetings: after each speaker finishes, I
 - **More info:** [Release Notes for Microsoft 365 Copilot](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes)
 
 In the Recap tab of a recorded call queue call in the Queues app, users can open Copilot Chat to summarize the call and ask questions about it. Available on Windows and Mac, and the user needs Copilot.
+
+### Custom blocked file types for Weaponizable File Protection
+- **Status:** Rolling out
+- **Last change:** 2026-12-04, Microsoft 365 Roadmap item marked as rolling out, general availability December 2026
+- **More info:** [Microsoft 365 Roadmap item 571298](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=571298)
+
+Admins can choose which file types Weaponizable File Protection blocks in Teams, or keep the Microsoft-recommended default list. It lets organizations match file blocking to their own security requirements.
 
 ### Custom recording and transcription notifications for calls
 - **Status:** Rolling out
@@ -348,8 +355,8 @@ People who join webinars and structured meetings from a Teams Rooms on Android d
 Admins use a meeting policy to decide whether profane words are masked in live transcription and saved meeting transcripts. Masking is on by default, and the meeting organizer's policy decides the behavior. Live captions keep following each participant's own profanity setting.
 
 ### Raise hand and reactions in events with up to 100,000 attendees
-- **Status:** Roadmap
-- **Last change:** 2026-11-25, added to the Microsoft 365 Roadmap (items 581720 and 581719), planned for December 2026
+- **Status:** Rolling out
+- **Last change:** 2026-12-04, raise hand (item 581720) marked as rolling out, general availability December 2026; 2026-11-25, added to the Microsoft 365 Roadmap (items 581720 and 581719), planned for December 2026
 - **More info:** [Microsoft 365 Roadmap item 581720](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=581720)
 
 Attendees at Teams events with up to 100,000 people can send and see reactions and raise their hand. Organizers can let someone with a raised hand turn on their microphone and camera to ask a question.

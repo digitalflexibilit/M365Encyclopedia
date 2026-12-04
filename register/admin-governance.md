@@ -1,6 +1,6 @@
 # Admin and governance
 
-Last updated: 2026-12-03
+Last updated: 2026-12-04
 
 ## Current features
 
@@ -95,6 +95,13 @@ A set of Microsoft-recommended security settings that a Global Administrator app
 
 Anthropic Claude models in Copilot, including Copilot Cowork, will be processed inside the EU Data Boundary for organizations in the EU and EFTA by the end of 2026. Organizations that already use Claude need to do nothing, because processing moves automatically once available. The admin setting for Claude stays off by default in the EU and EFTA, and admins can turn it on for all users or for selected users and groups in the Microsoft 365 admin center.
 
+### Consent for recurring classification in Purview
+- **Status:** Roadmap
+- **Last change:** 2026-12-04, added to the Microsoft 365 Roadmap: preview December 2026, general availability January 2027
+- **More info:** [Microsoft 365 Roadmap item 582702](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582702)
+
+Recurring classification keeps the classification of existing content up to date as data and context change. A new consent page in Microsoft Purview Information Protection lets admins grant the consent that recurring classification needs.
+
 ### Copilot Chat fair use limits for unlicensed users
 - **Status:** Rolling out
 - **Last change:** 2026-11-09, rollout to organizations with more than 2,000 seats; 2026-11-02, rollout to organizations with 2,000 or fewer seats
@@ -146,10 +153,10 @@ Extends a SharePoint document library's default sensitivity label to files alrea
 
 ### DLP for Copilot Cowork
 - **Status:** GA
-- **Last change:** 2026-11-12, roadmap status Launched, general availability October 2026
+- **Last change:** 2026-12-04, sensitive information type condition for Cowork grounding added to the Microsoft 365 Roadmap (item 582559), preview January 2027; 2026-11-12, roadmap status Launched, general availability October 2026
 - **More info:** [Learn about using Microsoft Purview Data Loss Prevention to protect interactions with Microsoft 365 Copilot, Copilot Chat, and Cowork](https://learn.microsoft.com/purview/dlp-microsoft365-copilot-location-learn-about)
 
-The Purview DLP policy location for Microsoft Copilot and Copilot Chat now also covers Copilot Cowork, so one policy applies to all three. Admins can stop Cowork from processing labeled files and emails, block prompts that contain sensitive information types and stop such prompts from going to web search. Blocking external email and custom policy tip links are not yet supported for Cowork.
+The Purview DLP policy location for Microsoft Copilot and Copilot Chat now also covers Copilot Cowork, so one policy applies to all three. Admins can stop Cowork from processing labeled files and emails, block prompts that contain sensitive information types and stop such prompts from going to web search. Blocking external email and custom policy tip links are not yet supported for Cowork. From a January 2027 preview, a "Content contains sensitive information types" condition with the "Restrict Copilot from processing content" action will also keep Cowork from grounding on files and emails already classified with those types, even when they are not labeled.
 
 ### DLP for local AI agents on Windows
 - **Status:** Roadmap
@@ -318,6 +325,13 @@ A Delete data permanently option in Purview Priority Cleanup lets admins hard-de
 - **More info:** [Microsoft 365 Roadmap item 577828](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=577828)
 
 Microsoft Purview DLP policies can inspect supported network traffic through Azure Firewall, including text, files and AI interactions from servers, virtual machines and background services. This helps stop sensitive data going to cloud apps through browsers, apps and APIs, and sends signals to Insider Risk Management.
+
+### Retention-based archiving of SharePoint files
+- **Status:** Rolling out
+- **Last change:** 2026-12-04, Microsoft 365 Roadmap item marked as rolling out, general availability December 2026
+- **More info:** [Microsoft 365 Roadmap item 561208](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=561208)
+
+Purview Data Lifecycle Management retention policies can archive SharePoint files, not only keep or delete them. Inactive content moves to low-cost storage while staying discoverable for compliance. Compliance admins add the archive action to existing retention policies.
 
 ### Sensitivity label inheritance for Teams meeting artifacts
 - **Status:** Roadmap
