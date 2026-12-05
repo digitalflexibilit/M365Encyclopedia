@@ -1,13 +1,13 @@
 # Power BI
 
-Last updated: 2026-11-30
+Last updated: 2026-12-05
 
 ## Current features
 
 ### App-scoped Copilot
 - **Status:** Retiring
-- **Last change:** 2026-11-19, removal scheduled for January 2027 (November 2026 update)
-- **More info:** [See What's New in the November 2026 Power BI Update](https://learn.microsoft.com/en-us/power-bi/fundamentals/whats-new)
+- **Last change:** 2026-12-05, retirement set for January 15, 2027; 2026-11-19, removal scheduled for January 2027 (November 2026 update)
+- **More info:** [Microsoft Copilot in Power BI and Microsoft Fabric (preview)](https://learn.microsoft.com/en-us/fabric/iq/connectors/copilot-power-bi-fabric)
 
 App-scoped Copilot in Power BI workspace apps, and its app setting, will be removed in January 2027. App content, audiences and permissions do not change, and Copilot inside eligible reports stays available.
 
@@ -88,6 +88,13 @@ The Gantt chart shows task durations, progress and milestones on a time axis. Re
 
 List slicers can show as a dropdown with dismissible selection pills, configurable drawer size and search formatting. Show selected first pins active selections to the top of list and button slicers. Report creators use it to save space on a page.
 
+### Microsoft Copilot in Power BI and Fabric
+- **Status:** Preview
+- **Last change:** 2026-12-05, tenant setting switches to on by default on December 8, 2026
+- **More info:** [Microsoft Copilot in Power BI and Microsoft Fabric (preview)](https://learn.microsoft.com/en-us/fabric/iq/connectors/copilot-power-bi-fabric)
+
+A Microsoft Copilot entry point in the Power BI and Fabric navigation that answers questions over Power BI reports, semantic models and other Fabric items through Fabric IQ. Copilot Chat (basic) licenses are supported in this entry point and no Fabric capacity is needed, but users need access to the content. Fabric admins control it with the tenant setting "Users can access Microsoft Copilot available in Power BI and Fabric". It replaces standalone Power BI Copilot.
+
 ### Mobile page indicator
 - **Status:** GA
 - **Last change:** 2026-11-08, included in the October 2026 Power BI update
@@ -153,10 +160,10 @@ Data modelers define tables, relationships and shared business metrics in a sema
 
 ### Standalone Power BI Copilot
 - **Status:** Retiring
-- **Last change:** 2026-11-19, support planned to end by the end of January 2027 (November 2026 update)
-- **More info:** [See What's New in the November 2026 Power BI Update](https://learn.microsoft.com/en-us/power-bi/fundamentals/whats-new)
+- **Last change:** 2026-12-05, tenant setting switches to off by default on December 8, 2026 and retirement set for January 15, 2027; 2026-11-19, support planned to end by the end of January 2027 (November 2026 update)
+- **More info:** [Microsoft Copilot in Power BI and Microsoft Fabric (preview)](https://learn.microsoft.com/en-us/fabric/iq/connectors/copilot-power-bi-fabric)
 
-The standalone Copilot experience in Power BI on the web, in Teams and in Power BI mobile is planned to end by the end of January 2027. Copilot inside reports remains supported. Microsoft points to Copilot in Power BI and Fabric and to Fabric IQ in Microsoft 365 Copilot Chat as replacements.
+The standalone Copilot experience in Power BI on the web, in Teams and in Power BI mobile retires on January 15, 2027. On December 8, 2026 its tenant setting switches to off by default, and admins can turn it back on until retirement. Copilot inside reports remains supported. Microsoft Copilot in Power BI and Fabric is the replacement.
 
 ### Visual style presets
 - **Status:** GA

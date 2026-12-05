@@ -1,6 +1,6 @@
 # SharePoint
 
-Last updated: 2026-12-04
+Last updated: 2026-12-05
 
 ## Current features
 
@@ -188,7 +188,7 @@ The list agent creates a Microsoft List from a natural-language prompt and gener
 
 ### SharePoint tools in Work IQ
 - **Status:** Preview
-- **Last change:** 2026-11-19, public preview, highlighted at Ignite 2026
+- **Last change:** 2026-12-05, Microsoft 365 Roadmap item 570156 dated: general availability February 2027; 2026-11-19, public preview, highlighted at Ignite 2026
 - **More info:** [SharePoint Tools for Work IQ](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/sharepoint-iq)
 
 Gives Copilot and agents more than 60 SharePoint operations, such as working with lists and libraries, organizing files, approvals, version history and knowledge bases. Developers and makers use them through the Work IQ MCP interface with the WorkIQ.Read or WorkIQ.Act permission, and admins must enable Work IQ. Users' own SharePoint permissions and tenant policies still apply. Usage is billed in Copilot Credits.

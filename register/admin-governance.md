@@ -1,6 +1,6 @@
 # Admin and governance
 
-Last updated: 2026-12-04
+Last updated: 2026-12-05
 
 ## Current features
 
@@ -12,8 +12,8 @@ Last updated: 2026-12-04
 A place in the Microsoft 365 admin center that lists governance tasks, such as inactive or ownerless agents, so admins can review and clean them up.
 
 ### Agent 365 Business Analytics
-- **Status:** Preview
-- **Last change:** 2026-11-25, Interactive Insights (natural-language questions with summaries and charts) added to the Microsoft 365 Roadmap (item 577181): preview November 2026, general availability March 2027; general availability of the app planned for December 2026 (item 577548); 2026-11-17, rolling out in the Frontier program
+- **Status:** GA
+- **Last change:** 2026-12-05, roadmap item 577548 marked as launched, general availability December 2026; 2026-11-25, Interactive Insights (natural-language questions with summaries and charts) added to the Microsoft 365 Roadmap (item 577181): preview November 2026, general availability March 2027; general availability of the app planned for December 2026 (item 577548); 2026-11-17, rolling out in the Frontier program
 - **More info:** [How to use the Agent 365 Business Analytics Overview page (Frontier)](https://learn.microsoft.com/en-us/a365-business-analytics/overview)
 
 An app that connects AI spend, usage and value across Microsoft and non-Microsoft AI services, with cost forecasts, budget tracking and top cost drivers. Business leaders and IT see metrics such as success rate, satisfaction and estimated assisted hours. Interactive Insights lets users ask questions in natural language about AI adoption, engagement and consumption and get summaries, charts and reports. Insights for Microsoft services need at least one Microsoft 365 Copilot license in the tenant, and insights for non-Microsoft services need Agent 365 or Microsoft 365 E7.
@@ -88,6 +88,13 @@ Microsoft Purview auto-labeling can now label up to 500,000 SharePoint and OneDr
 
 A set of Microsoft-recommended security settings that a Global Administrator applies or simulates from Microsoft 365 admin center > Org settings > Security & privacy > Baseline security mode. The 2026 version adds controls such as making external users wait in the Teams lobby, blocking guests from eDiscovery roles and requiring MFA for guests. Azure and Windows settings are in private preview.
 
+### Claude models enabled by default in the EU, EFTA and UK
+- **Status:** Roadmap
+- **Last change:** 2026-12-05, change takes effect on December 9, 2026; the "All users for Microsoft 365 apps only" option is removed
+- **More info:** [Enable Claude models only for Copilot experiences in Microsoft 365 apps](https://learn.microsoft.com/en-us/copilot/implement/copilot-anthropic-apps)
+
+On December 9, 2026, Claude models from Anthropic will be turned on for all users in EU, EFTA and UK tenants that have not chosen an option for Anthropic under AI providers operating as Microsoft subprocessors, and in tenants that limited Claude to Copilot in Word, Excel and PowerPoint. Tenants that already made another choice keep it. Admins with the AI Administrator or Global Administrator role can change the setting in the Microsoft 365 admin center under Copilot > Settings.
+
 ### Claude models in the EU Data Boundary
 - **Status:** Roadmap
 - **Last change:** 2026-11-05, announced: processing moves into the EU Data Boundary by the end of 2026
@@ -157,6 +164,13 @@ Extends a SharePoint document library's default sensitivity label to files alrea
 - **More info:** [Learn about using Microsoft Purview Data Loss Prevention to protect interactions with Microsoft 365 Copilot, Copilot Chat, and Cowork](https://learn.microsoft.com/purview/dlp-microsoft365-copilot-location-learn-about)
 
 The Purview DLP policy location for Microsoft Copilot and Copilot Chat now also covers Copilot Cowork, so one policy applies to all three. Admins can stop Cowork from processing labeled files and emails, block prompts that contain sensitive information types and stop such prompts from going to web search. Blocking external email and custom policy tip links are not yet supported for Cowork. From a January 2027 preview, a "Content contains sensitive information types" condition with the "Restrict Copilot from processing content" action will also keep Cowork from grounding on files and emails already classified with those types, even when they are not labeled.
+
+### DLP for Copilot Studio agents
+- **Status:** Roadmap
+- **Last change:** 2026-12-05, added to the Microsoft 365 Roadmap: preview January 2027, general availability June 2027
+- **More info:** [Microsoft 365 Roadmap item 582697](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582697)
+
+Admins will be able to create Microsoft Purview DLP policies for the Agents location, scoped to specific agents built in Copilot Studio. Policies can block sensitive information in user prompts, agent responses and supported tool calls and results. Matches show up in DLP alerts and Activity Explorer.
 
 ### DLP for local AI agents on Windows
 - **Status:** Roadmap

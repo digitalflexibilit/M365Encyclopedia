@@ -1,6 +1,6 @@
 # Other Microsoft 365 apps
 
-Last updated: 2026-12-03
+Last updated: 2026-12-05
 
 ## Current features
 
@@ -60,6 +60,13 @@ Clipchamp Player on the web gets an updated Copilot experience. Viewers can ask 
 
 The Copilot Dashboard in Viva Insights classifies Copilot Chat prompts of licensed users into 13 categories and 41 subcategories, to show how people use Copilot Chat in their work. Admins and analysts use it to understand adoption. Replaces the four legacy prompt categories (Ask and find, Catch up, Draft and brainstorm, Other).
 
+### Ink Canvas
+- **Status:** Roadmap
+- **Last change:** 2026-12-05, added to the Microsoft 365 Roadmap, planned for April 2027 on desktop and web
+- **More info:** [Microsoft 365 Roadmap item 571190](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=571190)
+
+A new Microsoft 365 canvas for capturing and developing ideas with pen, touch and Copilot. Microsoft has shared few details beyond the roadmap description.
+
 ### Inline images in Viva Engage posts
 - **Status:** Roadmap
 - **Last change:** 2026-12-02, added to the Microsoft 365 Roadmap, planned for January 2027
@@ -80,6 +87,13 @@ A standalone Microsoft 365 app for schools and universities that brings Assignme
 - **More info:** [Introducing unified tasks and plans for Copilot and Microsoft 365](https://techcommunity.microsoft.com/blog/plannerblog/introducing-unified-tasks-and-plans-for-copilot-and-microsoft-365/4573958)
 
 The Microsoft To Do apps are scheduled to retire on June 30, 2027, as personal tasks move into Planner. New private tasks go to a private plan in Planner, and existing To Do tasks are visible in Planner but are not migrated. Users with a personal Microsoft account need to choose another app. Microsoft says a separate retirement notice will follow.
+
+### Visio Desktop MCP
+- **Status:** Preview
+- **Last change:** 2026-12-05, preview announced on December 1, 2026
+- **More info:** [What is Microsoft Visio Desktop MCP?](https://support.microsoft.com/en-us/visio/visio-desktop-mcp/what-is-visio-desktop-mcp)
+
+A local MCP server that lets AI clients such as GitHub Copilot in Visual Studio Code create, read and edit native Visio diagrams in the Visio desktop app on Windows, for example flowcharts, org charts and network diagrams. It needs an activated Visio desktop license such as Visio Plan 2, the .NET 10 SDK and a signed-in Windows session. The preview is for evaluation, not production use.
 
 ### Viva Engage plugin for Cowork
 - **Status:** GA

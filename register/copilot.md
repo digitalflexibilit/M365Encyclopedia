@@ -1,6 +1,6 @@
 # Microsoft 365 Copilot
 
-Last updated: 2026-12-04
+Last updated: 2026-12-05
 
 ## Current features
 
@@ -108,6 +108,13 @@ A Microsoft Graph API that lets admins manage spending policies, configure servi
 - **More info:** [Copilot Cowork is now generally available in GCC](https://techcommunity.microsoft.com/blog/publicsectorblog/copilot-cowork-is-now-generally-available-in-gcc-delegate-multi-step-work-inside/4574184)
 
 Copilot Cowork runs inside the GCC boundary for US government customers, using OpenAI models hosted in Azure Government; Anthropic models are not used there. Users need a Microsoft 365 Copilot license, with no separate Cowork license, and usage is billed through Copilot Credits. GCC High support follows.
+
+### Copilot in Edge sidebar and new tab page for government clouds
+- **Status:** Roadmap
+- **Last change:** 2026-12-05, added to the Microsoft 365 Roadmap, planned for January 2027
+- **More info:** [Microsoft 365 Roadmap item 582706](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582706)
+
+Copilot in the Microsoft Edge sidebar and on the Edge new tab page will become available in GCC, GCC High and DoD. Government users can then use Copilot next to the page they are viewing and from the new tab page, as commercial users already can.
 
 ### Copilot Managed Runtime
 - **Status:** GA
@@ -241,6 +248,13 @@ Fabric IQ grounds Copilot Chat and Cowork in trusted business data, including Po
 - **More info:** [Federated connectors overview](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview)
 
 Federated Copilot connectors, which read data from third-party services through MCP in real time, can now also create, update and delete data in those services from Copilot Chat, for example turning an email into an issue or updating a CRM record. Actions run with the user's own permissions, and each write or delete needs the user's approval (allow once, for the conversation, or always). Admins review a connector's tools and can disable it in the Microsoft 365 admin center; Researcher stays read-only.
+
+### Generative UI responses
+- **Status:** Roadmap
+- **Last change:** 2026-12-05, added to the Microsoft 365 Roadmap, planned for December 2026 on desktop and web
+- **More info:** [Microsoft 365 Roadmap item 581864](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=581864)
+
+Copilot will answer with more visual and interactive responses that are generated for the question, so users can explore information, compare options and take action from the response. Planned for Copilot on desktop and the web in the worldwide cloud.
 
 ### Google Workspace plugins for Copilot
 - **Status:** GA
@@ -377,7 +391,7 @@ Gives custom agents built on Work IQ the same document understanding that Copilo
 
 ### Work IQ listen capability
 - **Status:** Preview
-- **Last change:** 2026-11-17, announced at Ignite 2026
+- **Last change:** 2026-12-05, Microsoft 365 Roadmap item 570867 dated: preview December 2026, general availability January 2027; 2026-11-17, announced at Ignite 2026
 - **More info:** [What's new in Work IQ at Ignite 2026: agents that get work done](https://techcommunity.microsoft.com/blog/microsoft_365blog/whats-new-in-work-iq-at-ignite-2026-agents-that-get-work-done/4572219)
 
 Agents that use Work IQ can react to events, such as a new message or a business event, without a person starting the conversation and without polling for updates. Makers and developers use it to build proactive agents.

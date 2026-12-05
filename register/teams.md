@@ -1,6 +1,6 @@
 # Microsoft Teams
 
-Last updated: 2026-12-04
+Last updated: 2026-12-05
 
 ## Current features
 
@@ -19,9 +19,9 @@ Team owners can link channels to a tag, so people added to the tag automatically
 Agents built for Teams can now stream their reply while it is generated, in every conversation type. Users see informative updates under the message the agent is replying to. Developers update to the latest Teams SDK, or set `replyToId` when using the REST API outside one-on-one chats.
 
 ### Agentic Users
-- **Status:** Preview
-- **Last change:** 2026-11-17, public preview announced at Ignite 2026
-- **More info:** [New Capabilities for Building Digital Teammates in Microsoft Teams](https://devblogs.microsoft.com/microsoft365dev/new-capabilities-for-building-digital-teammates-in-microsoft-teams/)
+- **Status:** GA
+- **Last change:** 2026-12-05, listed as generally available in the Teams What's New roundup for October to December 2026; 2026-11-17, public preview announced at Ignite 2026
+- **More info:** [What's New in Microsoft Teams | October - December 2026](https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--october---december-2026/4572650)
 
 Agents get their own Microsoft Entra account, so they join teams under their own name with an accountable owner. People can find them, add them to chats, channels and meetings, and @mention them like colleagues, and agents can contribute proactively within organizational limits. Admins approve agents, set their access, review their activity in Microsoft Agent 365 and can disable them. Developers build them with the Teams SDK from an agent blueprint.
 
@@ -32,9 +32,16 @@ Agents get their own Microsoft Entra account, so they join teams under their own
 
 Users get Copilot-powered scheduled prompt templates in the Workflows app on Windows and Mac. Admins control access in Teams app management settings, and the feature is off unless the Workflows app is enabled.
 
+### AI-generated values in workflow fields
+- **Status:** Roadmap
+- **Last change:** 2026-12-05, added to the Microsoft 365 Roadmap, planned for January 2027
+- **More info:** [Microsoft 365 Roadmap item 582564](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582564)
+
+When building a workflow in the Workflows app in Teams, users can describe in plain language what a supported field should contain. AI fills in the value when the workflow runs, using information from earlier steps, so users do not have to pick the right dynamic content by hand.
+
 ### Allowed external meeting bots
 - **Status:** Roadmap
-- **Last change:** 2026-11-25, allow list (item 580451) and bot detection and activity reports (item 582050) added to the Microsoft 365 Roadmap, planned for January 2027
+- **Last change:** 2026-12-05, allow list (item 580451) moved to March 2027; 2026-11-25, allow list (item 580451) and bot detection and activity reports (item 582050) added to the Microsoft 365 Roadmap, planned for January 2027
 - **More info:** [Microsoft 365 Roadmap item 580451](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=580451)
 
 Admins can set a list of external meeting bots, such as notetakers, that may join meetings hosted in the organization, and block all other bots or send them to the lobby. Allowed bots are treated as regular external participants and meeting policies apply. A report in the Teams admin center will show detected external bots and their meeting access.
@@ -136,6 +143,13 @@ Registration capacity for town halls and webinars grows with the event's attende
 - **More info:** [Microsoft 365 Roadmap item 576199](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=576199)
 
 The Teams compose box will accept more Markdown syntax, so users can structure and format messages while typing Markdown. Planned for Teams on Windows, Mac and web.
+
+### Explicit consent for phone (PSTN) participants
+- **Status:** Rolling out
+- **Last change:** 2026-12-05, explicit consent in one-to-one PSTN calls rolling out (item 577543, December 2026); coverage of Copilot added to the Microsoft 365 Roadmap (item 582700), planned for January 2027
+- **More info:** [Microsoft 365 Roadmap item 582700](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582700)
+
+When an explicit consent policy applies, people who join a Teams call or meeting by phone hear a prompt and press 1 to consent and speak or 2 to decline and stay muted. This now works in one-to-one PSTN calls, and one decision will cover recording, transcription and Copilot, so participants are not asked again in the same call. Admins set it in the Teams calling and meeting policies.
 
 ### Explicit mode for Information Barriers in Teams
 - **Status:** Preview
@@ -269,6 +283,13 @@ Teams checks URLs in chats, channels and meeting messages, including URLs embedd
 - **More info:** [Microsoft 365 Roadmap item 581893](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=581893)
 
 A shared countdown timer for meetings in Microsoft Teams Rooms on Windows. People start, pause, resume or cancel it from the room touch console, and the countdown shows on the front-of-room display and in participants' meeting views. Requires a Teams Rooms Pro license.
+
+### Microsoft 365 Copilot in Teams workflows
+- **Status:** Roadmap
+- **Last change:** 2026-12-05, added to the Microsoft 365 Roadmap, planned for January 2027
+- **More info:** [Microsoft 365 Roadmap item 582104](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582104)
+
+Users can add Microsoft 365 Copilot steps to workflows in Teams, from templates or custom workflows, to summarize information, generate content and transform data. Human review steps can be added to keep people in control.
 
 ### New meeting controls
 - **Status:** Rolling out
@@ -404,9 +425,9 @@ On Microsoft Teams Rooms on Android with two displays, content shared through HD
 On mobile, a SharePoint page or news link selected in a Teams chat or channel opens in the SharePoint app in Teams, when the user has access to it, instead of the mobile browser.
 
 ### Side conversations during meetings
-- **Status:** Roadmap
-- **Last change:** 2026-12-02, listed on the Microsoft 365 Roadmap, planned for January 2027
-- **More info:** [Microsoft 365 Roadmap item 573156](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=573156)
+- **Status:** Rolling out
+- **Last change:** 2026-12-05, rolling out broadly on desktop, web and mobile (Microsoft 365 Insider blog, December 2); 2026-12-02, listed on the Microsoft 365 Roadmap, planned for January 2027
+- **More info:** [Chat with specific people during a Microsoft Teams meeting](https://techcommunity.microsoft.com/blog/microsoft365insiderblog/chat-with-specific-people-during-a-microsoft-teams-meeting/4570284)
 
 Participants can start one-to-one or small-group conversations from inside a meeting to ask questions or coordinate next steps without interrupting the main discussion. Planned for desktop, web and mobile in commercial and government clouds.
 
@@ -418,9 +439,9 @@ Participants can start one-to-one or small-group conversations from inside a mee
 Helps detect deepfake participants in Teams meetings. Admins pick a certified third-party detection provider, grant consent to its app and turn detection on in a meeting policy; the provider's bot then joins scheduled and recurring meetings to analyze audio and video. Organizers get an alert and can remove the flagged participant. Events, calls and end-to-end encrypted meetings are not supported, and the provider's own license is needed.
 
 ### Threaded replies, plans and HTML widgets for agents
-- **Status:** Preview
-- **Last change:** 2026-11-17, public preview announced at Ignite 2026
-- **More info:** [New Capabilities for Building Digital Teammates in Microsoft Teams](https://devblogs.microsoft.com/microsoft365dev/new-capabilities-for-building-digital-teammates-in-microsoft-teams/)
+- **Status:** GA
+- **Last change:** 2026-12-05, listed as generally available in the Teams What's New roundup for October to December 2026; 2026-11-17, public preview announced at Ignite 2026
+- **More info:** [What's New in Microsoft Teams | October - December 2026](https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--october---december-2026/4572650)
 
 New building blocks for agents in Teams: each task in a one-on-one agent chat gets its own thread, agents can show plans and progress for multistep tasks, and responses can embed interactive HTML widgets. Extended Markdown with tables, code, checklists and citations is available now. Socket mode lets developers test an agent without a public HTTPS endpoint.
 
@@ -446,8 +467,8 @@ Two presenters can share a screen or window at the same time in a Teams meeting,
 Teams Rooms on Android can show up to two shared screens side by side, with an expanded view to focus on one and a label for who is presenting each screen. Layouts are tuned for rooms with one or two displays. Needs Teams Rooms Pro.
 
 ### View files and conversations side by side
-- **Status:** Roadmap
-- **Last change:** 2026-11-25, announced: general availability from late December 2026 to early January 2027
+- **Status:** Rolling out
+- **Last change:** 2026-12-05, roadmap status changed to rolling out, general availability December 2026; 2026-11-25, announced: general availability from late December 2026 to early January 2027
 - **More info:** [Microsoft 365 Roadmap item 574094](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=574094)
 
 When a user opens a PDF, Markdown or HTML file from a chat or channel message, the conversation opens next to the file at the message where it was shared. Users can read and reply without closing the preview. Available in Teams for Windows, Mac and the web, including GCC, GCC High and DoD.
