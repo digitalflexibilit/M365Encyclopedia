@@ -1,6 +1,6 @@
 # Microsoft 365 Copilot
 
-Last updated: 2026-12-05
+Last updated: 2026-12-06
 
 ## Current features
 
@@ -249,6 +249,13 @@ Fabric IQ grounds Copilot Chat and Cowork in trusted business data, including Po
 
 Federated Copilot connectors, which read data from third-party services through MCP in real time, can now also create, update and delete data in those services from Copilot Chat, for example turning an email into an issue or updating a CRM record. Actions run with the user's own permissions, and each write or delete needs the user's approval (allow once, for the conversation, or always). Admins review a connector's tools and can disable it in the Microsoft 365 admin center; Researcher stays read-only.
 
+### Full refresh of custom Copilot connector data sources
+- **Status:** Roadmap
+- **Last change:** 2026-12-06, on the Microsoft 365 Roadmap (ID 498910), planned for May 2027
+- **More info:** [Microsoft 365 Roadmap item 498910](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=498910)
+
+Admins and developers will be able to run a full refresh of a custom Copilot connector's data source through Microsoft Graph APIs. Items deleted in the source are removed during the full sync, so admins no longer need separate delete API calls to keep the index current.
+
 ### Generative UI responses
 - **Status:** Roadmap
 - **Last change:** 2026-12-05, added to the Microsoft 365 Roadmap, planned for December 2026 on desktop and web
@@ -368,6 +375,13 @@ From 1 December 2026, usage-based billing is on by default for new Microsoft 365
 
 Users with a Microsoft 365 Copilot license who reach a model usage limit in Copilot Chat or in Word, Excel and PowerPoint can switch to Auto at no extra cost, or keep their chosen model and pay with Copilot Credits if usage-based billing is on for them. A credits icon shows when the current experience is metered, and the prompt /cost shows session usage. Admins allow it through the service "Models with usage-based billing in Chat and Office" in a spending policy.
 
+### Work IQ agent capabilities
+- **Status:** Roadmap
+- **Last change:** 2026-12-06, roadmap items updated on 4 December 2026: Retrieve, Upload, Human in the loop, A2A and MCP long-running tasks and elicitation, custom agents and third-party calls, and federated connectors planned for January 2027; Execute (recipes) planned for February 2027
+- **More info:** [Microsoft 365 Roadmap: Work IQ](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=Work%20IQ)
+
+A set of planned Work IQ capabilities for developers and agent builders. Agents will be able to retrieve Microsoft 365 content and context, upload files to Microsoft 365 locations, run reusable recipes that combine tools and actions, and pause for a person's input or approval. A2A and MCP tasks will support long-running work with progress tracking and cancellation, and can ask for missing information or authorization and then resume. Work IQ will also call custom agents and third-party tools, and use federated connectors to reach more enterprise data.
+
 ### Work IQ API declarative agent access
 - **Status:** Rolling out
 - **Last change:** 2026-10-27, listed in Copilot release notes
@@ -409,6 +423,13 @@ A Work IQ plugin brings Microsoft 365 work context, such as mail, meetings and f
 - **More info:** [Microsoft 365 Roadmap item 572674](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=572674)
 
 Authorized apps and agents can read the transcript of a supported Teams meeting or call while it is in progress, through Work IQ and the Model Context Protocol (MCP). Developers combine the live conversation with business data for things like recommendations, support assistance and action-item capture. It uses an active Teams transcript, needs the right permissions and consent, and does not start transcription by itself.
+
+### Workforce Insights Agent
+- **Status:** Roadmap
+- **Last change:** 2026-12-06, on the Microsoft 365 Roadmap (ID 515145), planned for February 2027
+- **More info:** [Microsoft 365 Roadmap item 515145](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=515145)
+
+An agent in Microsoft 365 Copilot that gives admins a workspace to set organizational definitions, data descriptions and business context, and to check how Copilot reasons over them for questions about people and the organization. The goal is more accurate answers from organizational data. The settings will first apply to some Copilot experiences and later to all of them.
 
 ### Workforce requests in Microsoft 365 Copilot
 - **Status:** GA

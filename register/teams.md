@@ -1,6 +1,6 @@
 # Microsoft Teams
 
-Last updated: 2026-12-05
+Last updated: 2026-12-06
 
 ## Current features
 
@@ -241,6 +241,13 @@ The on-device admin settings on Teams Rooms on Android get a clearer structure, 
 - **More info:** [Microsoft 365 Roadmap item 581892](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=581892)
 
 In meetings on Teams Rooms on Android with Cloud IntelliFrame, Teams recognizes enrolled people in the room, adds them to the meeting roster and frames them on camera, so remote attendees see who is present. Users enroll a face profile in Teams settings, the organization must allow facial recognition, and a Teams Rooms Pro license is needed.
+
+### IntelliFrame AI data channel for intelligent cameras
+- **Status:** Roadmap
+- **Last change:** 2026-12-06, on the Microsoft 365 Roadmap (ID 564969), planned for February 2027
+- **More info:** [Microsoft 365 Roadmap item 564969](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=564969)
+
+On Teams Rooms on Windows with certified AI-capable cameras, IntelliFrame processes video on the camera itself. Remote participants get faster active speaker framing, people recognition with name labels and more responsive meeting views, also on weak networks. Requires a Teams Rooms Pro license.
 
 ### Intelligent call delegation
 - **Status:** Preview

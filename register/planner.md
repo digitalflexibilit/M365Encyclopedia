@@ -1,6 +1,6 @@
 # Planner
 
-Last updated: 2026-12-02
+Last updated: 2026-12-06
 
 ## Current features
 
@@ -27,10 +27,10 @@ The keyword filter in Planner will search beyond task titles, including labels, 
 
 ### Planner Agent
 - **Status:** Rolling out
-- **Last change:** 2026-12-02, Planner Agent chat added to basic plans (Copilot release notes of 1 December 2026); 2026-11-12, AI-generated status reports rolling out (Roadmap ID 567886); 2026-09, Planner Agent chat added; 2026-08, Planner Agent in group-based basic plans
+- **Last change:** 2026-12-06, saving AI-generated filters from Planner Agent chat added to the Microsoft 365 Roadmap (ID 566314), planned for March 2027; 2026-12-02, Planner Agent chat added to basic plans (Copilot release notes of 1 December 2026); 2026-11-12, AI-generated status reports rolling out (Roadmap ID 567886); 2026-09, Planner Agent chat added; 2026-08, Planner Agent in group-based basic plans
 - **More info:** [Turn off or restrict access to Planner Agent and Planner Agent chat in Planner](https://learn.microsoft.com/planner/turn-off-planner-agent)
 
-Planner Agent automates plan creation, task execution and status reporting for teams, and is available in basic and premium group-based plans. Planner Agent chat, now in basic as well as premium plans, lets users ask questions and update tasks in natural language. Users can ask Planner Agent for a status report on overall status, progress, risks and next steps, and set the audience, tone, length and sections. Users need a Microsoft Copilot license, and admins control access with Set-PlannerConfiguration -AllowPlannerCopilot. Replaces Copilot in Planner.
+Planner Agent automates plan creation, task execution and status reporting for teams, and is available in basic and premium group-based plans. Planner Agent chat, now in basic as well as premium plans, lets users ask questions and update tasks in natural language; users will be able to save the filters it generates for later use on their plans. Users can ask Planner Agent for a status report on overall status, progress, risks and next steps, and set the audience, tone, length and sections. Users need a Microsoft Copilot license, and admins control access with Set-PlannerConfiguration -AllowPlannerCopilot. Replaces Copilot in Planner.
 
 ### Planner Plugin for Copilot Cowork
 - **Status:** GA

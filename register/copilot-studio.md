@@ -1,6 +1,6 @@
 # Copilot Studio
 
-Last updated: 2026-11-25
+Last updated: 2026-12-06
 
 ## Current features
 
@@ -116,6 +116,13 @@ Makers build Copilot Studio agents and workflows locally with their own developm
 
 A published agent can be exposed as a remote Model Context Protocol (MCP) server or as an Agent2Agent (A2A) agent, so IDEs, tools and other orchestrators can call it. Clients sign in with Microsoft Entra ID on behalf of the user, and Copilot Studio checks that the user has access to the agent. An admin or maker creates an app registration with the Copilot Studio delegated permissions first.
 
+### Memory for agents
+- **Status:** Rolling out
+- **Last change:** 2026-12-06, general availability rolling out (November 2026 Copilot Studio what's new); may still be in preview in some regions
+- **More info:** [Memory (Microsoft Copilot)](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/memory-overview)
+
+Agents powered by the Microsoft Copilot harness remember a person's role, preferences, corrections and ongoing work across conversations, so users don't need to repeat themselves. Memories are short notes kept per user account, and each person can see only their own. The agent treats memories as background, not instructions, and follows the current conversation when they conflict. Agents with their own account use shared memory instead.
+
 ### Microsoft Copilot harness
 - **Status:** GA
 - **Last change:** 2026-11-17, generally available, announced at Ignite 2026
@@ -157,6 +164,34 @@ A Copilot Studio workflow can be owned by a service principal (a Microsoft Entra
 - **More info:** [Manage and delete skills in an agent](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/skills-manage)
 
 Makers can browse and add skills that admins or skill owners shared through the marketplace, and share their own skills with specific people, groups or the whole organization. Recipients are notified when a shared skill is updated and can choose to move to the new version. Applies to agents on the Microsoft Copilot harness.
+
+### Sharing controls for agents with embedded maker credentials
+- **Status:** GA
+- **Last change:** 2026-12-06, listed in the November 2026 Copilot Studio what's new
+- **More info:** [Configure sharing agents with embedded maker credentials](https://learn.microsoft.com/en-us/microsoft-copilot-studio/configure-sharing-agents-embedded-maker-credentials)
+
+An environment setting in the Power Platform admin center that stops shared agents from running actions with the maker's own credentials. In "All sharing allowed" mode, makers are warned about unsafe connections; in "Safe sharing enforced" mode, an unsafe agent can't be newly shared or published. Admins set it per environment under Settings, Features, and it does not unshare existing agents.
+
+### Success criteria for workflow agents
+- **Status:** Preview
+- **Last change:** 2026-12-06, preview listed in the November 2026 Copilot Studio what's new, for inline agents in early release cycle environments
+- **More info:** [Set success criteria for workflow agents (preview)](https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/agent-success-criteria)
+
+Makers write one or more measurable outcomes, such as "the reply includes the order number and a delivery date", for an agent node in a workflow. After each run, the agent's work is checked against each criterion and marked passed, failed or not measurable, with a reason. Makers review single runs in Activity and the pass rate over 7, 14 or 28 days in Monitor. Checks are AI-generated and use Copilot Credits.
+
+### Task agents
+- **Status:** Preview
+- **Last change:** 2026-12-06, listed in the November 2026 Copilot Studio what's new; available in early release cycle environments
+- **More info:** [Use task agents (Microsoft Copilot)](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/task-agents-overview)
+
+An agent powered by the Microsoft Copilot harness can hand a focused assignment, such as independent research, analysis of one document or a review of a draft, to a task agent and use the result. Makers guide when to delegate through the agent's instructions or a skill, so they don't need to build and publish a separate connected agent for each assignment. Each task agent has its own context window, shares the parent's tools and workspace, and can run in parallel with others. Task agents can increase Copilot Credit consumption.
+
+### Teams Phone Agent integration for voice agents
+- **Status:** GA
+- **Last change:** 2026-12-06, general availability for agents on the Customer Conversation harness and the standard harness, with Japan added as a supported region for the standard harness (November 2026 Copilot Studio what's new)
+- **More info:** [Integrate voice agents with Teams Phone Agent](https://learn.microsoft.com/en-us/microsoft-copilot-studio/voice-teams-phone-agent)
+
+Organizations connect a Copilot Studio voice agent to Teams Phone Agent so callers are handed off to it for specialized tasks such as billing, prescription refills or order status. Makers publish the agent to the Teams Phone Agent channel, and admins assign it to a dial key or voice command in the Teams admin center, with tags to pass transfer targets. It needs Copilot Studio tenant and user licenses and the right Teams Phone licenses. Admins can turn off the channel in the Power Platform admin center.
 
 ### Triggers for autonomous agents
 - **Status:** Preview

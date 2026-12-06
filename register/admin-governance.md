@@ -1,6 +1,6 @@
 # Admin and governance
 
-Last updated: 2026-12-05
+Last updated: 2026-12-06
 
 ## Current features
 
@@ -405,10 +405,10 @@ Admins with the right Purview roles will be able to let SharePoint version manag
 
 ### Work IQ enterprise controls
 - **Status:** Preview
-- **Last change:** 2026-11-17, announced at Ignite 2026, preview
+- **Last change:** 2026-12-06, granular MCP policies added to the Microsoft 365 Roadmap (ID 570671), planned for February 2027; 2026-11-17, announced at Ignite 2026, preview
 - **More info:** [What's new in Work IQ at Ignite 2026: agents that get work done](https://techcommunity.microsoft.com/blog/microsoft_365blog/whats-new-in-work-iq-at-ignite-2026-agents-that-get-work-done/4572219)
 
-Admins can set a tenant-wide ceiling for agent actions in Work IQ, for example read, create and update but not delete, that per-agent policies cannot exceed. Separate WorkIQ.Read and WorkIQ.Act permissions let policies allow, block or require a person's approval for an action.
+Admins can set a tenant-wide ceiling for agent actions in Work IQ, for example read, create and update but not delete, that per-agent policies cannot exceed. Separate WorkIQ.Read and WorkIQ.Act permissions let policies allow, block or require a person's approval for an action. Planned granular MCP policies will restrict MCP access to trusted platforms, workloads and supported operations.
 
 ## Retired / replaced
 
