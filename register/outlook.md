@@ -1,6 +1,6 @@
 # Outlook
 
-Last updated: 2026-12-04
+Last updated: 2026-12-07
 
 ## Current features
 
@@ -108,6 +108,13 @@ When a user opens an email that contains a meeting invitation, a Copilot card at
 - **More info:** [Microsoft 365 Roadmap item 579190](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=579190)
 
 New Outlook for Windows and Outlook on the web show how much mailbox storage recoverable items use. Users can see this before they reach a limit and decide how to manage their mailbox.
+
+### Reply with a template in rules
+- **Status:** Rolling out
+- **Last change:** 2026-12-07, rolling out in new Outlook for Windows and Outlook on the web
+- **More info:** [Microsoft 365 Roadmap item 567318](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=567318)
+
+End users can create an inbox rule that automatically replies to matching incoming messages with a template they have set up. It brings the "reply using a specific template" rule action from classic Outlook to new Outlook for Windows and Outlook on the web.
 
 ### Schedule with Copilot in classic Outlook
 - **Status:** Rolling out

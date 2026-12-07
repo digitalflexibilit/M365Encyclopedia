@@ -1,6 +1,6 @@
 # SharePoint
 
-Last updated: 2026-12-05
+Last updated: 2026-12-07
 
 ## Current features
 
@@ -199,6 +199,20 @@ Gives Copilot and agents more than 60 SharePoint operations, such as working wit
 - **More info:** [SharePoint Framework roadmap](https://learn.microsoft.com/en-us/sharepoint/dev/spfx/roadmap)
 
 A new SharePoint Framework model in which an SPFx solution controls a site's full welcome page as a single-page application, instead of only a section of a SharePoint page. The site keeps its libraries, lists, permissions and other features. Intended for developers who build custom site experiences; Microsoft says the solutions can also be exposed in Teams and Copilot.
+
+### Skills in Copilot in SharePoint
+- **Status:** Roadmap
+- **Last change:** 2026-12-07, Microsoft 365 Roadmap item 567668 planned for December 2026, documentation published
+- **More info:** [Extend Copilot in SharePoint with skills](https://learn.microsoft.com/en-us/sharepoint/copilot-in-sharepoint-skills)
+
+Users ask Copilot in SharePoint to turn a repeatable multistep workflow into a skill that it can reuse in later prompts. A personal skill is stored in the user's OneDrive and works across sites; a site skill is stored in the site's Agent Assets library and is managed by site owners under Settings, Site skills. Users need Edit permission to create a skill and View permission to run one, and skills never expand a user's permissions.
+
+### Structured document generation
+- **Status:** GA
+- **Last change:** 2026-12-07, highlighted in the December 2026 Copilot in SharePoint update with collection forms and PDF output; roadmap item 545896 launched in October 2026
+- **More info:** [Generate structured documents in a SharePoint document library](https://learn.microsoft.com/en-us/sharepoint/copilot-in-sharepoint-structured-document-generation)
+
+Content managers turn a Word template in a SharePoint library into a form; Copilot suggests the fields and conditional sections. Anyone with the form link fills it in, and SharePoint creates a new Word or PDF document from the template with a unique reference number and the values stored as library metadata. Creating forms requires a Microsoft 365 Copilot license and Edit permission on the library. Power Automate triggers and actions for these forms are in preview.
 
 ### Tenant-wide version trimming
 - **Status:** Preview
