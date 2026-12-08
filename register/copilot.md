@@ -1,6 +1,6 @@
 # Microsoft 365 Copilot
 
-Last updated: 2026-12-06
+Last updated: 2026-12-08
 
 ## Current features
 
@@ -41,10 +41,10 @@ Cowork applies an organization's named brand kit, with colors, fonts and brand v
 
 ### Business Apps in Work IQ
 - **Status:** Preview
-- **Last change:** 2026-11-26, Power Apps model-driven apps available as Business Apps in Work IQ (Microsoft 365 Roadmap item 571888, launched); 2026-11-14, Microsoft 365 Roadmap item 573293 adds access from Copilot Cowork, planned for December 2026
+- **Last change:** 2026-12-08, Dynamics 365 and Power Apps data as a knowledge source in Agent Builder launched (Microsoft 365 Roadmap item 573289); 2026-11-26, Power Apps model-driven apps available as Business Apps in Work IQ (Microsoft 365 Roadmap item 571888, launched); 2026-11-14, Microsoft 365 Roadmap item 573293 adds access from Copilot Cowork, planned for December 2026
 - **More info:** [Business apps in Work IQ](https://learn.microsoft.com/en-us/power-apps/maker/data-platform/business-applications-work-iq)
 
-Brings business context from Dynamics 365 and Power Apps into Copilot and agents, with governed actions. Used by makers and admins who want agents to act on business data. Copilot Cowork users will also be able to reach business applications through Work IQ and use business skills to complete business processes. Power Apps model-driven apps can be used through the Work IQ tool in Copilot Studio or through Work IQ MCP chat to list, read, create, update and delete records, with explicit user confirmation before changes are submitted.
+Brings business context from Dynamics 365 and Power Apps into Copilot and agents, with governed actions. Used by makers and admins who want agents to act on business data. Copilot Cowork users will also be able to reach business applications through Work IQ and use business skills to complete business processes. Power Apps model-driven apps can be used through the Work IQ tool in Copilot Studio or through Work IQ MCP chat to list, read, create, update and delete records, with explicit user confirmation before changes are submitted. Makers can also select Dynamics 365 and Power Apps data as a read-only knowledge source for agents in Agent Builder, once an admin has enabled Business Applications in Work IQ.
 
 ### Business skill learning from existing systems
 - **Status:** Preview
@@ -87,6 +87,13 @@ Code lets users describe an app, tracker, dashboard or automation in natural lan
 - **More info:** [Microsoft 365 Copilot release notes](https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes)
 
 Admins can include or exclude specific Confluence spaces and use CQL query strings to limit which Confluence Cloud pages the Copilot connector syncs. This keeps irrelevant or sensitive pages out of Copilot answers.
+
+### Copilot app mode handoffs
+- **Status:** Rolling out
+- **Last change:** 2026-12-08, Microsoft 365 Roadmap item rolling out (planned November 2026)
+- **More info:** [Microsoft 365 Roadmap item 577841](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=577841)
+
+When a prompt in Chat in the Microsoft 365 Copilot app fits another mode better, such as Cowork, Copilot shows a suggestion card that explains why and offers to switch. The chat conversation is attached to the prompt in the new mode so context is kept. Used by end users.
 
 ### Copilot Chat regenerate response
 - **Status:** Rolling out

@@ -1,6 +1,6 @@
 # Microsoft Teams
 
-Last updated: 2026-12-06
+Last updated: 2026-12-08
 
 ## Current features
 
@@ -10,6 +10,13 @@ Last updated: 2026-12-06
 - **More info:** [Microsoft 365 Roadmap item 577174](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=577174)
 
 Team owners can link channels to a tag, so people added to the tag automatically become members of those channels. It keeps channel membership in line with changing groups and reduces manual work.
+
+### Agent recommendations for apps used in your organization
+- **Status:** GA
+- **Last change:** 2026-12-08, listed in Teams admin release notes (December 2, 2026)
+- **More info:** [Manage recommended agents for existing applications in Teams](https://learn.microsoft.com/en-us/microsoftteams/agents-existing-applications)
+
+Admins see, in the Teams admin center under Manage apps, Teams agents for third-party applications that users already sign in to with their work accounts. They can make a recommended agent available to or install it for everyone, chosen groups or recent users of the application, and optionally add future users automatically. Recommendations are off by default and use Microsoft Purview Audit sign-in data after the admin gives consent.
 
 ### Agent response streaming in all conversation types
 - **Status:** GA
@@ -109,6 +116,13 @@ Admins can choose which file types Weaponizable File Protection blocks in Teams,
 
 Admins can customize part of the notification text that users see when a call is recorded or transcribed. Organizations use it to add their own privacy or compliance wording. Available on Windows and Mac.
 
+### Decline a call with a message on mobile
+- **Status:** Rolling out
+- **Last change:** 2026-12-08, Microsoft 365 Roadmap item rolling out, December 2026
+- **More info:** [Microsoft 365 Roadmap item 577176](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=577176)
+
+From the incoming call screen in Teams on mobile, users can decline a call and send the caller a predefined message at the same time, for example that they are unavailable or will call back.
+
 ### Default meeting templates
 - **Status:** Rolling out
 - **Last change:** 2026-11-12, roadmap status changed to rolling out, November 2026
@@ -122,6 +136,13 @@ Admins set meeting settings, including protection settings, that apply automatic
 - **More info:** [Microsoft 365 Roadmap item 570648](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=570648)
 
 Teams admins see utilization analytics for bookable desks in the Teams Pro Management portal, like the analytics for meeting rooms. A desk needs at least one associated peripheral device and a Teams Shared Space or Teams Shared Space - Single Space license.
+
+### Event group chat on Teams Rooms on Android
+- **Status:** GA
+- **Last change:** 2026-12-08, listed in Teams admin release notes (December 2, 2026)
+- **More info:** [Release notes for Microsoft Teams admin features](https://learn.microsoft.com/en-us/officeupdates/teams-admin)
+
+During webinars and structured meetings, organizers, co-organizers and presenters can open the private event group chat for event management from a Teams Rooms on Android device, and switch to a separate chat with attendees. Available in rooms with a Teams Rooms Pro license.
 
 ### Event Highlights
 - **Status:** Roadmap
@@ -256,6 +277,13 @@ On Teams Rooms on Windows with certified AI-capable cameras, IntelliFrame proces
 
 An AI voice agent answers a user's incoming Teams calls, asks why the caller is calling, routes urgent calls through, sends suspected spam to voicemail and can schedule follow-ups through Microsoft Bookings. Users monitor calls live and get a summary afterwards. Admins control it with Intelligent call delegation policies in the Teams admin center. Users need a Microsoft Copilot license, and usage is billed in Copilot Credits through a spending policy.
 
+### Intelligent insights for meeting quality
+- **Status:** GA
+- **Last change:** 2026-12-08, listed in Teams admin release notes (December 2, 2026)
+- **More info:** [Release notes for Microsoft Teams admin features](https://learn.microsoft.com/en-us/officeupdates/teams-admin)
+
+AI-based insights in the Teams admin center show IT admins emerging meeting quality patterns, which users and locations are affected, likely causes and recommended actions. This helps admins find and fix meeting quality problems earlier.
+
 ### Intelligent recap without saving the transcript
 - **Status:** GA
 - **Last change:** 2026-11-12, roadmap status Launched, October 2026
@@ -283,6 +311,13 @@ In Teams for the web and the Teams PWA, a call can open in a simplified window t
 - **More info:** [Malicious URL protection in Microsoft Teams](https://learn.microsoft.com/microsoftteams/malicious-url-protection-teams)
 
 Teams checks URLs in chats, channels and meeting messages, including URLs embedded in QR codes, against threat intelligence and shows a warning to the sender and all recipients when a link looks malicious. It warns but does not block links on click. It is part of Teams baseline protection with no extra license, and admins of existing tenants can turn it off or on under Messaging settings in the Teams admin center.
+
+### Manage call groups on mobile
+- **Status:** Rolling out
+- **Last change:** 2026-12-08, Microsoft 365 Roadmap item rolling out, December 2026
+- **More info:** [Microsoft 365 Roadmap item 578860](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=578860)
+
+Users can create and manage their call group in Teams on mobile: add or remove members, set how the group rings, and choose to forward incoming calls to the group or ring them at the same time.
 
 ### Meeting timers in Teams Rooms on Windows
 - **Status:** Roadmap
@@ -390,8 +425,8 @@ Admins use a meeting policy to decide whether profane words are masked in live t
 Attendees at Teams events with up to 100,000 people can send and see reactions and raise their hand. Organizers can let someone with a raised hand turn on their microphone and camera to ask a question.
 
 ### Real-time queue metrics in the Queues app on mobile
-- **Status:** Roadmap
-- **Last change:** 2026-11-11, added to roadmap, planned for December 2026
+- **Status:** Rolling out
+- **Last change:** 2026-12-08, roadmap status changed to rolling out, December 2026; 2026-11-11, added to roadmap, planned for December 2026
 - **More info:** [Microsoft 365 Roadmap item 579859](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=579859)
 
 Call queue agents and supervisors see live call queue metrics in the Queues app on iOS and Android. They can check queue activity and decide on their availability without switching to the desktop app.
@@ -417,6 +452,13 @@ End users who decline an unexpected or suspicious invitation to join another org
 
 Admins can require every participant to give explicit consent, for example to the organization's own terms and conditions, before joining any meeting hosted in the organization. The setting is configured in the Teams admin center.
 
+### Shared call history, Copilot and call recap in the Queues app on mobile
+- **Status:** Rolling out
+- **Last change:** 2026-12-08, Microsoft 365 Roadmap items 578858, 578859 and 578871 rolling out, December 2026
+- **More info:** [Microsoft 365 Roadmap item 578858](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=578858)
+
+Call queue agents and supervisors can see the shared call history of their queues in the Queues app on iOS and Android, ask Copilot questions about a past call, and read the intelligent call recap with notes, key points and follow-up tasks. This lets them handle customer follow-up without the desktop app.
+
 ### Shared content on both room displays
 - **Status:** Roadmap
 - **Last change:** 2026-11-26, added to the Microsoft 365 Roadmap, planned for January 2027
@@ -437,6 +479,13 @@ On mobile, a SharePoint page or news link selected in a Teams chat or channel op
 - **More info:** [Chat with specific people during a Microsoft Teams meeting](https://techcommunity.microsoft.com/blog/microsoft365insiderblog/chat-with-specific-people-during-a-microsoft-teams-meeting/4570284)
 
 Participants can start one-to-one or small-group conversations from inside a meeting to ask questions or coordinate next steps without interrupting the main discussion. Planned for desktop, web and mobile in commercial and government clouds.
+
+### Silent network tests at 1080p for Teams events
+- **Status:** Roadmap
+- **Last change:** 2026-12-08, added to the Microsoft 365 Roadmap, planned for January 2027
+- **More info:** [Microsoft 365 Roadmap item 582565](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582565)
+
+When admins schedule a silent network test for a Teams event in the Teams admin center, they can choose 720p or 1080p (4 Mbps). This shows whether the network can handle the event at the planned resolution before it starts.
 
 ### Synthetic audio and video detection in meetings
 - **Status:** Preview

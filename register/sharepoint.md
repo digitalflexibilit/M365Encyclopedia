@@ -1,6 +1,6 @@
 # SharePoint
 
-Last updated: 2026-12-07
+Last updated: 2026-12-08
 
 ## Current features
 
@@ -81,6 +81,13 @@ When a SharePoint document library or folder is attached to Microsoft 365 Copilo
 
 Developers use SharePoint Framework (SPFx) 1.24 or later to build interactive UI components that render inside Microsoft 365 Copilot, packaged with a declarative agent in a .sppkg file and hosted from the tenant's SharePoint App Catalog. Since 24 November 2026 components can also be packaged manually with skills as a plugin, so Copilot shows the right component based on the user's intent without opening a specific agent; admins deploy or block plugins under Agents > Tools in the Microsoft 365 admin center. Users need a Microsoft 365 Copilot license, and there are no consumption-based charges for the components themselves.
 
+### Create Word, Excel and PowerPoint files with Copilot
+- **Status:** GA
+- **Last change:** 2026-12-08, Microsoft 365 Roadmap item 560337 marked as launched, December 2026
+- **More info:** [Get started with Copilot in SharePoint](https://learn.microsoft.com/en-us/sharepoint/copilot-in-sharepoint-get-started)
+
+Users ask Copilot in SharePoint to create a Word document, Excel workbook or PowerPoint presentation from information they gathered in SharePoint. Creating individual files is included with the Microsoft 365 Copilot license; creating files at scale is advanced work that uses Copilot Credits.
+
 ### Everyone except external users permissions report
 - **Status:** GA
 - **Last change:** 2026-10-06, released on web
@@ -122,6 +129,13 @@ Authors create an HTML page with Copilot or upload their own HTML to the Site Pa
 - **More info:** [What's New in Copilot in SharePoint: December 2026](https://techcommunity.microsoft.com/blog/spblog/whats-new-in-copilot-in-sharepoint-december-2026/4535424)
 
 Copilot in SharePoint builds a guided form over a list or library that writes the answers back to SharePoint on submit, and the form can be saved as a skill or a list button. It can also turn an approved document template into a fill-in form and set up collection forms that gather documents into a library. Included with a Microsoft 365 Copilot license.
+
+### Modernized site settings pages
+- **Status:** Roadmap
+- **Last change:** 2026-12-08, added to the Microsoft 365 Roadmap, planned for March 2027
+- **More info:** [Microsoft 365 Roadmap item 581730](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=581730)
+
+Classic SharePoint site settings pages get the modern SharePoint visual style. The Site Settings page uses a two-level menu by category instead of a list of links, so site owners find settings more easily. The settings and their data do not change.
 
 ### Multi-Geo default geo move
 - **Status:** Preview

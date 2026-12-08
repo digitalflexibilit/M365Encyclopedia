@@ -1,6 +1,6 @@
 # Planner
 
-Last updated: 2026-12-06
+Last updated: 2026-12-08
 
 ## Current features
 
@@ -24,6 +24,13 @@ Users can create, publish and reuse custom Planner templates in shared and priva
 - **More info:** [Microsoft 365 Roadmap item 582252](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582252)
 
 The keyword filter in Planner will search beyond task titles, including labels, bucket, dates, priority, custom fields, notes, checklists and attachments, and highlight the matches. It also works in My Day and My Tasks.
+
+### Measurable goals
+- **Status:** Roadmap
+- **Last change:** 2026-12-08, added to the Microsoft 365 Roadmap, planned for December 2026
+- **More info:** [Microsoft 365 Roadmap item 581741](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=581741)
+
+Users can give goals in Planner measurable outcomes with initial, target, current and aspirational values, and record progress updates in Notes. Current values show in the Goals grid, and the new fields are included when goals are exported to Excel.
 
 ### Planner Agent
 - **Status:** Rolling out

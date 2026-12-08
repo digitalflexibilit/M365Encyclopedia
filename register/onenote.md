@@ -1,6 +1,6 @@
 # OneNote
 
-Last updated: 2026-12-01
+Last updated: 2026-12-08
 
 ## Current features
 
@@ -17,6 +17,13 @@ Copilot Notebooks bring notes, Office files and Copilot chats into one workspace
 - **More info:** [Office at Ignite 2026: From apps to agentic system of work](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/office-at-ignite-2026-from-apps-to-agentic-system-of-work/4572226)
 
 Copilot in OneNote can turn a set of notes into a first-draft Word document, an Excel timeline or a PowerPoint proposal. End users in the Frontier program use it to move from meeting or project notes to a shareable file. A Microsoft 365 Copilot license is needed. Copilot can also synthesize notes or carry out simple tasks across a page, a section, a notebook or all notebooks.
+
+### Dark mode in OneNote for the web
+- **Status:** Roadmap
+- **Last change:** 2026-12-08, added to the Microsoft 365 Roadmap, planned for January 2027
+- **More info:** [Microsoft 365 Roadmap item 582579](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582579)
+
+Users turn on dark mode in OneNote for the web from View, Dark Mode. The ribbon, navigation pane and page switch to dark colors, text and ink colors are adjusted to stay readable, and the choice is remembered per user. Notebook content is not changed.
 
 ### OneNote support in Copilot Cowork
 - **Status:** Rolling out

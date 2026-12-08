@@ -1,6 +1,6 @@
 # Admin and governance
 
-Last updated: 2026-12-06
+Last updated: 2026-12-08
 
 ## Current features
 
@@ -178,6 +178,13 @@ Admins will be able to create Microsoft Purview DLP policies for the Agents loca
 - **More info:** [Secure the data that fuels AI with Microsoft Purview](https://techcommunity.microsoft.com/blog/microsoft-security-blog/secure-the-data-that-fuels-ai-with-microsoft-purview/4573266)
 
 Microsoft Purview will show the activity of local agents on Windows, such as Claude Code, GitHub CLI, the GitHub Copilot app and Claude Desktop, and DLP can block prompts and tool calls that contain sensitive information. Policies can be scoped to specific agents.
+
+### DLP for Microsoft Foundry agents
+- **Status:** Roadmap
+- **Last change:** 2026-12-08, added to the Microsoft 365 Roadmap, preview planned for March 2027 and general availability for June 2027
+- **More info:** [Microsoft 365 Roadmap item 582698](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582698)
+
+Admins create a Microsoft Purview DLP policy for the Agents location, scope it to specific agents built in Microsoft Foundry, and block sensitive information in user prompts, agent responses and supported tool calls and results. Policy matches show in DLP alerts and Activity Explorer, and alerts also flow to Microsoft Defender.
 
 ### DLP for sensitive files in Copilot grounding
 - **Status:** Preview
