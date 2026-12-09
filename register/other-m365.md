@@ -1,6 +1,6 @@
 # Other Microsoft 365 apps
 
-Last updated: 2026-12-05
+Last updated: 2026-12-09
 
 ## Current features
 
@@ -45,6 +45,13 @@ Employees can discover and take part in Viva Engage communities from inside Team
 - **More info:** [Release Notes for Microsoft 365 Copilot](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes)
 
 Adds expanded Cowork adoption and impact metrics to the Copilot and Consumption dashboards in Viva Insights, with export and advanced-insights queries. Admins and analysts use it to see how Cowork is used.
+
+### Copilot Dashboard metrics export
+- **Status:** Rolling out
+- **Last change:** 2026-12-09, row-level export of Copilot metrics (item 500872) and de-identified agent metrics from the Agent Dashboard (item 560538) rolling out; day-level export (item 547749) planned for January 2027
+- **More info:** [Microsoft 365 Roadmap item 500872](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=500872)
+
+Analysts and admins with access to Copilot Analytics in Viva Insights can export row-level Copilot usage metrics from the Copilot Dashboard for their own reporting. From the Agent Dashboard they can export de-identified, row-level agent usage metrics and attributes. A later update adds day-level exports for fresher data.
 
 ### Copilot in Clipchamp Player
 - **Status:** Roadmap
@@ -94,6 +101,13 @@ The Microsoft To Do apps are scheduled to retire on June 30, 2027, as personal t
 - **More info:** [What is Microsoft Visio Desktop MCP?](https://support.microsoft.com/en-us/visio/visio-desktop-mcp/what-is-visio-desktop-mcp)
 
 A local MCP server that lets AI clients such as GitHub Copilot in Visual Studio Code create, read and edit native Visio diagrams in the Visio desktop app on Windows, for example flowcharts, org charts and network diagrams. It needs an activated Visio desktop license such as Visio Plan 2, the .NET 10 SDK and a signed-in Windows session. The preview is for evaluation, not production use.
+
+### Viva Engage Community Agent
+- **Status:** Preview
+- **Last change:** 2026-12-09, Microsoft 365 Roadmap item updated, general availability planned for March 2027
+- **More info:** [Microsoft 365 Roadmap item 499898](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=499898)
+
+An agent in Viva Engage communities that answers members' questions from community knowledge and connected sources. Community admins choose whether answers need human review before they are posted or are posted automatically.
 
 ### Viva Engage plugin for Cowork
 - **Status:** GA

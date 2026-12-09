@@ -1,6 +1,6 @@
 # Admin and governance
 
-Last updated: 2026-12-08
+Last updated: 2026-12-09
 
 ## Current features
 
@@ -69,8 +69,8 @@ For each enforced auto-labeling policy that covers SharePoint or OneDrive, admin
 
 ### Auto-labeling for legacy Office files
 - **Status:** Roadmap
-- **Last change:** 2026-11-27, on the Microsoft 365 Roadmap, planned for December 2026
-- **More info:** [Microsoft 365 Roadmap item 574363](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=574363)
+- **Last change:** 2026-12-09, a second roadmap item (578872) lists general availability for January 2027; 2026-11-27, on the Microsoft 365 Roadmap (item 574363), planned for December 2026
+- **More info:** [Microsoft 365 Roadmap item 578872](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=578872)
 
 Microsoft Purview server-side auto-labeling will also evaluate and label legacy Office formats (.doc, .xls and .ppt) in SharePoint and OneDrive. Admins configure it in existing auto-labeling policies.
 
@@ -101,6 +101,13 @@ On December 9, 2026, Claude models from Anthropic will be turned on for all user
 - **More info:** [Bringing Claude models in Microsoft Copilot into the EU Data Boundary](https://www.microsoft.com/en-us/copilot/blog/2026/11/05/bringing-claude-models-in-microsoft-copilot-into-the-eu-data-boundary/)
 
 Anthropic Claude models in Copilot, including Copilot Cowork, will be processed inside the EU Data Boundary for organizations in the EU and EFTA by the end of 2026. Organizations that already use Claude need to do nothing, because processing moves automatically once available. The admin setting for Claude stays off by default in the EU and EFTA, and admins can turn it on for all users or for selected users and groups in the Microsoft 365 admin center.
+
+### Compliant web search for Microsoft Copilot
+- **Status:** Roadmap
+- **Last change:** 2026-12-08, announced: commercial cloud planned for the first quarter of 2027, GCC and GCC High for the second quarter of 2027
+- **More info:** [Secure and govern Microsoft Copilot and Cowork: Ignite 2026 updates](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/secure-and-govern-microsoft-copilot-and-cowork-ignite-2026-updates/4580096)
+
+An option for regulated and government customers in which Copilot's web grounding comes only from a curated, compliant web index, with no logging of query data and in-region handling of queries. Admins turn it on for the tenant.
 
 ### Consent for recurring classification in Purview
 - **Status:** Roadmap
@@ -206,6 +213,13 @@ Gives each agent one continuously updated risk level based on identity, access, 
 - **More info:** [Microsoft 365 Roadmap item 558682](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=558682)
 
 The Microsoft Purview portal shows the Endpoint DLP policy sync status within 30 minutes instead of up to 2 hours. Admins can confirm sooner that policy changes reached devices.
+
+### Enhanced accuracy for built-in sensitive information types
+- **Status:** Roadmap
+- **Last change:** 2026-12-08, announced, rolling out from January 2027
+- **More info:** [Secure and govern Microsoft Copilot and Cowork: Ignite 2026 updates](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/secure-and-govern-microsoft-copilot-and-cowork-ignite-2026-updates/4580096)
+
+Microsoft Purview improves detection accuracy for its 400+ built-in sensitive information types, starting with the most used ones. Policies that use them, such as DLP and auto-labeling, get the better results automatically, with less manual tuning by compliance admins.
 
 ### Environment routing for Copilot Managed Runtime
 - **Status:** GA
@@ -347,6 +361,13 @@ A Delete data permanently option in Purview Priority Cleanup lets admins hard-de
 
 Microsoft Purview DLP policies can inspect supported network traffic through Azure Firewall, including text, files and AI interactions from servers, virtual machines and background services. This helps stop sensitive data going to cloud apps through browsers, apps and APIs, and sends signals to Insider Risk Management.
 
+### Retention and deletion for Copilot memory
+- **Status:** GA
+- **Last change:** 2026-12-08, announced as generally available
+- **More info:** [Secure and govern Microsoft Copilot and Cowork: Ignite 2026 updates](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/secure-and-govern-microsoft-copilot-and-cowork-ignite-2026-updates/4580096)
+
+Compliance admins can create a Microsoft Purview Data Lifecycle Management retention policy for Copilot memory, in the same way as for other locations such as Teams messages. The policy can keep memory for a set period, delete it, or both.
+
 ### Retention-based archiving of SharePoint files
 - **Status:** Rolling out
 - **Last change:** 2026-12-04, Microsoft 365 Roadmap item marked as rolling out, general availability December 2026
@@ -381,6 +402,13 @@ Admins choose custom organizational attributes in the Microsoft 365 Organization
 - **More info:** [Configure skills in the Power Platform admin center](https://learn.microsoft.com/en-us/power-platform/admin/skills-copilot-studio-rule)
 
 Admins choose which types of skills Copilot Studio agents can reference, per environment (Security, Data and privacy) or per environment group (Rules tab) in the Power Platform admin center. It gives environment-level governance and observability for skills. Advanced connector policies do not support this rule. Replaces Copilot Studio virtual connectors in classic data policies.
+
+### Study and Learn lock for student Copilot Chat
+- **Status:** Rolling out
+- **Last change:** 2026-12-08, rolling out, available to tenants by mid-December 2026
+- **More info:** [Lock Copilot Chat to Study and Learn for students](https://techcommunity.microsoft.com/blog/educationblog/lock-copilot-chat-to-study-and-learn-for-students/4576011)
+
+Education IT admins can lock Copilot Chat for students to the Study and Learn agent, under Settings, Org settings, Microsoft Education in the Microsoft 365 admin center. Other agents and standard Copilot Chat are then blocked for students in the Copilot app, Edge, and Copilot Chat in Teams and Outlook, while teachers and staff are not affected. The setting applies to the whole tenant and does not cover premium Copilot in Word, Excel and PowerPoint.
 
 ### Teams channel backup
 - **Status:** Preview

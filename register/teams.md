@@ -1,6 +1,6 @@
 # Microsoft Teams
 
-Last updated: 2026-12-08
+Last updated: 2026-12-09
 
 ## Current features
 
@@ -38,6 +38,13 @@ Agents get their own Microsoft Entra account, so they join teams under their own
 - **More info:** [Microsoft 365 Copilot release notes](https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes)
 
 Users get Copilot-powered scheduled prompt templates in the Workflows app on Windows and Mac. Admins control access in Teams app management settings, and the feature is off unless the Workflows app is enabled.
+
+### AI-generated meeting memory
+- **Status:** Roadmap
+- **Last change:** 2026-12-09, on the Microsoft 365 Roadmap (formerly AI-generated meeting archive): preview and general availability planned for February 2027
+- **More info:** [Microsoft 365 Roadmap item 558933](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=558933)
+
+For meetings where intelligent recap was on, Teams stores an AI-generated meeting memory file so Copilot and Facilitator can keep answering questions about the meeting after the transcript expires or when no transcript was saved. Admins can set how long the meeting memory file is kept. Uses Copilot in Teams meetings.
 
 ### AI-generated values in workflow fields
 - **Status:** Roadmap
@@ -95,6 +102,20 @@ Teams meetings create a Planner plan for meeting tasks automatically. With this 
 
 A turn-based Interpreter mode for Teams meetings: after each speaker finishes, Interpreter speaks the translation for everyone, which suits small bilingual discussions of up to 50 people. The organizer turns it on in Teams desktop and picks two languages, and all participants hear the interpretation without their own Copilot license. The organizer needs a Microsoft Copilot license, and usage is billed in Copilot Credits.
 
+### Coordinated meetings on Teams Rooms on Android
+- **Status:** Roadmap
+- **Last change:** 2026-12-09, on the Microsoft 365 Roadmap, planned for February 2027
+- **More info:** [Microsoft 365 Roadmap item 569420](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=569420)
+
+Paired Teams Rooms on Android devices and Android-based touch boards can work together in one hybrid meeting, with coordinated join and leave and collaboration across front-of-room displays and touch boards. Applies to worldwide and government clouds.
+
+### Copilot and AI controls for meetings
+- **Status:** Roadmap
+- **Last change:** 2026-12-09, on the Microsoft 365 Roadmap: preview December 2026, general availability January 2027
+- **More info:** [Microsoft 365 Roadmap item 577399](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=577399)
+
+Meeting organizers get more control over who can turn on and use Copilot and other AI features in a meeting, and IT admins get a simpler policy model to govern AI in meetings and in post-meeting experiences. The aim is more predictable administration for compliance and governance scenarios.
+
 ### Copilot Chat after a call in Queues
 - **Status:** Rolling out
 - **Last change:** 2026-10-27, listed in Copilot release notes
@@ -131,8 +152,8 @@ From the incoming call screen in Teams on mobile, users can decline a call and s
 Admins set meeting settings, including protection settings, that apply automatically when users schedule a Teams meeting from Outlook or the Teams calendar. Organizers then do not need to set meeting options by hand. Only organizers with a Teams Premium license can use default meeting templates.
 
 ### Desk utilization analytics in the Teams Pro Management portal
-- **Status:** Rolling out
-- **Last change:** 2026-12-03, roadmap status changed to rolling out, December 2026
+- **Status:** GA
+- **Last change:** 2026-12-09, roadmap status changed to launched, December 2026; 2026-12-03, rolling out
 - **More info:** [Microsoft 365 Roadmap item 570648](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=570648)
 
 Teams admins see utilization analytics for bookable desks in the Teams Pro Management portal, like the analytics for meeting rooms. A desk needs at least one associated peripheral device and a Teams Shared Space or Teams Shared Space - Single Space license.
@@ -319,6 +340,13 @@ Teams checks URLs in chats, channels and meeting messages, including URLs embedd
 
 Users can create and manage their call group in Teams on mobile: add or remove members, set how the group rings, and choose to forward incoming calls to the group or ring them at the same time.
 
+### Meeting shared files
+- **Status:** Roadmap
+- **Last change:** 2026-12-09, on the Microsoft 365 Roadmap: preview January 2027, general availability February 2027
+- **More info:** [Microsoft 365 Roadmap item 570427](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=570427)
+
+Users add relevant files and links to a Teams meeting, and Teams shares them with all participants automatically. AI in the meeting, such as the Facilitator agent, uses these files as targeted grounding to answer questions. Available in Teams for Windows, Mac and the web.
+
 ### Meeting timers in Teams Rooms on Windows
 - **Status:** Roadmap
 - **Last change:** 2026-11-27, on the Microsoft 365 Roadmap, planned for January 2027
@@ -370,10 +398,10 @@ Users can temporarily pause all notifications without changing saved notificatio
 
 ### Pause and resume screen sharing
 - **Status:** Roadmap
-- **Last change:** 2026-12-03, added to the Microsoft 365 Roadmap, planned for January 2027
+- **Last change:** 2026-12-09, roadmap item updated: preview January 2027, general availability moved from January to February 2027; 2026-12-03, added to the Microsoft 365 Roadmap
 - **More info:** [Microsoft 365 Roadmap item 582049](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582049)
 
-Presenters in a Teams meeting can pause their screen share, change the content privately and resume from the sharing toolbar, without stopping and restarting the share. Attendees keep seeing the last frame while sharing is paused.
+Presenters in a Teams meeting can pause their screen share, change the content privately and resume from the sharing toolbar, without stopping and restarting the share. Attendees keep seeing the last frame while sharing is paused. Available in Teams for Windows and Mac.
 
 ### Personal message reminders
 - **Status:** Rolling out
@@ -461,7 +489,7 @@ Call queue agents and supervisors can see the shared call history of their queue
 
 ### Shared content on both room displays
 - **Status:** Roadmap
-- **Last change:** 2026-11-26, added to the Microsoft 365 Roadmap, planned for January 2027
+- **Last change:** 2026-12-09, general availability moved from January to February 2027; 2026-11-26, added to the Microsoft 365 Roadmap
 - **More info:** [Microsoft 365 Roadmap item 582052](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582052)
 
 On Microsoft Teams Rooms on Android with two displays, content shared through HDMI, also outside a Teams meeting, can appear on both screens at once. People start or stop it from the room controls, and admins manage the behavior with room settings.
@@ -517,7 +545,7 @@ Two presenters can share a screen or window at the same time in a Teams meeting,
 
 ### Two shared screens side by side on Teams Rooms on Android
 - **Status:** Roadmap
-- **Last change:** 2026-12-02, added to the Microsoft 365 Roadmap, planned for January 2027
+- **Last change:** 2026-12-09, general availability moved from January to February 2027; 2026-12-02, added to the Microsoft 365 Roadmap
 - **More info:** [Microsoft 365 Roadmap item 582103](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582103)
 
 Teams Rooms on Android can show up to two shared screens side by side, with an expanded view to focus on one and a label for who is presenting each screen. Layouts are tuned for rooms with one or two displays. Needs Teams Rooms Pro.
@@ -531,7 +559,7 @@ When a user opens a PDF, Markdown or HTML file from a chat or channel message, t
 
 ### Voice phishing detection for external calls
 - **Status:** Roadmap
-- **Last change:** 2026-11-25, added to the Microsoft 365 Roadmap: preview December 2026, general availability January 2027
+- **Last change:** 2026-12-09, general availability moved from January to February 2027, preview still December 2026; 2026-11-25, added to the Microsoft 365 Roadmap
 - **More info:** [Microsoft 365 Roadmap item 580443](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=580443)
 
 During one-to-one Teams calls with people outside the organization, AI analyzes the conversation for signs of social engineering and alerts the user when something looks suspicious, so they can decide how to proceed.

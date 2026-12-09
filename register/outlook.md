@@ -1,6 +1,6 @@
 # Outlook
 
-Last updated: 2026-12-07
+Last updated: 2026-12-09
 
 ## Current features
 
@@ -67,6 +67,20 @@ In new Outlook for Windows, users can add their own text to an email's follow-up
 
 Outlook for iOS and Android will show custom MailTips that an organization configures in Exchange Online. The tips give users extra information about recipients while they write an email, so they can decide before sending. Admins set up the MailTips in Exchange Online.
 
+### Expand or collapse all accounts at once
+- **Status:** Roadmap
+- **Last change:** 2026-12-09, on the Microsoft 365 Roadmap, planned for January 2027
+- **More info:** [Microsoft 365 Roadmap item 579189](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=579189)
+
+Users with several accounts in the new Outlook for Windows and Outlook on the web can expand or collapse all accounts in the folder pane in one action, instead of one account at a time. It keeps the folder pane compact.
+
+### Favorite folders in the collapsed folder pane
+- **Status:** Rolling out
+- **Last change:** 2026-12-09, roadmap item updated, rolling out (planned September 2026)
+- **More info:** [Microsoft 365 Roadmap item 563810](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=563810)
+
+When the folder pane is collapsed in the new Outlook for Windows and Outlook on the web, favorite folders show as a vertical list with unread or total counts. Users switch folders in one click and right-click a favorite for the usual options. Applies to worldwide and government clouds.
+
 ### Folder pane remembers expanded folders
 - **Status:** Roadmap
 - **Last change:** 2026-11-11, added to roadmap, planned for February 2027
@@ -82,8 +96,8 @@ New Outlook for Windows and Outlook on the web remember which folders, shared ma
 In new Outlook for Windows, folder sharing will respect the organization's restrictions on Default and Anonymous permissions. When the restrictions are on, users cannot change those two settings. Permissions given directly to individual users are not affected.
 
 ### Manage multiple inbox rules at once
-- **Status:** Rolling out
-- **Last change:** 2026-11-26, rolling out in new Outlook for Windows and Outlook on the web
+- **Status:** GA
+- **Last change:** 2026-12-09, roadmap status changed to launched; 2026-11-26, rolling out in new Outlook for Windows and Outlook on the web
 - **More info:** [Microsoft 365 Roadmap item 569430](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=569430)
 
 End users can select several or all of their inbox rules and delete, enable or disable them in one action. It makes it faster to clean up and organize rules in new Outlook for Windows and Outlook on the web.

@@ -1,6 +1,6 @@
 # SharePoint
 
-Last updated: 2026-12-08
+Last updated: 2026-12-09
 
 ## Current features
 
@@ -174,10 +174,10 @@ A setting that limits Agentic Users to sharing sites and content only with their
 
 ### SharePoint Admin Agent
 - **Status:** GA
-- **Last change:** 2026-11-22, Content Governance Hub for admins expected GA in December 2026, Governance Hub for site owners in public preview
+- **Last change:** 2026-12-09, Content Governance Hub for admins generally available (announced 2026-12-08), Governance Hub for site owners still in public preview; 2026-11-22, Content Governance Hub expected GA in December 2026
 - **More info:** [SharePoint Admin Agent overview](https://learn.microsoft.com/en-us/sharepoint/content-governance-agent)
 
-An AI agent for SharePoint admins that answers natural-language questions about the tenant, such as oversharing, storage, inactive sites and agent access, and suggests remediation steps. Admins open it in the Copilot app, in Teams or through Copilot in the SharePoint admin center. A Content Governance Hub on the Home tab of the SharePoint admin center brings its assessments, findings and tasks together, expected GA in December 2026. A Governance Hub for site owners, in public preview, shows owners their pending governance reviews. Needs SharePoint Advanced Management and the SharePoint Advanced Management Administrator role.
+An AI agent for SharePoint admins that answers natural-language questions about the tenant, such as oversharing, storage, inactive sites and agent access, and suggests remediation steps. Admins open it in the Copilot app, in Teams or through Copilot in the SharePoint admin center. A Content Governance Hub on the Home tab of the SharePoint admin center brings SharePoint Advanced Management reports, agent recommendations and admin actions together; admins can dry-run an action and review its projected impact before approving it, and each action is traced to the admin who authorized it. The hub is generally available since December 2026. A Governance Hub for site owners, in public preview, shows owners their pending governance reviews. Needs SharePoint Advanced Management and the SharePoint Advanced Management Administrator role.
 
 ### SharePoint context enhancements in Work IQ
 - **Status:** Preview
