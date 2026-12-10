@@ -8,15 +8,15 @@ Maintained daily by a Claude Code routine. The rules are in [CLAUDE.md](CLAUDE.m
 
 | App | Features | Last updated |
 |---|---|---|
-| [Microsoft 365 Copilot](register/copilot.md) | 63 | 2026-12-08 |
-| [Copilot Studio](register/copilot-studio.md) | 33 | 2026-12-06 |
-| [Teams](register/teams.md) | 80 | 2026-12-09 |
+| [Microsoft 365 Copilot](register/copilot.md) | 65 | 2026-12-10 |
+| [Copilot Studio](register/copilot-studio.md) | 34 | 2026-12-10 |
+| [Teams](register/teams.md) | 82 | 2026-12-10 |
 | [Outlook](register/outlook.md) | 22 | 2026-12-09 |
 | [Word](register/word.md) | 4 | 2026-12-04 |
 | [Excel](register/excel.md) | 10 | 2026-12-02 |
-| [PowerPoint](register/powerpoint.md) | 8 | 2026-12-01 |
-| [OneNote](register/onenote.md) | 5 | 2026-12-09 |
-| [SharePoint](register/sharepoint.md) | 33 | 2026-12-09 |
+| [PowerPoint](register/powerpoint.md) | 8 | 2026-12-10 |
+| [OneNote](register/onenote.md) | 6 | 2026-12-10 |
+| [SharePoint](register/sharepoint.md) | 35 | 2026-12-10 |
 | [OneDrive](register/onedrive.md) | 6 | 2026-12-08 |
 | [Loop](register/loop.md) | 1 | 2026-11-11 |
 | [Planner](register/planner.md) | 9 | 2026-12-08 |
@@ -27,4 +27,4 @@ Maintained daily by a Claude Code routine. The rules are in [CLAUDE.md](CLAUDE.m
 | [Power Pages](register/power-pages.md) | 7 | 2026-12-02 |
 | [Dataverse](register/dataverse.md) | 9 | 2026-12-03 |
 | [AI Builder](register/ai-builder.md) | 2 | 2026-12-03 |
-| [Admin & governance](register/admin-governance.md) | 63 | 2026-12-09 |
+| [Admin & governance](register/admin-governance.md) | 68 | 2026-12-10 |

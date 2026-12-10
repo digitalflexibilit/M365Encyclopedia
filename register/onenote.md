@@ -1,6 +1,6 @@
 # OneNote
 
-Last updated: 2026-12-09
+Last updated: 2026-12-10
 
 ## Current features
 
@@ -13,10 +13,10 @@ Copilot Notebooks bring notes, Office files and Copilot chats into one workspace
 
 ### Copilot turns notes into Office drafts
 - **Status:** Preview
-- **Last change:** 2026-12-01, rolled out to the Frontier program, with synthesis and simple tasks across a page, section, notebook or all notebooks; 2026-11-19, announced at Ignite 2026 in Frontier public preview
-- **More info:** [Office at Ignite 2026: From apps to agentic system of work](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/office-at-ignite-2026-from-apps-to-agentic-system-of-work/4572226)
+- **Last change:** 2026-12-10, an updated Copilot experience is rolling out to Microsoft 365 Insiders on Windows and iPad, with Chat only and Allow editing modes and answers across open notebooks, including ink and embedded files; 2026-12-01, rolled out to the Frontier program; 2026-11-19, announced at Ignite 2026 in Frontier public preview
+- **More info:** [Do more in the refreshed OneNote](https://techcommunity.microsoft.com/blog/microsoft365insiderblog/do-more-in-the-refreshed-onenote/4580408)
 
-Copilot in OneNote can turn a set of notes into a first-draft Word document, an Excel timeline or a PowerPoint proposal. End users in the Frontier program use it to move from meeting or project notes to a shareable file. A Microsoft 365 Copilot license is needed. Copilot can also synthesize notes or carry out simple tasks across a page, a section, a notebook or all notebooks.
+Copilot in OneNote can turn a set of notes into a first-draft Word document, an Excel timeline or a PowerPoint proposal, and can draft emails and infographics. It answers questions across a page, section, notebook or all open notebooks, reading handwriting, printouts and embedded Office and PDF files. In Allow editing mode it can add, rename and organize pages, sections and notebooks; in Chat only mode it answers in the conversation. A Microsoft 365 Copilot license is needed.
 
 ### Dark mode in OneNote for the web
 - **Status:** Roadmap
@@ -38,6 +38,13 @@ Lets Copilot Cowork find and read OneNote notebooks the user can access, summari
 - **More info:** [What's New in Microsoft EDU - December 2026](https://techcommunity.microsoft.com/blog/educationblog/whats-new-in-microsoft-edu---december-2026/4576019)
 
 Teachers open Teach, the Copilot teaching tools, from a Copilot Teaching Tools button in OneNote Class Notebook. A sidebar gives access to curriculum planning, Learning Activities and tools to modify content, without leaving the notebook. For education customers.
+
+### Visual refresh and Aptos default font
+- **Status:** Rolling out
+- **Last change:** 2026-12-10, visual refresh rolling out to Microsoft 365 Insiders on Windows and iPad; Aptos font and new checkbox and tag icons rolling out
+- **More info:** [Do more in the refreshed OneNote](https://techcommunity.microsoft.com/blog/microsoft365insiderblog/do-more-in-the-refreshed-onenote/4580408)
+
+OneNote on Windows and iPad gets a cleaner design with the Copilot entry point in the same place as other Microsoft 365 apps. The default font changes to Aptos, and to-do items and tags get new rounded-square checkboxes and icons on all platforms. Users can move the Copilot button to the bottom of the screen.
 
 ## Retired / replaced
 

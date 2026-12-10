@@ -1,13 +1,13 @@
 # Copilot Studio
 
-Last updated: 2026-12-06
+Last updated: 2026-12-10
 
 ## Current features
 
 ### Agent accounts
 - **Status:** Preview
-- **Last change:** 2026-11-21, public preview planned for December 2026, after the Frontier preview
-- **More info:** [Give your agent an account (Frontier)](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-account)
+- **Last change:** 2026-12-10, the Copilot Studio blog says any eligible organization can now give supported agents an account in the Frontier preview; the Learn page notes availability in the European Economic Area, where the agent shows in Teams only if Teams is licensed separately; 2026-11-21, public preview planned for December 2026, after the Frontier preview
+- **More info:** [Give your agent an account (Microsoft Copilot) (Frontier)](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-account)
 
 A maker gives an agent its own Microsoft Entra account, mailbox and presence in Teams and the directory, so people can email, chat with and @mention it like a colleague. The agent keeps one shared memory across everyone it works with. During the Frontier preview it needs an early release cycle environment, admin activation in the Microsoft 365 admin center and the Power Platform admin center, Frontier enrollment and one Microsoft 365 Frontier for AI Teammates license per agent. Makers need Microsoft 365 E5 with Agent 365 or Microsoft 365 E7.
 
@@ -68,9 +68,9 @@ When Copilot Studio upgrades the default model, makers can keep an agent on the 
 Copilot Studio MCP brings Copilot Studio tools into MCP-compatible clients such as Visual Studio Code and GitHub Copilot CLI. The client starts the Microsoft-published @microsoft/copilot-studio-mcp npm package, the maker signs in and picks an environment, and can then create, test, deploy and monitor agents and workflows from that tool. Used by makers and developers.
 
 ### Customer Conversation harness
-- **Status:** Preview
-- **Last change:** 2026-11-12, listed in What's new in Copilot Studio for October 2026
-- **More info:** [Agents powered by the Customer Conversation harness overview (preview)](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/overview-customer-conversation)
+- **Status:** GA
+- **Last change:** 2026-12-10, general availability announced in the Copilot Studio blog; the Learn page no longer carries a preview label; 2026-11-12, listed in What's new in Copilot Studio for October 2026
+- **More info:** [Agents powered by the Customer Conversation harness overview](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/overview-customer-conversation)
 
 Makers build customer-facing agents, called Customer Assist Agents, that answer questions and resolve issues over voice and chat. The harness uses specialized sub-agents, each with its own escalation path to a human representative, for example through Teams Phone, email or a live agent. Agents can be published on a website or given a phone number. Usage is billed in Copilot Credits.
 
@@ -104,10 +104,10 @@ Admins use the Knowledge sources for agents setting in the Power Platform admin 
 
 ### Local development and CLI publishing
 - **Status:** Preview
-- **Last change:** 2026-11-17, public preview
-- **More info:** [Copilot Managed Runtime is now generally available](https://techcommunity.microsoft.com/blog/copilot-managed-runtime-blog/copilot-managed-runtime-is-now-generally-available-with-additional-new-preview-f/4571846)
+- **Last change:** 2026-12-10, the CLI is documented as the msagent CLI (preview), which takes a project from an empty folder to a deployed agent from the terminal; 2026-11-17, public preview
+- **More info:** [msagent CLI command reference (preview)](https://learn.microsoft.com/en-us/microsoft-365/copilot-managed-runtime/developer/agents/cli/command-reference)
 
-Makers build Copilot Studio agents and workflows locally with their own development tools, keep them under version control in GitHub and publish them to Copilot Studio with the Copilot Studio CLI. It is the first iteration of pro-code authoring on Copilot Managed Runtime.
+Makers and developers build Copilot Studio agents and workflows locally with their own development tools, keep them under version control in GitHub and deploy them to Copilot Studio with the msagent CLI. The CLI handles sign-in, environment selection, creating and pulling agent projects and deployments, with JSON output for scripts. It is the first iteration of pro-code authoring on Copilot Managed Runtime.
 
 ### MCP and A2A client channels
 - **Status:** Preview
@@ -116,12 +116,19 @@ Makers build Copilot Studio agents and workflows locally with their own developm
 
 A published agent can be exposed as a remote Model Context Protocol (MCP) server or as an Agent2Agent (A2A) agent, so IDEs, tools and other orchestrators can call it. Clients sign in with Microsoft Entra ID on behalf of the user, and Copilot Studio checks that the user has access to the agent. An admin or maker creates an app registration with the Copilot Studio delegated permissions first.
 
+### MCP apps
+- **Status:** Preview
+- **Last change:** 2026-12-10, preview announced in the Copilot Studio blog
+- **More info:** [Use MCP apps in Copilot Studio (Microsoft Copilot)](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/mcp-apps)
+
+An MCP server connected to an agent as a tool can provide an interactive user interface for a tool, which is shown inside the conversation. The app can call tools and read resources on its MCP server and runs in a sandboxed iframe with content security policy limits. Makers or developers declare a UI resource for the tool following the MCP Apps standard. It works in Microsoft Copilot and Copilot Studio preview chat, not in Teams or web chat.
+
 ### Memory for agents
-- **Status:** Rolling out
-- **Last change:** 2026-12-06, general availability rolling out (November 2026 Copilot Studio what's new); may still be in preview in some regions
+- **Status:** GA
+- **Last change:** 2026-12-10, general availability confirmed in the Copilot Studio blog; 2026-12-06, general availability rolling out (November 2026 Copilot Studio what's new)
 - **More info:** [Memory (Microsoft Copilot)](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/memory-overview)
 
-Agents powered by the Microsoft Copilot harness remember a person's role, preferences, corrections and ongoing work across conversations, so users don't need to repeat themselves. Memories are short notes kept per user account, and each person can see only their own. The agent treats memories as background, not instructions, and follows the current conversation when they conflict. Agents with their own account use shared memory instead.
+Agents powered by the Microsoft Copilot harness remember a person's role, preferences, corrections and ongoing work across conversations and automated runs, so users don't need to repeat themselves. Memories are short notes kept per user account, and each person can see only their own. The agent treats memories as background, not instructions, and follows the current conversation when they conflict. Agents with their own account use shared memory instead.
 
 ### Microsoft Copilot harness
 - **Status:** GA

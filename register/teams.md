@@ -1,6 +1,6 @@
 # Microsoft Teams
 
-Last updated: 2026-12-09
+Last updated: 2026-12-10
 
 ## Current features
 
@@ -111,7 +111,7 @@ Paired Teams Rooms on Android devices and Android-based touch boards can work to
 
 ### Copilot and AI controls for meetings
 - **Status:** Roadmap
-- **Last change:** 2026-12-09, on the Microsoft 365 Roadmap: preview December 2026, general availability January 2027
+- **Last change:** 2026-12-10, preview moved from December 2026 to January 2027, general availability stays January 2027; 2026-12-09, on the Microsoft 365 Roadmap: preview December 2026, general availability January 2027
 - **More info:** [Microsoft 365 Roadmap item 577399](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=577399)
 
 Meeting organizers get more control over who can turn on and use Copilot and other AI features in a meeting, and IT admins get a simpler policy model to govern AI in meetings and in post-meeting experiences. The aim is more predictable administration for compliance and governance scenarios.
@@ -459,6 +459,13 @@ Attendees at Teams events with up to 100,000 people can send and see reactions a
 
 Call queue agents and supervisors see live call queue metrics in the Queues app on iOS and Android. They can check queue activity and decide on their availability without switching to the desktop app.
 
+### Rearrange video tiles in meetings
+- **Status:** Roadmap
+- **Last change:** 2026-12-10, on the Microsoft 365 Roadmap: general availability March 2027
+- **More info:** [Microsoft 365 Roadmap item 582831](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582831)
+
+Meeting participants drag and drop video tiles on the meeting stage to change the order in which people appear, so the people most important to the conversation stay in view. The change applies only to the user's own view. Planned for Teams on Windows and Mac, including GCC.
+
 ### Refreshed Copilot experience in Teams
 - **Status:** Rolling out
 - **Last change:** 2026-12-02, listed in the Microsoft 365 Copilot release notes of 1 December 2026
@@ -549,6 +556,13 @@ Two presenters can share a screen or window at the same time in a Teams meeting,
 - **More info:** [Microsoft 365 Roadmap item 582103](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582103)
 
 Teams Rooms on Android can show up to two shared screens side by side, with an expanded view to focus on one and a label for who is presenting each screen. Layouts are tuned for rooms with one or two displays. Needs Teams Rooms Pro.
+
+### Two shared screens side by side on Teams Rooms on Windows
+- **Status:** Roadmap
+- **Last change:** 2026-12-10, on the Microsoft 365 Roadmap: general availability February 2027
+- **More info:** [Microsoft 365 Roadmap item 579184](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=579184)
+
+Teams Rooms on Windows can show up to two shared screens side by side during meetings, with an expanded view, presenter labels and layouts for single or dual displays. It reduces interruptions from handing over the screen. Needs Teams Rooms Pro.
 
 ### View files and conversations side by side
 - **Status:** Rolling out

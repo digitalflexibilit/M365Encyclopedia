@@ -1,6 +1,6 @@
 # SharePoint
 
-Last updated: 2026-12-09
+Last updated: 2026-12-10
 
 ## Current features
 
@@ -157,6 +157,20 @@ Organizations can publish approved page templates that authors can use on any si
 - **More info:** [Microsoft 365 Roadmap item 561039](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=561039)
 
 A new data access governance report in the SharePoint admin center shows every site a given group can access and the level of that access. Admins use it to find broad or vendor groups that expose sensitive content.
+
+### Polished HTML reports by default
+- **Status:** Roadmap
+- **Last change:** 2026-12-10, on the Microsoft 365 Roadmap: general availability January 2027
+- **More info:** [Microsoft 365 Roadmap item 583106](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=583106)
+
+When a user asks Copilot in SharePoint to create an HTML report or dashboard from a document library or list, Copilot applies a built-in design skill for clean layouts, status colors, accessible charts and formatted numbers. If the organization or site has its own design skill or instructions, Copilot uses those instead. No admin action is needed.
+
+### Recipient groups in eSignature
+- **Status:** GA
+- **Last change:** 2026-12-10, launched (Microsoft 365 Roadmap status)
+- **More info:** [Microsoft 365 Roadmap item 560822](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=560822)
+
+In eSignature for Microsoft 365, a signer slot can be assigned to a group of people, and any one of them can sign on behalf of the group. It helps senders who do not know in advance which person on a team will sign.
 
 ### Refreshed Lists experience
 - **Status:** Roadmap

@@ -1,6 +1,6 @@
 # Admin and governance
 
-Last updated: 2026-12-09
+Last updated: 2026-12-10
 
 ## Current features
 
@@ -10,6 +10,13 @@ Last updated: 2026-12-09
 - **More info:** [What's new in Microsoft Agent 365: Ignite 2026](https://techcommunity.microsoft.com/blog/agent-365-blog/whats-new-in-microsoft-agent-365-ignite-2026/4571753)
 
 A place in the Microsoft 365 admin center that lists governance tasks, such as inactive or ownerless agents, so admins can review and clean them up.
+
+### Adaptive scope lifecycle status control
+- **Status:** Roadmap
+- **Last change:** 2026-12-10, on the Microsoft 365 Roadmap: preview December 2026, general availability January 2027
+- **More info:** [Microsoft 365 Roadmap item 568785](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=568785)
+
+Purview admins get explicit control over whether adaptive scopes evaluate the lifecycle state of recipients and site owners, so policy targeting and scope membership match organizational requirements.
 
 ### Agent 365 Business Analytics
 - **Status:** GA
@@ -88,6 +95,13 @@ Microsoft Purview auto-labeling can now label up to 500,000 SharePoint and OneDr
 
 A set of Microsoft-recommended security settings that a Global Administrator applies or simulates from Microsoft 365 admin center > Org settings > Security & privacy > Baseline security mode. The 2026 version adds controls such as making external users wait in the Teams lobby, blocking guests from eDiscovery roles and requiring MFA for guests. Azure and Windows settings are in private preview.
 
+### Certificate-based authentication for the RMS connector
+- **Status:** Roadmap
+- **Last change:** 2026-12-10, on the Microsoft 365 Roadmap: preview December 2026, general availability February 2027
+- **More info:** [Microsoft 365 Roadmap item 564617](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=564617)
+
+The Microsoft Rights Management (RMS) connector moves from a shared secret to certificate-based authentication. Admins register their own Microsoft Entra app and certificate and configure it per workload (connector, Exchange, SharePoint, FCI) with a new PowerShell module. Setup no longer creates a service principal or secret for the customer, so admins should plan the app registration before installing or upgrading.
+
 ### Claude models enabled by default in the EU, EFTA and UK
 - **Status:** Roadmap
 - **Last change:** 2026-12-05, change takes effect on December 9, 2026; the "All users for Microsoft 365 apps only" option is removed
@@ -101,6 +115,13 @@ On December 9, 2026, Claude models from Anthropic will be turned on for all user
 - **More info:** [Bringing Claude models in Microsoft Copilot into the EU Data Boundary](https://www.microsoft.com/en-us/copilot/blog/2026/11/05/bringing-claude-models-in-microsoft-copilot-into-the-eu-data-boundary/)
 
 Anthropic Claude models in Copilot, including Copilot Cowork, will be processed inside the EU Data Boundary for organizations in the EU and EFTA by the end of 2026. Organizations that already use Claude need to do nothing, because processing moves automatically once available. The admin setting for Claude stays off by default in the EU and EFTA, and admins can turn it on for all users or for selected users and groups in the Microsoft 365 admin center.
+
+### Cloud Update scheduling improvements
+- **Status:** Roadmap
+- **Last change:** 2026-12-10, on the Microsoft 365 Roadmap: preview February 2027, general availability March 2027
+- **More info:** [Microsoft 365 Roadmap item 582983](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582983)
+
+Cloud Update for Microsoft 365 Apps sends each device its update schedule in advance, so updates start on the scheduled date. Admins see update eligibility for all devices in the Microsoft 365 Apps admin center, can set or remove throttling, and schedules and exclusion windows follow each device's local time.
 
 ### Compliant web search for Microsoft Copilot
 - **Status:** Roadmap
@@ -143,6 +164,13 @@ Admins configure spending policies, set user and organization limits, route cred
 - **More info:** [Microsoft 365 Roadmap item 579968](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=579968)
 
 A Power Platform API that gives admins Copilot Credit usage from Copilot Studio by resource, environment, user and feature, beyond the reports in the Power Platform admin center. It can be combined with Power Platform API credit allocations to monitor and optimize consumption.
+
+### Copilot Studio spending policies in the Microsoft 365 admin center
+- **Status:** Rolling out
+- **Last change:** 2026-12-10, highlighted in the Copilot Studio blog; organizations opt in by creating a resource-based spending policy
+- **More info:** [Manage Copilot Studio costs in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/copilot/implement/usage-based-billing-manage-copilot-studio-costs)
+
+Admins manage Copilot Studio Copilot Credit spending in Copilot > Cost Management in the Microsoft 365 admin center, with resource-based policies per agent or per environment, monthly and per-agent limits, alerts and a billing method. For covered environments the policy replaces Power Platform admin center capacity allocations and linked billing plans; other environments keep their Power Platform settings. AI Builder credits are not covered.
 
 ### Cross-tenant orchestrated migration
 - **Status:** Roadmap
@@ -241,6 +269,13 @@ Microsoft Edge for Business extends its Data Loss Prevention enterprise connecto
 - **More info:** [Microsoft 365 Roadmap item 581778](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=581778)
 
 High Volume Email (HVE) in Exchange Online, which today only sends to internal recipients, will also deliver to external recipients such as customers and partners. It is meant for transactional messages like notifications, alerts and receipts, not marketing. Admins turn it on per HVE account with a cmdlet, throttling and suppression protect sending reputation, and billing is per external recipient.
+
+### Insider Risk Management triage summaries in Defender
+- **Status:** Roadmap
+- **Last change:** 2026-12-10, on the Microsoft 365 Roadmap: general availability January 2027
+- **More info:** [Microsoft 365 Roadmap item 567472](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=567472)
+
+When the Insider Risk Management triage agent is active, IRM alerts in the Microsoft Defender alert queue show the agent summary, with categorization, risk patterns and user details. Investigators can assess severity without leaving Defender and open the full investigation in the Purview portal.
 
 ### Local agents in the Microsoft 365 admin center
 - **Status:** Preview

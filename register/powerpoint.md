@@ -1,6 +1,6 @@
 # PowerPoint
 
-Last updated: 2026-12-01
+Last updated: 2026-12-10
 
 ## Current features
 
@@ -13,10 +13,10 @@ When creating a presentation, users can attach an existing deck so Copilot appli
 
 ### Brand Kits in PowerPoint
 - **Status:** Rolling out
-- **Last change:** 2026-12-01, logos in Brand Kits and duplicating, sharing and editing kits rolled out in November 2026
+- **Last change:** 2026-12-10, skills in Brand Kit launched: kit owners can upload a skill (.md file) that Copilot in PowerPoint uses (roadmap item 569018); 2026-12-01, logos in Brand Kits and duplicating, sharing and editing kits rolled out in November 2026
 - **More info:** [Create and manage official Brand kits in the Microsoft Copilot app](https://support.microsoft.com/en-us/microsoft-365-copilot/create-and-manage-official-brand-kits-in-the-microsoft-365-copilot-app)
 
-Brand Kits hold an organization's PowerPoint templates, colors, fonts, images, logos and brand guidance, and Copilot in PowerPoint applies a selected kit to the decks it creates. Users can duplicate a kit, share it with specific people and edit its templates in place. Creating kits needs a Microsoft Copilot (Premium) license.
+Brand Kits hold an organization's PowerPoint templates, colors, fonts, images, logos and brand guidance, and Copilot in PowerPoint applies a selected kit to the decks it creates. A kit can also include a skill file with written guidance that Copilot follows. Users can duplicate a kit, share it with specific people and edit its templates in place. Creating kits needs a Microsoft Copilot (Premium) license.
 
 ### Copilot web sources and enterprise assets in PowerPoint
 - **Status:** Rolling out

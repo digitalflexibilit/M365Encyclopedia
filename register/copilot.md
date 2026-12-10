@@ -1,6 +1,6 @@
 # Microsoft 365 Copilot
 
-Last updated: 2026-12-08
+Last updated: 2026-12-10
 
 ## Current features
 
@@ -24,6 +24,13 @@ App Blocks turns a Copilot Chat request and its data into an interactive element
 - **More info:** [Home: your starting place for work in the Microsoft Copilot app](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/home-your-starting-place-for-work-in-the-microsoft-copilot-app/4573945)
 
 Auto chooses the model and reasoning effort for each task or step, balancing quality, speed and cost. In Cowork it uses Microsoft-Decision-1.1 and splits large tasks across subagents that run side by side, which can use models from different providers. End users no longer need to pick a model by hand.
+
+### Auto-open Copilot side pane for Outlook links
+- **Status:** Roadmap
+- **Last change:** 2026-12-10, on the Microsoft 365 Roadmap: general availability February 2027
+- **More info:** [Microsoft 365 Roadmap item 557561](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=557561)
+
+When a user opens a link from Outlook in Microsoft Edge, Edge can open the Copilot side pane automatically with key points and suggested next actions based on the email and the page. Admins control it with the M365LinksAutoOpenCopilotEnabled policy.
 
 ### Autopilot
 - **Status:** Preview
@@ -353,6 +360,13 @@ A plugin that brings Salesforce account, opportunity and pipeline context into C
 - **More info:** [Microsoft 365 Roadmap item 577829](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=577829)
 
 An agent that handles customer service questions around the clock, grounded in company knowledge, Microsoft 365 data and connected CRM systems. Managers onboard it with knowledge sources, communication guidelines and escalation rules, choose semi or fully autonomous mode, and can review its activity, reasoning and performance. A CRM is optional. It is built on Agent 365 and Work IQ.
+
+### Skills Recorder in Edge
+- **Status:** Roadmap
+- **Last change:** 2026-12-10, on the Microsoft 365 Roadmap: preview December 2026, general availability March 2027
+- **More info:** [Microsoft 365 Roadmap item 582978](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582978)
+
+Users teach Copilot Cowork a repeatable browser task by doing it once in Microsoft Edge. Skills Recorder turns the recorded actions into a personal skill that the user can review, save and later ask Cowork to run.
 
 ### Tableau Copilot connector
 - **Status:** Rolling out
