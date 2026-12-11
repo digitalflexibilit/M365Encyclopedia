@@ -1,6 +1,6 @@
 # Microsoft Teams
 
-Last updated: 2026-12-10
+Last updated: 2026-12-11
 
 ## Current features
 
@@ -174,7 +174,7 @@ After a large event (previously called a town hall), organizers can use AI to cr
 
 ### Event registrations up to 20,000
 - **Status:** Roadmap
-- **Last change:** 2026-11-25, timeline updated 2026-11-23: preview mid to late December 2026, general availability January 2027
+- **Last change:** 2026-12-11, timeline updated: preview January 2027, general availability February 2027; 2026-11-25, timeline updated 2026-11-23: preview mid to late December 2026, general availability January 2027
 - **More info:** [Microsoft 365 Roadmap item 574110](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=574110)
 
 Registration capacity for town halls and webinars grows with the event's attendee capacity. Organizers with Teams Enterprise can allow up to 3,000 registrations and those with Attendee Capacity Packs up to 20,000. Large webinars with registration do not support broadcast-style streaming. Admins assign capacity packs in the Teams admin center.
@@ -213,6 +213,13 @@ Users who opt in can create a face profile with their camera during eligible Tea
 - **More info:** [Microsoft 365 Copilot release notes](https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes)
 
 Users can opt in to create a voice profile from audio captured in their Teams meetings, from the Recognition tab in Teams settings, instead of recording a separate enrollment. The voice profile helps Teams identify speakers in transcripts and recaps. Admins can turn the feature on or off. Available on Windows and Mac.
+
+### External presenters in event group chat
+- **Status:** Roadmap
+- **Last change:** 2026-12-11, added to the Microsoft 365 Roadmap, preview February 2027, general availability March 2027
+- **More info:** [Microsoft 365 Roadmap item 573706](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=573706)
+
+The event group chat, a private chat for organizers, co-organizers and presenters of an event or structured meeting, will also include presenters from outside the organization. This helps the event team coordinate with external speakers before and during the event. Applies to Teams on desktop, Mac, iOS and Android.
 
 ### Facilitator answers open questions
 - **Status:** Roadmap

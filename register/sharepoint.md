@@ -1,6 +1,6 @@
 # SharePoint
 
-Last updated: 2026-12-10
+Last updated: 2026-12-11
 
 ## Current features
 
@@ -18,9 +18,16 @@ A heatmap for SharePoint admins that shows where agents access SharePoint and On
 
 Shows SharePoint admins how agents, such as SharePoint agents, declarative agents and custom agents, read and search content across SharePoint and OneDrive, based on audit logs. Admins see the sites with the most agents and the top agents per site, and can apply Restricted access control or Restricted content discovery from the report. Found in the SharePoint admin center under Reports, Agent insights, or through PowerShell. Without SharePoint Advanced Management, admins must first enable data collection.
 
+### AI in SharePoint for government clouds
+- **Status:** Roadmap
+- **Last change:** 2026-12-11, added to the Microsoft 365 Roadmap: GCC January 2027 (item 583086), GCC High February 2027 (item 583087)
+- **More info:** [Microsoft 365 Roadmap item 583086](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=583086)
+
+Brings AI in SharePoint to GCC and GCC High tenants. Users describe what they need in natural language and Copilot helps create, configure and use sites, pages, lists and libraries in a multi-turn conversation.
+
 ### AI input widget and content preview in Copilot
-- **Status:** Rolling out
-- **Last change:** 2026-12-01, rolled out in November 2026
+- **Status:** GA
+- **Last change:** 2026-12-11, Microsoft 365 Roadmap status Launched (November 2026); 2026-12-01, rolled out in November 2026
 - **More info:** [Microsoft 365 Roadmap item 574106](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=574106)
 
 Users of Copilot in SharePoint see saved and unsaved preview content beside the chat, and can fill in HTML forms that Copilot creates and send their answers back to the chat. It helps review and refine what Copilot builds before saving it.
@@ -87,6 +94,13 @@ Developers use SharePoint Framework (SPFx) 1.24 or later to build interactive UI
 - **More info:** [Get started with Copilot in SharePoint](https://learn.microsoft.com/en-us/sharepoint/copilot-in-sharepoint-get-started)
 
 Users ask Copilot in SharePoint to create a Word document, Excel workbook or PowerPoint presentation from information they gathered in SharePoint. Creating individual files is included with the Microsoft 365 Copilot license; creating files at scale is advanced work that uses Copilot Credits.
+
+### Enterprise store plugins in Copilot in SharePoint
+- **Status:** GA
+- **Last change:** 2026-12-11, Microsoft 365 Roadmap status Launched (December 2026)
+- **More info:** [Microsoft 365 Roadmap item 567669](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=567669)
+
+Copilot in SharePoint can use plugins from the organization's enterprise store. A plugin can bundle skills, MCP servers and other capabilities, and works the same in Copilot in SharePoint as in other agentic products, whether an admin installed it for the tenant or a user added it. Plugins are governed in the Microsoft 365 admin center.
 
 ### Everyone except external users permissions report
 - **Status:** GA
@@ -229,8 +243,8 @@ Gives Copilot and agents more than 60 SharePoint operations, such as working wit
 A new SharePoint Framework model in which an SPFx solution controls a site's full welcome page as a single-page application, instead of only a section of a SharePoint page. The site keeps its libraries, lists, permissions and other features. Intended for developers who build custom site experiences; Microsoft says the solutions can also be exposed in Teams and Copilot.
 
 ### Skills in Copilot in SharePoint
-- **Status:** Roadmap
-- **Last change:** 2026-12-07, Microsoft 365 Roadmap item 567668 planned for December 2026, documentation published
+- **Status:** GA
+- **Last change:** 2026-12-11, Microsoft 365 Roadmap status Launched (December 2026); 2026-12-07, Microsoft 365 Roadmap item 567668 planned for December 2026, documentation published
 - **More info:** [Extend Copilot in SharePoint with skills](https://learn.microsoft.com/en-us/sharepoint/copilot-in-sharepoint-skills)
 
 Users ask Copilot in SharePoint to turn a repeatable multistep workflow into a skill that it can reuse in later prompts. A personal skill is stored in the user's OneDrive and works across sites; a site skill is stored in the site's Agent Assets library and is managed by site owners under Settings, Site skills. Users need Edit permission to create a skill and View permission to run one, and skills never expand a user's permissions.

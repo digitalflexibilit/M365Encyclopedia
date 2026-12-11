@@ -1,6 +1,6 @@
 # Admin and governance
 
-Last updated: 2026-12-10
+Last updated: 2026-12-11
 
 ## Current features
 
@@ -17,6 +17,13 @@ A place in the Microsoft 365 admin center that lists governance tasks, such as i
 - **More info:** [Microsoft 365 Roadmap item 568785](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=568785)
 
 Purview admins get explicit control over whether adaptive scopes evaluate the lifecycle state of recipients and site owners, so policy targeting and scope membership match organizational requirements.
+
+### Administrative units for Copilot and Cowork DLP
+- **Status:** GA
+- **Last change:** 2026-12-11, Microsoft 365 Roadmap status Launched (November 2026)
+- **More info:** [Microsoft 365 Roadmap item 575287](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=575287)
+
+Purview DLP policies for Microsoft 365 Copilot, Copilot Chat and Cowork can be scoped to administrative units. Regional or departmental admins manage the Copilot DLP policies for their own unit without tenant-wide permissions. Existing tenant-wide policies keep applying, and using administrative units is optional.
 
 ### Agent 365 Business Analytics
 - **Status:** GA
@@ -75,8 +82,8 @@ Exchange Online auto-expanding archive mailboxes can grow beyond the former 1.5 
 For each enforced auto-labeling policy that covers SharePoint or OneDrive, admins can view which files were labeled, are pending or are not labeled, and whether those files were found in the latest simulation run. It helps admins follow enforcement progress against the simulation. The report is available for 30 days after a simulation run.
 
 ### Auto-labeling for legacy Office files
-- **Status:** Roadmap
-- **Last change:** 2026-12-09, a second roadmap item (578872) lists general availability for January 2027; 2026-11-27, on the Microsoft 365 Roadmap (item 574363), planned for December 2026
+- **Status:** GA
+- **Last change:** 2026-12-11, Microsoft 365 Roadmap item 574363 status Launched (December 2026); 2026-12-09, a second roadmap item (578872) lists general availability for January 2027; 2026-11-27, on the Microsoft 365 Roadmap (item 574363), planned for December 2026
 - **More info:** [Microsoft 365 Roadmap item 578872](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=578872)
 
 Microsoft Purview server-side auto-labeling will also evaluate and label legacy Office formats (.doc, .xls and .ppt) in SharePoint and OneDrive. Admins configure it in existing auto-labeling policies.
@@ -326,6 +333,13 @@ From 16 October 2026 the Copilot offers that need a base subscription carry (add
 
 From 1 December 2026 the Microsoft 365 Copilot EDU Faculty and EDU Student SKUs can be bought without a prerequisite license. The December price list shows a wrong price for these SKUs, so new volume licensing customers use the November price list until the fix on 1 January 2027.
 
+### Microsoft 365 data location choice
+- **Status:** Rolling out
+- **Last change:** 2026-12-11, available from 2026-12-16, selections take effect 2027-03-09 (Partner Center announcement of 8 December 2026)
+- **More info:** [December 2026 announcements - Microsoft 365 data residency update](https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#microsoft-365-data-residency-update)
+
+Admins of eligible tenants in India, Japan, Canada and the United Kingdom, and eligible Education tenants in France, Germany, Norway, Sweden and Switzerland, choose whether Microsoft 365 customer data at rest is stored in-country or in the macro region. It covers Exchange Online, SharePoint, OneDrive, Teams, Copilot and Copilot Chat. The setting is under Settings > Org settings > Organization profile > Data location in the Microsoft 365 admin center, each tenant already has a default, and no data moves before 9 March 2027.
+
 ### Microsoft Agent 365
 - **Status:** GA
 - **Last change:** 2026-05-01, feature listed
@@ -361,12 +375,26 @@ Partners and organizations with several tenants get one view to deploy, compare 
 
 Admins will be able to scope Purview network data security DLP policies, integrated with Microsoft Entra Global Secure Access Internet Access, to all websites or to all websites except specific cloud apps. This extends protection to sites that are not in the Defender for Cloud Apps catalog.
 
+### Nonprofit Microsoft 365 Copilot Business
+- **Status:** GA
+- **Last change:** 2026-12-11, new nonprofit SKU available since 2026-12-01 (Partner Center announcement of 10 December 2026)
+- **More info:** [December 2026 announcements - Nonprofit Microsoft 365 Copilot Business SKU](https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#now-available-nonprofit-microsoft-365-copilot-business-sku)
+
+Small and medium-sized nonprofits can buy Microsoft 365 Copilot Business at 17.85 USD per user per month, 15% below the commercial price, for up to 300 users. It is sold through Cloud Solution Provider partners.
+
 ### Office LTSC 2021 end of support
 - **Status:** Retiring
 - **Last change:** 2026-10-13, feature listed
 - **More info:** [October 2026 announcements - Partner Center](https://learn.microsoft.com/en-us/partner-center/announcements/2026-october)
 
 Office, Project and Visio LTSC 2021 no longer receive updates or security fixes. Copilot works only on cloud-backed Microsoft 365 apps.
+
+### Office.js on the Microsoft 365 unified domain
+- **Status:** GA
+- **Last change:** 2026-12-11, new CDN endpoint available, required for new Marketplace submissions and for existing add-ins from May 2027 (Microsoft 365 Developer blog of 10 December 2026)
+- **More info:** [Referencing the Office JavaScript API library from its CDN](https://learn.microsoft.com/en-us/office/dev/add-ins/develop/referencing-the-javascript-api-for-office-library-from-its-cdn)
+
+Office Add-ins can load Office.js from officeapis.public.onecdn.static.microsoft, part of the Microsoft 365 unified domains, instead of appsforoffice.microsoft.com. Admins who follow Microsoft 365 network guidance need no allow-list change. Developers must stop relying on Microsoft Ajax loaded by Office.js, register every ExecuteFunction handler with Office.actions.associate and check Content Security Policy and Trusted Types settings.
 
 ### Plugin and skill governance
 - **Status:** GA
@@ -437,6 +465,13 @@ Admins choose custom organizational attributes in the Microsoft 365 Organization
 - **More info:** [Configure skills in the Power Platform admin center](https://learn.microsoft.com/en-us/power-platform/admin/skills-copilot-studio-rule)
 
 Admins choose which types of skills Copilot Studio agents can reference, per environment (Security, Data and privacy) or per environment group (Rules tab) in the Power Platform admin center. It gives environment-level governance and observability for skills. Advanced connector policies do not support this rule. Replaces Copilot Studio virtual connectors in classic data policies.
+
+### Static egress IP addresses for MCP connectors
+- **Status:** GA
+- **Last change:** 2026-12-11, documented with a downloadable IP list, highlighted in the Copilot connectors update of 10 December 2026
+- **More info:** [Static IP addresses for MCP and federated connectors](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-network-requirements)
+
+MCP tool calls from declarative agents and federated Copilot connectors come from a fixed, published set of outbound IP addresses, with a separate list for EU regions. Admins of MCP servers can allow-list these addresses instead of large Azure ranges. It is on by default, does not replace authentication, and the list can change with seven days' notice.
 
 ### Study and Learn lock for student Copilot Chat
 - **Status:** Rolling out

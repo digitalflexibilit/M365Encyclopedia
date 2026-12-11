@@ -1,6 +1,6 @@
 # Power Automate
 
-Last updated: 2026-12-02
+Last updated: 2026-12-11
 
 ## Current features
 
@@ -73,6 +73,13 @@ Desktop flows will start directly when a supported event happens, without an int
 - **More info:** [Use flowchart mode in Power Automate for desktop (preview)](https://learn.microsoft.com/en-us/power-automate/desktop-flows/flowchart-flow-designer)
 
 A visual canvas with nodes and connections for building and debugging desktop flows in Power Automate for desktop. During debugging the active step is highlighted and makers can jump to errors. Used by makers who prefer a visual view over the action list.
+
+### Invoke computer use in desktop flows
+- **Status:** Roadmap
+- **Last change:** 2026-12-11, added to the Microsoft 365 Roadmap, preview January 2027, general availability April 2027
+- **More info:** [Microsoft 365 Roadmap item 582056](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582056)
+
+A new Power Automate for desktop action lets makers describe a UI task in natural language and have a computer use model perform the clicks and typing. Makers bring their own model through Microsoft Foundry or an OpenAI-compatible endpoint, in the cloud, on premises or on the device, and choose a pure vision mode or a mode that uses the Power Automate UI automation framework. It helps with dynamic interfaces where selector-based automation breaks.
 
 ### Invoke LLM in desktop flows
 - **Status:** Roadmap

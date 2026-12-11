@@ -1,6 +1,6 @@
 # Outlook
 
-Last updated: 2026-12-09
+Last updated: 2026-12-11
 
 ## Current features
 
@@ -108,6 +108,13 @@ End users can select several or all of their inbox rules and delete, enable or d
 - **More info:** [Microsoft 365 Copilot release notes](https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes)
 
 When users sort the message list by a field other than From, Subject or Date Received, Outlook on Windows shows a column with the sort value. Sorting by Flag Due Date is also supported.
+
+### Multiple Intune-managed government accounts on mobile
+- **Status:** Roadmap
+- **Last change:** 2026-12-11, added to the Microsoft 365 Roadmap, planned for January 2027
+- **More info:** [Microsoft 365 Roadmap item 583170](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=583170)
+
+Outlook for iOS and Android will allow more than one Intune-managed government account in the app on the same device. Existing Intune and mailbox policies keep applying. Removes the earlier single-account limit for GCC, GCC High and DoD tenants.
 
 ### Prepare with Copilot from a meeting invitation
 - **Status:** Roadmap

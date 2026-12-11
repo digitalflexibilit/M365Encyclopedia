@@ -1,6 +1,6 @@
 # OneDrive
 
-Last updated: 2026-12-08
+Last updated: 2026-12-11
 
 ## Current features
 
@@ -34,10 +34,10 @@ Each file or folder gets one default link. Changing permissions updates the same
 
 ### Libraries view
 - **Status:** GA
-- **Last change:** 2026-11-21, roadmap status Launched, highlighted at Ignite 2026
+- **Last change:** 2026-12-11, now also on iOS as My Libraries, with library search by name and a My Sites view; Android coming; 2026-11-21, roadmap status Launched, highlighted at Ignite 2026
 - **More info:** [Microsoft 365 Roadmap item 566315](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=566315)
 
-Replaces the More places page in OneDrive on the web with a Libraries view that lists recently used SharePoint libraries, Teams libraries and favorite sites. End users can filter by keyword, sort by recent activity or name, and switch between list and tile views. Replaces More places.
+Replaces the More places page in OneDrive on the web with a Libraries view that lists recently used SharePoint libraries, Teams libraries and favorite sites. End users can filter by keyword, sort by recent activity or name, and switch between list and tile views. The view is also on iOS as My Libraries, users can search for a library by name, and a My Sites view lists the group-backed sites they belong to. Replaces More places.
 
 ### OneDrive pay-as-you-go storage
 - **Status:** Rolling out
@@ -45,6 +45,27 @@ Replaces the More places page in OneDrive on the web with a Libraries view that 
 - **More info:** [Add more OneDrive and SharePoint storage to your Microsoft 365 subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/add-storage-space#add-microsoft-365-onedrive-storage)
 
 Admins can let selected OneDrive accounts grow beyond their licensed storage through the Microsoft 365 OneDrive Storage pay-as-you-go service. Only usage above the licensed quota is billed, at USD 0.20 per GB per month. It requires pay-as-you-go billing linked to an Azure subscription and is not available for education, GCC or 21Vianet customers.
+
+### PDF page management on iOS
+- **Status:** Roadmap
+- **Last change:** 2026-12-11, added to the Microsoft 365 Roadmap, planned for February 2027
+- **More info:** [Microsoft 365 Roadmap item 582960](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582960)
+
+Users of the OneDrive app on iOS can add blank pages, reorder pages and delete pages in a PDF without switching to another editing app.
+
+### Refreshed OneDrive app for iOS
+- **Status:** GA
+- **Last change:** 2026-12-11, generally available, including iPad (OneDrive blog of 7 December 2026)
+- **More info:** [Find your shared files faster: New libraries, shortcuts and mobile experiences in OneDrive](https://techcommunity.microsoft.com/blog/microsoftonedriveblog/find-your-shared-files-faster-new-libraries-shortcuts-and-mobile-experiences-in-onedrive/4579479)
+
+The OneDrive app for iPhone and iPad gets refreshed Home, Shared and Favorites views and brings the People and Meetings views from the web to mobile. End users find files by who shared them or which meeting they belong to.
+
+### Shortcuts folder
+- **Status:** GA
+- **Last change:** 2026-12-11, generally available on web, iOS, Windows and macOS (OneDrive blog of 7 December 2026)
+- **More info:** [Find your shared files faster: New libraries, shortcuts and mobile experiences in OneDrive](https://techcommunity.microsoft.com/blog/microsoftonedriveblog/find-your-shared-files-faster-new-libraries-shortcuts-and-mobile-experiences-in-onedrive/4579479)
+
+When users add their first shortcut to a shared folder, OneDrive can put shortcuts in a dedicated Shortcuts folder with its own color and icon. Users choose per shortcut whether it goes into that folder, the root of their OneDrive or another location.
 
 ## Retired / replaced
 

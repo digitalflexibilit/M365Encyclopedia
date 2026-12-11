@@ -1,6 +1,6 @@
 # Microsoft 365 Copilot
 
-Last updated: 2026-12-10
+Last updated: 2026-12-11
 
 ## Current features
 
@@ -10,6 +10,13 @@ Last updated: 2026-12-10
 - **More info:** [Microsoft 365 Roadmap item 582569](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582569)
 
 Three Cowork skills help marketers and sellers plan outreach from Dynamics 365 data. Account Context turns a plain-language outreach goal into a proposed account list from Dynamics 365 Customer Insights, Sales and Customer Service data and leaves out accounts with an open case or opportunity. Target Group suggests the decision makers to contact in each account, and a segmentation skill adds the confirmed contacts to a static Customer Insights - Journeys segment. The user reviews and confirms each step.
+
+### Admin-published federated connectors
+- **Status:** Rolling out
+- **Last change:** 2026-12-11, ServiceNow ITSM, Benchling and Snowflake connectors available as admin-published connectors (Copilot connectors update of 10 December 2026)
+- **More info:** [Admin-published federated connectors](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/admin-published-federated-connectors)
+
+Federated Copilot connectors for products where each customer has its own MCP endpoint or OAuth app, such as ServiceNow ITSM, Salesforce, Benchling and Snowflake. Admins pick a Microsoft-curated template in the Microsoft 365 admin center under Copilot > Connectors, enter only the organization-specific endpoint and sign-in details, and choose the audience. The connector reads data live at query time without indexing it and is ready to test within 30 minutes.
 
 ### App Blocks
 - **Status:** Rolling out
@@ -96,11 +103,18 @@ Code lets users describe an app, tracker, dashboard or automation in natural lan
 Admins can include or exclude specific Confluence spaces and use CQL query strings to limit which Confluence Cloud pages the Copilot connector syncs. This keeps irrelevant or sensitive pages out of Copilot answers.
 
 ### Copilot app mode handoffs
-- **Status:** Rolling out
-- **Last change:** 2026-12-08, Microsoft 365 Roadmap item rolling out (planned November 2026)
+- **Status:** GA
+- **Last change:** 2026-12-11, Microsoft 365 Roadmap status Launched (November 2026); 2026-12-08, Microsoft 365 Roadmap item rolling out (planned November 2026)
 - **More info:** [Microsoft 365 Roadmap item 577841](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=577841)
 
 When a prompt in Chat in the Microsoft 365 Copilot app fits another mode better, such as Cowork, Copilot shows a suggestion card that explains why and offers to switch. The chat conversation is attached to the prompt in the new mode so context is kept. Used by end users.
+
+### Copilot Chat in Dynamics 365 finance and operations
+- **Status:** Roadmap
+- **Last change:** 2026-12-11, added to the Microsoft 365 Roadmap, preview December 2026, general availability July 2027
+- **More info:** [Microsoft 365 Roadmap item 582070](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582070)
+
+Microsoft 365 Copilot Chat is embedded in Dynamics 365 finance and operations apps. Users ask questions in natural language, for example why an account balance is high, and Copilot opens the right pages, applies filters and summarizes the data. It combines ERP data with context from email, meetings, documents and Teams.
 
 ### Copilot Chat regenerate response
 - **Status:** Rolling out
@@ -257,8 +271,8 @@ Users can export a Copilot Chat response to Word, Excel, PowerPoint or PDF. The 
 Fabric IQ grounds Copilot Chat and Cowork in trusted business data, including Power BI semantic models. Business users get answers based on governed data without leaving Copilot.
 
 ### Federated Copilot connector actions
-- **Status:** Rolling out
-- **Last change:** 2026-12-02, listed in the Microsoft 365 Copilot release notes of 1 December 2026
+- **Status:** GA
+- **Last change:** 2026-12-11, connector write actions generally available in Copilot Chat and Cowork (Copilot connectors update of 10 December 2026); 2026-12-02, listed in the Microsoft 365 Copilot release notes of 1 December 2026
 - **More info:** [Federated connectors overview](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview)
 
 Federated Copilot connectors, which read data from third-party services through MCP in real time, can now also create, update and delete data in those services from Copilot Chat, for example turning an email into an issue or updating a CRM record. Actions run with the user's own permissions, and each write or delete needs the user's approval (allow once, for the conversation, or always). Admins review a connector's tools and can disable it in the Microsoft 365 admin center; Researcher stays read-only.
@@ -349,10 +363,10 @@ Results from Copilot connectors in Search appear as entity cards with metadata i
 
 ### Salesforce in Copilot
 - **Status:** Preview
-- **Last change:** 2026-11-17, public preview announced
-- **More info:** [What's new in Copilot Cowork at Ignite 2026](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/whats-new-in-copilot-cowork-at-ignite-2026/4572242)
+- **Last change:** 2026-12-11, documented as the Salesforce connector (Copilotforce), an admin-published federated connector for Copilot Chat and Cowork in public preview; on the Microsoft 365 Roadmap (item 583107) for January 2027; 2026-11-17, public preview announced
+- **More info:** [Salesforce connector (preview) - Copilotforce](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-admin-published-federated-connector)
 
-A plugin that brings Salesforce account, opportunity and pipeline context into Copilot Cowork, with more than 38 prebuilt sales skills. Sales users work with Salesforce data without leaving Copilot. Admins control which plugins are available.
+A plugin that brings Salesforce account, opportunity and pipeline context into Copilot Cowork, with more than 38 prebuilt sales skills. Sales users work with Salesforce data without leaving Copilot. Admins control which plugins are available. Admins set it up in the Microsoft 365 admin center under Copilot > Connectors with a Salesforce External Client App. It uses the Salesforce beta MCP server, reads and writes live CRM data with each user's own Salesforce permissions, and asks for confirmation before saving changes.
 
 ### Service Agent in Microsoft 365
 - **Status:** Roadmap
@@ -384,10 +398,10 @@ Today surfaces an end user's priorities across mail, calendar, Teams chats, meet
 
 ### Usage-based billing default for Copilot Business
 - **Status:** Roadmap
-- **Last change:** 2026-10-01, effective date moved from 2026-11-02 to 2026-12-01
-- **More info:** [October 2026 announcements - Partner Center](https://learn.microsoft.com/en-us/partner-center/announcements/2026-october)
+- **Last change:** 2026-12-11, start moved from 2026-12-01 to Microsoft FY27 Q3 (January to March 2027), announced 2026-11-03; 2026-10-01, effective date moved from 2026-11-02 to 2026-12-01
+- **More info:** [November 2026 announcements - Partner Center](https://learn.microsoft.com/en-us/partner-center/announcements/2026-november)
 
-From 1 December 2026, usage-based billing is on by default for new Microsoft 365 Copilot Business licenses bought through CSP, with a default limit of 4,000 Copilot Credits per user per month that admins can change. Not available at first in several markets.
+From Microsoft FY27 Q3 (January to March 2027), usage-based billing is on by default for new Microsoft 365 Copilot Business licenses bought through CSP, with a default limit of 4,000 Copilot Credits per user per month that admins can change. Not available at first in several markets.
 
 ### Usage-based billing models in Chat and Office
 - **Status:** Roadmap

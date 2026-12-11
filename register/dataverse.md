@@ -1,6 +1,6 @@
 # Dataverse
 
-Last updated: 2026-12-03
+Last updated: 2026-12-11
 
 ## Current features
 
@@ -38,6 +38,13 @@ Admins review Dataverse storage in the Power Platform admin center under Manage,
 - **More info:** [Filter-based security in Microsoft Dataverse (preview)](https://learn.microsoft.com/en-us/power-platform/admin/filter-based-security)
 
 Admins grant row-level access based on record data, such as a territory or city, instead of ownership. FetchXML record filters linked to a table create filter privileges that are assigned through security roles. A new Filtered ownership type uses only these filters, and on user, team or organization owned tables they add access on top of the existing model. A simplified experience in the Power Platform maker portal will let admins and makers create and manage the filters.
+
+### Link to Fabric monitoring dashboard
+- **Status:** Preview
+- **Last change:** 2026-12-11, public preview announced on the Power Platform blog on 7 December 2026
+- **More info:** [Link to Fabric monitoring dashboard](https://learn.microsoft.com/en-us/power-apps/maker/data-platform/fabric-link-monitoring-dashboard)
+
+A dashboard on the Link data page in Power Apps shows the sync health of a low-latency Link to Fabric connection: which tables are healthy, delayed or failed, whether Fabric shortcuts are available, detailed errors and seven days of daily health snapshots. It is for admins and IT teams. Record counts are point-in-time estimates. Only low-latency links are supported in the preview.
 
 ### Link to Microsoft Fabric
 - **Status:** GA
