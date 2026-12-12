@@ -1,6 +1,6 @@
 # Microsoft 365 Copilot
 
-Last updated: 2026-12-11
+Last updated: 2026-12-12
 
 ## Current features
 
@@ -256,6 +256,13 @@ Cowork can suggest tasks for and call declarative agents that an organization ha
 
 Plugins that bring Dynamics 365 Sales, Customer Service and finance and operations skills into Copilot Cowork, PowerPoint and Excel. The Sales plugin covers account briefs, pitch decks, business reviews, proposals and pipeline insights, and the ERP plugin adds finance skills such as month-end close support. The Customer Service plugin, delivered through the Service app, lets representatives in Cowork prioritize cases, get case briefs with SLA context, draft replies from knowledge articles and prepare escalations, with checkpoints before changes are written to Dynamics 365. Users need a Copilot license and access to the Dynamics 365 data.
 
+### Expanded Context IQ
+- **Status:** GA
+- **Last change:** 2026-12-12, Microsoft 365 Roadmap item 570854 marked Launched, general availability November 2026
+- **More info:** [Microsoft 365 Roadmap item 570854](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=570854)
+
+While writing a prompt, users can find and pick additional agents, skills and content sources to include, extending the existing Context IQ suggestions. It helps end users point Copilot at the right tools and files without leaving the prompt box.
+
 ### Export Copilot responses to Office and PDF
 - **Status:** Roadmap
 - **Last change:** 2026-12-02, added to the Microsoft 365 Roadmap, planned for December 2026
@@ -438,6 +445,20 @@ Developers can call Work IQ endpoints (A2A, MCP and REST) from their own agents 
 
 Gives custom agents built on Work IQ the same document understanding that Copilot uses, including Markdown, images, thumbnails, summaries and lookups inside a file. Developers and makers get better answers from SharePoint and OneDrive content without building their own processing. Deeper context for sites, chats, meetings and email is planned later, without dates.
 
+### Work IQ dynamic skills
+- **Status:** Preview
+- **Last change:** 2026-12-12, on the Microsoft 365 Roadmap (item 570869) with preview from October 2026 and general availability planned for January 2027
+- **More info:** [Microsoft 365 Roadmap item 570869](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=570869)
+
+Agents built on Work IQ choose the most relevant skills for each request at run time, instead of using a fixed set. Makers and developers get agents that pick the right procedure for the task without extra configuration.
+
+### Work IQ enterprise profiles
+- **Status:** Roadmap
+- **Last change:** 2026-12-12, added to the Microsoft 365 Roadmap (item 579901), planned for December 2026
+- **More info:** [Microsoft 365 Roadmap item 579901](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=579901)
+
+New Work IQ paths (/people/me, /people/byEmail and /people/byObjectId) let the Work IQ MCP server read the full Microsoft 365 profile of any user in the organization. Developers and agent builders use it to give agents richer people context in their answers.
+
 ### Work IQ listen capability
 - **Status:** Preview
 - **Last change:** 2026-12-05, Microsoft 365 Roadmap item 570867 dated: preview December 2026, general availability January 2027; 2026-11-17, announced at Ignite 2026
@@ -458,6 +479,13 @@ A Work IQ plugin brings Microsoft 365 work context, such as mail, meetings and f
 - **More info:** [Microsoft 365 Roadmap item 572674](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=572674)
 
 Authorized apps and agents can read the transcript of a supported Teams meeting or call while it is in progress, through Work IQ and the Model Context Protocol (MCP). Developers combine the live conversation with business data for things like recommendations, support assistance and action-item capture. It uses an active Teams transcript, needs the right permissions and consent, and does not start transcription by itself.
+
+### Work IQ REST endpoint tools
+- **Status:** GA
+- **Last change:** 2026-12-12, Microsoft 365 Roadmap item 570868 marked Launched, general availability November 2026
+- **More info:** [Microsoft 365 Roadmap item 570868](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=570868)
+
+Agents can use supported REST endpoints as tools through governed Work IQ integrations. Developers and makers use it to connect agents to services that do not offer an MCP server, while admins keep control through Work IQ governance.
 
 ### Workforce Insights Agent
 - **Status:** Roadmap

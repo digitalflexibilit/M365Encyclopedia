@@ -1,6 +1,6 @@
 # Microsoft Teams
 
-Last updated: 2026-12-11
+Last updated: 2026-12-12
 
 ## Current features
 
@@ -31,6 +31,13 @@ Agents built for Teams can now stream their reply while it is generated, in ever
 - **More info:** [What's New in Microsoft Teams | October - December 2026](https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--october---december-2026/4572650)
 
 Agents get their own Microsoft Entra account, so they join teams under their own name with an accountable owner. People can find them, add them to chats, channels and meetings, and @mention them like colleagues, and agents can contribute proactively within organizational limits. Admins approve agents, set their access, review their activity in Microsoft Agent 365 and can disable them. Developers build them with the Teams SDK from an agent blueprint.
+
+### AI Interpreter for Teams events
+- **Status:** Roadmap
+- **Last change:** 2026-12-12, on the Microsoft 365 Roadmap (item 576711), planned for February 2027
+- **More info:** [Microsoft 365 Roadmap item 576711](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=576711)
+
+Brings real-time AI speech interpretation from Interpreter to town halls and webinars. Organizers choose the supported languages for the event, and attendees listen in their preferred language instead of reading translated captions.
 
 ### AI Workflows in the Workflows app
 - **Status:** Rolling out
@@ -111,7 +118,7 @@ Paired Teams Rooms on Android devices and Android-based touch boards can work to
 
 ### Copilot and AI controls for meetings
 - **Status:** Roadmap
-- **Last change:** 2026-12-10, preview moved from December 2026 to January 2027, general availability stays January 2027; 2026-12-09, on the Microsoft 365 Roadmap: preview December 2026, general availability January 2027
+- **Last change:** 2026-12-12, general availability moved from January to February 2027, preview stays January 2027; 2026-12-10, preview moved from December 2026 to January 2027, general availability stays January 2027; 2026-12-09, on the Microsoft 365 Roadmap: preview December 2026, general availability January 2027
 - **More info:** [Microsoft 365 Roadmap item 577399](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=577399)
 
 Meeting organizers get more control over who can turn on and use Copilot and other AI features in a meeting, and IT admins get a simpler policy model to govern AI in meetings and in post-meeting experiences. The aim is more predictable administration for compliance and governance scenarios.
@@ -122,6 +129,13 @@ Meeting organizers get more control over who can turn on and use Copilot and oth
 - **More info:** [Release Notes for Microsoft 365 Copilot](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes)
 
 In the Recap tab of a recorded call queue call in the Queues app, users can open Copilot Chat to summarize the call and ask questions about it. Available on Windows and Mac, and the user needs Copilot.
+
+### Copilot summary of new chat messages
+- **Status:** Roadmap
+- **Last change:** 2026-12-12, on the Microsoft 365 Roadmap (item 501201), planned for May 2027
+- **More info:** [Microsoft 365 Roadmap item 501201](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=501201)
+
+When a user has missed many messages in a chat, Copilot automatically summarizes the new messages so they can catch up without reading them all. Requires a Microsoft 365 Copilot license.
 
 ### Custom blocked file types for Weaponizable File Protection
 - **Status:** Rolling out
@@ -368,6 +382,13 @@ A shared countdown timer for meetings in Microsoft Teams Rooms on Windows. Peopl
 
 Users can add Microsoft 365 Copilot steps to workflows in Teams, from templates or custom workflows, to summarize information, generate content and transform data. Human review steps can be added to keep people in control.
 
+### Natural language workflow creation in the Workflows app
+- **Status:** Roadmap
+- **Last change:** 2026-12-12, added to the Microsoft 365 Roadmap (item 583104), planned for February 2027
+- **More info:** [Microsoft 365 Roadmap item 583104](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=583104)
+
+When building a workflow from scratch in the Teams Workflows app, users describe what they want to automate and AI drafts the workflow steps. The user then reviews and adjusts the steps before saving.
+
 ### New meeting controls
 - **Status:** Rolling out
 - **Last change:** 2026-11-21, becoming broadly available (announced 2026-11-19)
@@ -472,6 +493,13 @@ Call queue agents and supervisors see live call queue metrics in the Queues app 
 - **More info:** [Microsoft 365 Roadmap item 582831](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582831)
 
 Meeting participants drag and drop video tiles on the meeting stage to change the order in which people appear, so the people most important to the conversation stay in view. The change applies only to the user's own view. Planned for Teams on Windows and Mac, including GCC.
+
+### Refresh a PowerPoint Live deck without resharing
+- **Status:** Roadmap
+- **Last change:** 2026-12-12, added to the Microsoft 365 Roadmap (item 582951), planned for January 2027
+- **More info:** [Microsoft 365 Roadmap item 582951](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582951)
+
+If someone edits a slide while it is being presented in PowerPoint Live, the presenter selects Refresh and the deck updates in place. The presenter keeps going without stopping and resharing the file.
 
 ### Refreshed Copilot experience in Teams
 - **Status:** Rolling out

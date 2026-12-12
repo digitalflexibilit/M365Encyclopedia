@@ -1,6 +1,6 @@
 # Power Apps
 
-Last updated: 2026-11-25
+Last updated: 2026-12-12
 
 ## Current features
 
@@ -97,17 +97,24 @@ A Power Fx function that requests the unmasked value of one masked (secured) Dat
 
 ### Display density in model-driven apps
 - **Status:** Preview
-- **Last change:** 2026-11-16, public preview announced in the October/November 2026 Power Platform feature update
+- **Last change:** 2026-12-12, general availability planned for January 2027 (Microsoft 365 Roadmap item 572682); 2026-11-16, public preview announced in the October/November 2026 Power Platform feature update
 - **More info:** [Appearance settings for model-driven apps (preview)](https://learn.microsoft.com/en-us/power-apps/user/appearance-settings)
 
 Users pick Comfortable, Cozy or Compact spacing in the Appearance tab of Personal settings, so data-heavy work fits more information on screen. Admins can set an environment default and makers an app default, or turn the option off for an app. Requires the header and navigation refresh (wave 2) on the app.
 
 ### Generative pages: custom APIs and Application Insights telemetry
 - **Status:** Preview
-- **Last change:** 2026-11-10, both capabilities in public preview
+- **Last change:** 2026-12-12, general availability planned for January 2027 (Microsoft 365 Roadmap items 576284 and 576282); 2026-11-10, both capabilities in public preview
 - **More info:** [Generate a page using natural language with model-driven apps in Power Apps](https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/generative-pages)
 
 Generative pages in model-driven apps can call Dataverse custom APIs to run server-side business logic, such as approvals or price calculations, as the signed-in user. When an admin sets up Application Insights data export for the environment, page load performance, errors, data operations and navigation telemetry are exported automatically. Used by makers and admins.
+
+### Generative pages: Power Platform connectors
+- **Status:** Preview
+- **Last change:** 2026-12-12, on the Microsoft 365 Roadmap (item 576283) with preview from September 2026 and general availability planned for January 2027
+- **More info:** [Microsoft 365 Roadmap item 576283](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=576283)
+
+Makers can use data from Power Platform connectors in generative pages in model-driven apps. After creating a connection and adding a connection reference to the environment, they pick the connector data and describe how the page should use it, in the generative page designer or through the generative pages AI plugin.
 
 ### Microsoft Copilot in canvas apps
 - **Status:** Rolling out
@@ -150,6 +157,13 @@ After 11 December 2026 Copilot no longer suggests names for canvas app controls 
 - **More info:** [Understand SharePoint forms integration](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/sharepoint-form-integration)
 
 When a maker customizes a SharePoint list form with Power Apps, the new template uses a flexible canvas with layout containers and a multi-column form that adapts to the available width. The old template used a phone-sized single-column form. Existing customized forms keep their layout.
+
+### Row summaries in US Government clouds
+- **Status:** Roadmap
+- **Last change:** 2026-12-12, added to the Microsoft 365 Roadmap (item 576279), planned for January 2027
+- **More info:** [Microsoft 365 Roadmap item 576279](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=576279)
+
+AI-generated row summaries in model-driven apps come to supported US Government cloud environments, within their compliance and data boundary requirements. Admins and makers turn on and configure the summaries, and users see a short overview of a record at a glance.
 
 ### Updated template for apps created from SharePoint lists
 - **Status:** Rolling out

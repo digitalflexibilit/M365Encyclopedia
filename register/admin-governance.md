@@ -1,6 +1,6 @@
 # Admin and governance
 
-Last updated: 2026-12-11
+Last updated: 2026-12-12
 
 ## Current features
 
@@ -194,18 +194,18 @@ From the Microsoft 365 admin center, admins can move data from one Microsoft 365
 Admins create a connector to their own Model Context Protocol (MCP) server in the Microsoft 365 admin center (Copilot, Connectors) and deploy it across the organization. Microsoft 365 Copilot can then read and act on internal data with user-scoped sign-in. Needs the Global Administrator or AI Administrator role.
 
 ### Default library labels for existing files
-- **Status:** Preview
-- **Last change:** 2026-11-19, public preview announced at Ignite 2026
+- **Status:** Rolling out
+- **Last change:** 2026-12-12, Microsoft 365 Roadmap item 575283 moved to rolling out, December 2026; 2026-11-19, public preview announced at Ignite 2026
 - **More info:** [Secure the data that fuels AI with Microsoft Purview](https://techcommunity.microsoft.com/blog/microsoft-security-blog/secure-the-data-that-fuels-ai-with-microsoft-purview/4573266)
 
 Extends a SharePoint document library's default sensitivity label to files already in the library, without anyone opening or editing them. Compliance admins use it to protect data at rest.
 
 ### DLP for Copilot Cowork
 - **Status:** GA
-- **Last change:** 2026-12-04, sensitive information type condition for Cowork grounding added to the Microsoft 365 Roadmap (item 582559), preview January 2027; 2026-11-12, roadmap status Launched, general availability October 2026
+- **Last change:** 2026-12-12, file checks in Cowork prompts and web search added to the Microsoft 365 Roadmap (item 580459), preview January 2027, general availability February 2027; 2026-12-04, sensitive information type condition for Cowork grounding added to the Microsoft 365 Roadmap (item 582559), preview January 2027; 2026-11-12, roadmap status Launched, general availability October 2026
 - **More info:** [Learn about using Microsoft Purview Data Loss Prevention to protect interactions with Microsoft 365 Copilot, Copilot Chat, and Cowork](https://learn.microsoft.com/purview/dlp-microsoft365-copilot-location-learn-about)
 
-The Purview DLP policy location for Microsoft Copilot and Copilot Chat now also covers Copilot Cowork, so one policy applies to all three. Admins can stop Cowork from processing labeled files and emails, block prompts that contain sensitive information types and stop such prompts from going to web search. Blocking external email and custom policy tip links are not yet supported for Cowork. From a January 2027 preview, a "Content contains sensitive information types" condition with the "Restrict Copilot from processing content" action will also keep Cowork from grounding on files and emails already classified with those types, even when they are not labeled.
+The Purview DLP policy location for Microsoft Copilot and Copilot Chat now also covers Copilot Cowork, so one policy applies to all three. Admins can stop Cowork from processing labeled files and emails, block prompts that contain sensitive information types and stop such prompts from going to web search. Blocking external email and custom policy tip links are not yet supported for Cowork. From a January 2027 preview, a "Content contains sensitive information types" condition with the "Restrict Copilot from processing content" action will also keep Cowork from grounding on files and emails already classified with those types, even when they are not labeled. From a January 2027 preview, DLP will also check files that users upload, reference or attach in Cowork prompts, including local uploads, OneDrive and SharePoint files and links, block matching files before they reach the model, and keep them out of external web search. It reuses existing Copilot DLP policies and logs matches in audit and Activity Explorer.
 
 ### DLP for Copilot Studio agents
 - **Status:** Roadmap

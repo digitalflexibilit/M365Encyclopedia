@@ -1,6 +1,6 @@
 # Other Microsoft 365 apps
 
-Last updated: 2026-12-11
+Last updated: 2026-12-12
 
 ## Current features
 
@@ -25,6 +25,13 @@ Global, AI and Viva Insights admins will manage who can use Viva Insights Copilo
 
 Eligible organizations can use agent insights in Viva Insights without an Agent 365 license. They still need at least 50 Microsoft 365 Copilot licenses. Analysts and leaders use it to see how agents are used.
 
+### Clipchamp inline recorder with voiceovers
+- **Status:** Roadmap
+- **Last change:** 2026-12-12, added to the Microsoft 365 Roadmap (item 581722), planned for January 2027
+- **More info:** [Microsoft 365 Roadmap item 581722](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=581722)
+
+A new recorder built into the Clipchamp editor captures screen, camera or audio without leaving the editing workflow. Users can also record a voiceover while the timeline plays, which makes it easier to narrate what happens on screen.
+
 ### Clipchamp videos from PowerPoint with Copilot
 - **Status:** Roadmap
 - **Last change:** 2026-12-02, added to the Microsoft 365 Roadmap, planned for December 2026
@@ -48,10 +55,10 @@ Adds expanded Cowork adoption and impact metrics to the Copilot and Consumption 
 
 ### Copilot Dashboard metrics export
 - **Status:** Rolling out
-- **Last change:** 2026-12-09, row-level export of Copilot metrics (item 500872) and de-identified agent metrics from the Agent Dashboard (item 560538) rolling out; day-level export (item 547749) planned for January 2027
+- **Last change:** 2026-12-12, export of de-identified agent metrics from the Agent Dashboard (item 560538) and the Agent Dashboard itself (item 506749) cancelled, Microsoft will not move forward with general availability; 2026-12-09, row-level export of Copilot metrics (item 500872) and de-identified agent metrics from the Agent Dashboard (item 560538) rolling out; day-level export (item 547749) planned for January 2027
 - **More info:** [Microsoft 365 Roadmap item 500872](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=500872)
 
-Analysts and admins with access to Copilot Analytics in Viva Insights can export row-level Copilot usage metrics from the Copilot Dashboard for their own reporting. From the Agent Dashboard they can export de-identified, row-level agent usage metrics and attributes. A later update adds day-level exports for fresher data.
+Analysts and admins with access to Copilot Analytics in Viva Insights can export row-level Copilot usage metrics from the Copilot Dashboard for their own reporting. Agent metrics export from the Agent Dashboard was cancelled in December 2026. A later update adds day-level exports for fresher data.
 
 ### Copilot in Clipchamp Player
 - **Status:** Roadmap
@@ -141,3 +148,4 @@ Expands the Viva Glint multi-attribute report export: more users can run it, it 
 
 | Feature | Date | Successor | More info |
 |---|---|---|---|
+| Agent Dashboard and agent metrics export (Viva Insights) | 2026-12-11 | None (cancelled before general availability) | [Microsoft 365 Roadmap item 506749](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=506749) |
