@@ -1,6 +1,6 @@
 # Other Microsoft 365 apps
 
-Last updated: 2026-12-12
+Last updated: 2026-12-13
 
 ## Current features
 
@@ -115,6 +115,13 @@ A local MCP server that lets AI clients such as GitHub Copilot in Visual Studio 
 - **More info:** [Microsoft 365 Roadmap item 499898](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=499898)
 
 An agent in Viva Engage communities that answers members' questions from community knowledge and connected sources. Community admins choose whether answers need human review before they are posted or are posted automatically.
+
+### Viva Engage community feed improvements
+- **Status:** Rolling out
+- **Last change:** 2026-12-11, Microsoft 365 Roadmap item 513275 marked rolling out, November 2026
+- **More info:** [Microsoft 365 Roadmap item 513275](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=513275)
+
+Changes the default community feed in Viva Engage on the web to match how members usually read it. Members who want to read every message in a community get better support for triage and content review.
 
 ### Viva Engage network analytics enhancements
 - **Status:** Roadmap

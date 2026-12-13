@@ -1,6 +1,6 @@
 # Admin and governance
 
-Last updated: 2026-12-12
+Last updated: 2026-12-13
 
 ## Current features
 
@@ -242,6 +242,13 @@ Purview DLP policies can stop Copilot from grounding responses on files that con
 
 Gives each agent one continuously updated risk level based on identity, access, data and activity signals. The same risk level is shown in the Microsoft 365 admin center, Defender, Entra and Purview, so admins and security teams work from one assessment.
 
+### eDiscovery hold report
+- **Status:** Preview
+- **Last change:** 2026-12-11, general availability rollout paused; the Microsoft 365 Roadmap items (93268, and 93269 for US Government clouds) are marked Cancelled until Microsoft announces a new item
+- **More info:** [Use the hold report (preview) in eDiscovery](https://learn.microsoft.com/purview/edisc-hold-report)
+
+A built-in report in Microsoft Purview eDiscovery that lists all hold policies across eDiscovery cases and the mailboxes and sites they cover, with policy status and errors. eDiscovery Administrators and eDiscovery Managers open it under eDiscovery > Dashboards, filter and group it, and download it as a CSV file. It needs a subscription that includes premium eDiscovery features. The report syncs at most once every seven days.
+
 ### Endpoint DLP policy sync status within 30 minutes
 - **Status:** Rolling out
 - **Last change:** 2026-11-27, rolling out according to the Microsoft 365 Roadmap
@@ -409,6 +416,13 @@ Admins use the Tools page in the Microsoft 365 admin center to see and block plu
 - **More info:** [Power Platform Admin in Cowork (preview)](https://learn.microsoft.com/en-us/power-platform/admin/power-platform-admin-cowork)
 
 A plugin for Copilot Cowork that lets Power Platform, Dynamics 365 and Global admins ask plain-language questions about environments, inventory, usage, ownership, capacity and licensing. Cowork can turn answers into reports, draft emails to owners or repeat a question on a schedule. The plugin is read-only, and questions consume Copilot Credits.
+
+### Priority cleanup for Exchange mailboxes
+- **Status:** Preview
+- **Last change:** 2026-12-13, Microsoft 365 Roadmap item 473493 plans general availability for GCC, GCC High and DoD in February 2027
+- **More info:** [Expedite the permanent deletion of sensitive information from mailboxes](https://learn.microsoft.com/purview/priority-cleanup-exchange)
+
+Admins use Priority cleanup in Purview Data Lifecycle Management to permanently delete sensitive email, for example after a data spill or a privacy request, even when retention policies or eDiscovery holds would keep it. A KeyQL query selects the items. The process needs a separate Priority Cleanup role, several approvers and a full audit trail.
 
 ### Priority Cleanup permanent deletion
 - **Status:** Preview
