@@ -8,7 +8,7 @@ Maintained daily by a Claude Code routine. The rules are in [CLAUDE.md](CLAUDE.m
 
 | App | Features | Last updated |
 |---|---|---|
-| [Microsoft 365 Copilot](register/copilot.md) | 71 | 2026-12-13 |
+| [Microsoft 365 Copilot](register/copilot.md) | 72 | 2026-12-14 |
 | [Copilot Studio](register/copilot-studio.md) | 34 | 2026-12-10 |
 | [Teams](register/teams.md) | 87 | 2026-12-12 |
 | [Outlook](register/outlook.md) | 23 | 2026-12-11 |
@@ -27,4 +27,4 @@ Maintained daily by a Claude Code routine. The rules are in [CLAUDE.md](CLAUDE.m
 | [Power Pages](register/power-pages.md) | 7 | 2026-12-12 |
 | [Dataverse](register/dataverse.md) | 10 | 2026-12-11 |
 | [AI Builder](register/ai-builder.md) | 2 | 2026-12-03 |
-| [Admin & governance](register/admin-governance.md) | 75 | 2026-12-13 |
+| [Admin & governance](register/admin-governance.md) | 76 | 2026-12-14 |

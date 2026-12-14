@@ -1,6 +1,6 @@
 # Admin and governance
 
-Last updated: 2026-12-13
+Last updated: 2026-12-14
 
 ## Current features
 
@@ -178,6 +178,13 @@ A Power Platform API that gives admins Copilot Credit usage from Copilot Studio 
 - **More info:** [Manage Copilot Studio costs in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/copilot/implement/usage-based-billing-manage-copilot-studio-costs)
 
 Admins manage Copilot Studio Copilot Credit spending in Copilot > Cost Management in the Microsoft 365 admin center, with resource-based policies per agent or per environment, monthly and per-agent limits, alerts and a billing method. For covered environments the policy replaces Power Platform admin center capacity allocations and linked billing plans; other environments keep their Power Platform settings. AI Builder credits are not covered.
+
+### Cowork local browser use controls
+- **Status:** GA
+- **Last change:** 2026-12-14, December 2026 Cowork update adds admin controls for local browser actions, including per-site allow and block lists
+- **More info:** [Manage local browser use for Copilot Cowork](https://learn.microsoft.com/en-us/copilot/cowork/cowork-manage-local-browser)
+
+Admins decide who can let Copilot Cowork act in Microsoft Edge on their device and which websites it can use. In the Microsoft 365 admin center (Copilot, Cowork, Settings) they turn local browser use on for all users or for selected users and groups. The Edge policy CopilotCoworkToolActionsEnabled (Edge 152 and later) locks the user's browser preference on or off, and CopilotBrowserUseAllowList and CopilotBrowserUseBlockList (Edge 158 and later) limit the URLs, configurable under Settings, Microsoft Edge in the admin center. A configured but empty allow list blocks browser use on all websites.
 
 ### Cross-tenant orchestrated migration
 - **Status:** Roadmap

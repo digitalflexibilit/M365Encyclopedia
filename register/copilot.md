@@ -1,6 +1,6 @@
 # Microsoft 365 Copilot
 
-Last updated: 2026-12-13
+Last updated: 2026-12-14
 
 ## Current features
 
@@ -215,11 +215,11 @@ Home is the starting point in the Copilot app, with one prompt box and a shared 
 Besides scheduled prompts and Microsoft 365 events such as a matching email, Cowork tasks can now start from events in supported non-Microsoft connectors and plugins, for example a new case in a customer relationship management system. Users set this up by describing what to watch for, and Cowork proposes the automation to confirm. Power Platform and Copilot connectors can also be used to reach more external systems.
 
 ### Cowork local Microsoft Edge browser use
-- **Status:** Rolling out
-- **Last change:** 2026-11-06, released in the November 4 update
-- **More info:** [Microsoft 365 Copilot release notes](https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes)
+- **Status:** GA
+- **Last change:** 2026-12-14, admins can now limit which users and which websites Cowork can use in the local browser (December 2026 update); 2026-11-06, released in the November 4 update
+- **More info:** [Use the local browser with Cowork](https://learn.microsoft.com/en-us/copilot/cowork/cowork-local-browser)
 
-Lets Cowork use the end user's local Microsoft Edge browser to complete web steps, including on sites the user is already signed in to. Cowork works in a separate Edge tab, and credentials, cookies and session tokens stay on the device.
+Lets Cowork use the end user's local Microsoft Edge browser to complete web steps, including on sites the user is already signed in to. Cowork works in a separate Edge tab, and credentials, cookies and session tokens stay on the device. Admins control who can use it and which sites it can reach, see "Cowork local browser use controls" in the admin and governance register.
 
 ### Cowork Plugins page
 - **Status:** GA
@@ -241,6 +241,13 @@ Cowork uses Work IQ signals from email, meetings and Teams chats to suggest task
 - **More info:** [Home: your starting place for work in the Microsoft Copilot app](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/home-your-starting-place-for-work-in-the-microsoft-copilot-app/4573945)
 
 Projects keep related Chat conversations, Cowork tasks, saved instructions, sources and outputs together. Users start tasks from a project, return to related chats and review the files the tasks produced, which are stored in OneDrive.
+
+### Cowork reasoning effort levels
+- **Status:** GA
+- **Last change:** 2026-12-14, December 2026 Cowork update: a chosen effort level now persists across tasks, with an Auto adjust effort toggle to return to automatic selection
+- **More info:** [Choose a model for Cowork](https://learn.microsoft.com/en-us/copilot/cowork/cowork-models#set-the-reasoning-effort-level-to-balance-quality-speed-and-cost)
+
+End users pick how much reasoning a Cowork model uses, from Light through Medium (the default), High and Extra High to Max, in the dropdown next to the model picker on web, Windows and macOS. Higher levels give more thorough answers but are slower and use more credits. The chosen level stays in place for later tasks until the user changes it. With the Auto adjust effort toggle on, Cowork picks the level itself.
 
 ### Declarative agents in Copilot Cowork
 - **Status:** Preview
