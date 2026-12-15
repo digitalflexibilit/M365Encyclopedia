@@ -1,6 +1,6 @@
 # Power Apps
 
-Last updated: 2026-12-12
+Last updated: 2026-12-15
 
 ## Current features
 
@@ -26,9 +26,9 @@ After 30 November 2026 the "Create descriptions using AI" option is no longer av
 After 30 November 2026 the "Create descriptions using AI" option is no longer available in the Publish dialog or the app designer Settings panel. Existing descriptions stay, and makers can still write them by hand. Makers who want AI help can use the model app-builder skill.
 
 ### Attachments modern control in canvas apps
-- **Status:** Preview
-- **Last change:** 2026-11-11, documented as preview on Microsoft Learn
-- **More info:** [Attachments modern control in canvas apps (preview)](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/controls/modern-controls/modern-control-attachments)
+- **Status:** GA
+- **Last change:** 2026-12-15, documented as generally available on Microsoft Learn; Microsoft 365 Roadmap item 580453 lists general availability for December 2026
+- **More info:** [Attachments modern control in canvas apps](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/controls/modern-controls/modern-control-attachments)
 
 Makers add a modern Attachments control to a canvas app so users can add, download and remove files on a record, with a file picker and drag-and-drop on the web. Unlike the classic control it works outside a form, and its output can go straight to Patch for SharePoint or Dataverse attachments or a Dataverse file column. Makers set limits for file count, file size and file types. Modern controls and themes must be turned on in the app.
 
@@ -130,13 +130,6 @@ App users open Copilot in a canvas app and ask questions in plain language about
 
 The Personal settings page in model-driven apps gets clearer organization, updated navigation and a more consistent design. It is on by default, and users can switch back to the classic page with a button.
 
-### Power Apps Ideas and formula generation in canvas apps
-- **Status:** Retiring
-- **Last change:** 2026-11-02, removed after 2026-12-11
-- **More info:** [Important changes (deprecations) coming in Power Platform](https://learn.microsoft.com/en-us/power-platform/important-changes-coming)
-
-After 11 December 2026 Power Apps Ideas, "Create a formula" and formula generation from code comments are no longer available in canvas apps. "Explain this formula" and "Explain this selection" are not affected, and existing formulas keep working. Makers write Power Fx directly in the formula bar.
-
 ### Record-level copresence in model-driven apps
 - **Status:** Retiring
 - **Last change:** 2026-11-11, removed after 2026-11-30
@@ -177,3 +170,4 @@ Apps that makers generate from a SharePoint list get a responsive records screen
 | Feature | Date | Successor | More info |
 |---|---|---|---|
 | Copilot control in canvas apps | 2026-02-02 | Microsoft Copilot in canvas apps | [Add a Copilot control to a canvas app](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/add-ai-copilot) |
+| Power Apps Ideas and formula generation in canvas apps | 2026-12-11 | Writing Power Fx in the formula bar; Explain this formula stays | [Important changes (deprecations) coming in Power Platform](https://learn.microsoft.com/en-us/power-platform/important-changes-coming) |

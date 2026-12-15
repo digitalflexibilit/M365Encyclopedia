@@ -1,6 +1,6 @@
 # SharePoint
 
-Last updated: 2026-12-11
+Last updated: 2026-12-15
 
 ## Current features
 
@@ -20,10 +20,10 @@ Shows SharePoint admins how agents, such as SharePoint agents, declarative agent
 
 ### AI in SharePoint for government clouds
 - **Status:** Roadmap
-- **Last change:** 2026-12-11, added to the Microsoft 365 Roadmap: GCC January 2027 (item 583086), GCC High February 2027 (item 583087)
+- **Last change:** 2026-12-15, DoD added for February 2027 (item 583088); 2026-12-11, added to the Microsoft 365 Roadmap: GCC January 2027 (item 583086), GCC High February 2027 (item 583087)
 - **More info:** [Microsoft 365 Roadmap item 583086](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=583086)
 
-Brings AI in SharePoint to GCC and GCC High tenants. Users describe what they need in natural language and Copilot helps create, configure and use sites, pages, lists and libraries in a multi-turn conversation.
+Brings AI in SharePoint to GCC, GCC High and DoD tenants. Users describe what they need in natural language and Copilot helps create, configure and use sites, pages, lists and libraries in a multi-turn conversation.
 
 ### AI input widget and content preview in Copilot
 - **Status:** GA
@@ -59,6 +59,13 @@ Lets SharePoint admins decide which third-party apps and agents can reach a site
 - **More info:** [Catalog management in SharePoint Advanced Management](https://learn.microsoft.com/en-us/sharepoint/catalog-management)
 
 Groups SharePoint sites into categories and groups from existing metadata, such as department, region, custom site properties or Entra ID extension attributes. Admins use the groups to understand where content sits and to apply Restricted content discovery to up to 20,000 sites at once. Part of SharePoint Advanced Management, found under Reports in the SharePoint admin center.
+
+### Choose the AI model and reasoning effort in Copilot in SharePoint and OneDrive
+- **Status:** Roadmap
+- **Last change:** 2026-12-15, added to the Microsoft 365 Roadmap (item 582729), general availability planned for January 2027
+- **More info:** [Microsoft 365 Roadmap item 582729](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582729)
+
+Users in organizations that have turned on Copilot Credits pick the AI model that Copilot in SharePoint and OneDrive uses and set the reasoning effort from Light to Max. Auto stays the default and is included with the Microsoft 365 Copilot license, while choosing a specific model uses Copilot Credits for that chat. Admins control which model providers are available.
 
 ### Classic publishing sites and classic pages
 - **Status:** Retiring

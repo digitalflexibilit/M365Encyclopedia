@@ -1,8 +1,15 @@
 # Microsoft Teams
 
-Last updated: 2026-12-12
+Last updated: 2026-12-15
 
 ## Current features
+
+### Activity in other accounts and orgs
+- **Status:** Preview
+- **Last change:** 2026-12-15, Microsoft 365 Roadmap item 577901 plans general availability for February 2027, including GCC, GCC High and DoD
+- **More info:** [Activity in other accounts and orgs (Preview)](https://learn.microsoft.com/en-us/microsoftteams/activity-in-other-accounts-orgs)
+
+A panel in the Teams sidebar collects activity notifications from the other accounts and organizations a user is signed in to. Users preview and open chats and channels from another tenant in a separate window without switching the main window, and can pin up to three tenants to the sidebar. Available in Teams for Windows and Mac.
 
 ### Add tag members to channels automatically
 - **Status:** Rolling out
@@ -171,6 +178,13 @@ Admins set meeting settings, including protection settings, that apply automatic
 - **More info:** [Microsoft 365 Roadmap item 570648](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=570648)
 
 Teams admins see utilization analytics for bookable desks in the Teams Pro Management portal, like the analytics for meeting rooms. A desk needs at least one associated peripheral device and a Teams Shared Space or Teams Shared Space - Single Space license.
+
+### Detect third-party apps capturing meeting audio
+- **Status:** Roadmap
+- **Last change:** 2026-12-15, added to the Microsoft 365 Roadmap (item 582982), general availability planned for March 2027 (worldwide and GCC)
+- **More info:** [Microsoft 365 Roadmap item 582982](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582982)
+
+Teams admins can turn on detection of third-party applications on participants' devices that capture Teams meeting audio. Participants are made aware of possible unauthorized audio capture, which helps organizations protect sensitive conversations.
 
 ### Event group chat on Teams Rooms on Android
 - **Status:** GA

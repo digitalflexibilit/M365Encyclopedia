@@ -1,6 +1,6 @@
 # Outlook
 
-Last updated: 2026-12-11
+Last updated: 2026-12-15
 
 ## Current features
 
@@ -101,6 +101,13 @@ In new Outlook for Windows, folder sharing will respect the organization's restr
 - **More info:** [Microsoft 365 Roadmap item 569430](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=569430)
 
 End users can select several or all of their inbox rules and delete, enable or disable them in one action. It makes it faster to clean up and organize rules in new Outlook for Windows and Outlook on the web.
+
+### Mark as read improvements
+- **Status:** Roadmap
+- **Last change:** 2026-12-15, added to the Microsoft 365 Roadmap (item 577546), general availability planned for January 2027
+- **More info:** [Microsoft 365 Roadmap item 577546](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=577546)
+
+In the new Outlook for Windows, items opened while the Unread filter is on are marked as read according to the existing "Mark as read when using the reading pane" setting. Opening an item in a separate window always marks it as read, whatever that setting is.
 
 ### Message list sort improvements
 - **Status:** Rolling out

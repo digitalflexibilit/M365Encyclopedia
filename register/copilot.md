@@ -1,6 +1,6 @@
 # Microsoft 365 Copilot
 
-Last updated: 2026-12-14
+Last updated: 2026-12-15
 
 ## Current features
 
@@ -122,6 +122,13 @@ Microsoft 365 Copilot Chat is embedded in Dynamics 365 finance and operations ap
 - **More info:** [Release Notes for Microsoft 365 Copilot](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes)
 
 The Regenerate action gives an alternative answer to the latest prompt, with Try Again or Switch Model options. End users no longer need to retype the prompt.
+
+### Copilot Chat search of text in images in Word and PowerPoint files
+- **Status:** Roadmap
+- **Last change:** 2026-12-15, added to the Microsoft 365 Roadmap (item 570469), general availability planned for January 2027
+- **More info:** [Microsoft 365 Roadmap item 570469](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=570469)
+
+Copilot Chat better matches search results to text that appears inside images embedded in a user's Word and PowerPoint files, such as scanned contracts or pictures of tables. Content that was hard to find before becomes searchable without extra steps by the user. Applies to users with access to Copilot Chat.
 
 ### Copilot Cost Management API
 - **Status:** GA
@@ -248,6 +255,13 @@ Projects keep related Chat conversations, Cowork tasks, saved instructions, sour
 - **More info:** [Choose a model for Cowork](https://learn.microsoft.com/en-us/copilot/cowork/cowork-models#set-the-reasoning-effort-level-to-balance-quality-speed-and-cost)
 
 End users pick how much reasoning a Cowork model uses, from Light through Medium (the default), High and Extra High to Max, in the dropdown next to the model picker on web, Windows and macOS. Higher levels give more thorough answers but are slower and use more credits. The chosen level stays in place for later tasks until the user changes it. With the Auto adjust effort toggle on, Cowork picks the level itself.
+
+### Create, update and delete CRM records in Sales Agent
+- **Status:** Roadmap
+- **Last change:** 2026-12-15, added to the Microsoft 365 Roadmap (item 579900): public preview for Dynamics 365 Sales customers planned for mid-December 2026, general availability June 2027
+- **More info:** [Microsoft 365 Roadmap item 579900](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=579900)
+
+Sellers ask Sales Agent in plain language to create new CRM records, update existing information or delete records they no longer need, without leaving the conversation. The actions are off by default: an admin must turn them on per environment, and they respect the seller's existing CRM permissions. Requires Sales Agent connected to a supported CRM.
 
 ### Declarative agents in Copilot Cowork
 - **Status:** Preview

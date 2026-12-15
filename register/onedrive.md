@@ -1,6 +1,6 @@
 # OneDrive
 
-Last updated: 2026-12-11
+Last updated: 2026-12-15
 
 ## Current features
 
@@ -52,6 +52,13 @@ Admins can let selected OneDrive accounts grow beyond their licensed storage thr
 - **More info:** [Microsoft 365 Roadmap item 582960](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582960)
 
 Users of the OneDrive app on iOS can add blank pages, reorder pages and delete pages in a PDF without switching to another editing app.
+
+### Presentation mode for PDFs on iPad
+- **Status:** Rolling out
+- **Last change:** 2026-12-15, rolling out in December 2026 (Microsoft 365 Roadmap item 573697)
+- **More info:** [Microsoft 365 Roadmap item 573697](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=573697)
+
+In the OneDrive iOS app on iPad, a Presentation button in the PDF viewer opens a view-only mode that blocks free scrolling between pages, so pages do not change by accident while presenting. Users no longer need to move the file to another app to present it. Not available on iPhone.
 
 ### Refreshed OneDrive app for iOS
 - **Status:** GA
