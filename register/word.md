@@ -1,6 +1,6 @@
 # Word
 
-Last updated: 2026-12-04
+Last updated: 2026-12-16
 
 ## Current features
 
@@ -17,6 +17,20 @@ New Word, Excel and PowerPoint files on Windows are created in OneDrive or anoth
 - **More info:** [Manage Copilot for legal](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/manage-copilot-for-legal?view=o365-worldwide)
 
 Legal skills in Copilot in Word help legal professionals draft, redline and review contracts. The plugin is on by default in Word desktop for commercial Copilot subscribers, and admins control it with the policy Legal Skills in M365 Copilot in Word. GCC tenants are planned to get it in January 2027.
+
+### Copilot in Word on mobile
+- **Status:** GA
+- **Last change:** 2026-12-16, Copilot in Word for Android and complex edits with comments on iOS listed in the December 15, 2026 Copilot release notes
+- **More info:** [Microsoft 365 Copilot release notes](https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes)
+
+Copilot in Word for Android offers a task-oriented experience to draft, reason over and refine documents on a phone or tablet. On iOS, Copilot handles multi-part edits better and can read, add, reply to, edit, delete and resolve comments. Needs a Copilot license.
+
+### Defined Terms
+- **Status:** Rolling out
+- **Last change:** 2026-12-16, announced on the Microsoft 365 Blog on 14 December 2026
+- **More info:** [Defined Terms in Microsoft Word](https://techcommunity.microsoft.com/blog/microsoft_365blog/defined-terms-in-microsoft-word/4581514)
+
+With Show Defined Terms on the Review tab, Word underlines defined terms and acronyms and shows a term's definition when the user selects it, without leaving their place in the document. Find in document jumps to the full definition and Back returns to where the user was reading. Built with legal professionals for long contracts. Needs Word for Windows build 20625.20102 or Word for Mac 16.115 or later.
 
 ### Edit with Copilot in Word
 - **Status:** GA

@@ -1,6 +1,6 @@
 # Planner
 
-Last updated: 2026-12-08
+Last updated: 2026-12-16
 
 ## Current features
 
@@ -24,6 +24,13 @@ Users can create, publish and reuse custom Planner templates in shared and priva
 - **More info:** [Microsoft 365 Roadmap item 582252](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582252)
 
 The keyword filter in Planner will search beyond task titles, including labels, bucket, dates, priority, custom fields, notes, checklists and attachments, and highlight the matches. It also works in My Day and My Tasks.
+
+### Manual task dependencies in unified plans
+- **Status:** Roadmap
+- **Last change:** 2026-12-16, added to the Microsoft 365 Roadmap, planned for January 2027
+- **More info:** [Microsoft 365 Roadmap item 581738](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=581738)
+
+Users can link tasks in unified plans with Finish-to-Start, Start-to-Start, Start-to-Finish and Finish-to-Finish dependencies and see them in the Timeline view. Planner highlights tasks that break their dependencies and blocks circular or unsupported links. In this first release dates do not shift automatically when a predecessor moves; automatic date shifting is planned later.
 
 ### Measurable goals
 - **Status:** Roadmap

@@ -1,6 +1,6 @@
 # SharePoint
 
-Last updated: 2026-12-15
+Last updated: 2026-12-16
 
 ## Current features
 
@@ -185,6 +185,13 @@ A new data access governance report in the SharePoint admin center shows every s
 - **More info:** [Microsoft 365 Roadmap item 583106](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=583106)
 
 When a user asks Copilot in SharePoint to create an HTML report or dashboard from a document library or list, Copilot applies a built-in design skill for clean layouts, status colors, accessible charts and formatted numbers. If the organization or site has its own design skill or instructions, Copilot uses those instead. No admin action is needed.
+
+### Prompt Gallery in Copilot in SharePoint
+- **Status:** Roadmap
+- **Last change:** 2026-12-16, added to the Microsoft 365 Roadmap (item 583101), planned for January
+- **More info:** [Microsoft 365 Roadmap item 583101](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=583101)
+
+A gallery of ready-made prompts for common SharePoint tasks, grouped into Create, Edit, Organize, Automate, Find and Analyze. Users open it from the Copilot button in SharePoint or the + button in the Copilot pane and can adapt the prompts to their needs.
 
 ### Recipient groups in eSignature
 - **Status:** GA

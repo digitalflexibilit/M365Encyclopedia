@@ -1,6 +1,6 @@
 # Microsoft Teams
 
-Last updated: 2026-12-15
+Last updated: 2026-12-16
 
 ## Current features
 
@@ -87,6 +87,13 @@ Users can add alternative text to images they share in Teams from OneDrive and S
 - **More info:** [Microsoft 365 Roadmap item 571299](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=571299)
 
 In Teams mobile, typing in the search bar shows an option to ask Copilot next to the search results, and Ask Copilot on the results page turns the query into a Copilot conversation with follow-up questions.
+
+### Audio announcement for recording and transcription
+- **Status:** Rolling out
+- **Last change:** 2026-12-16, Microsoft 365 Roadmap item 559609 rolling out, December 2026
+- **More info:** [Microsoft 365 Roadmap item 559609](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=559609)
+
+Admins can turn on a policy that plays an audio announcement in a meeting when recording or transcription starts, for the whole tenant or specific groups. It makes sure all participants, including those not watching the screen, know the meeting is being recorded or transcribed. Available in worldwide, GCC, GCC High and DoD clouds.
 
 ### Automatic recording and transcription choices follow policy
 - **Status:** Rolling out
@@ -264,8 +271,8 @@ Facilitator, the Copilot agent in Teams meetings, detects questions that nobody 
 Users can keep chatting with Facilitator in a meeting without @mentioning it in every message. Facilitator is the Copilot agent that takes notes and helps run Teams meetings.
 
 ### Facilitator in Teams mobile with speaker attribution
-- **Status:** Roadmap
-- **Last change:** 2026-11-25, added to the Microsoft 365 Roadmap, planned for December 2026
+- **Status:** Rolling out
+- **Last change:** 2026-12-16, roadmap status changed to rolling out, December 2026; 2026-11-25, added to the Microsoft 365 Roadmap, planned for December 2026
 - **More info:** [Microsoft 365 Roadmap item 579864](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=579864)
 
 Users start Facilitator from their phone to take notes during an in-person conversation. Facilitator transcribes the discussion, shows who said what, and produces notes, a summary and follow-up actions.

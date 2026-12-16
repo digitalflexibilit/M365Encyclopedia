@@ -1,6 +1,6 @@
 # Power Automate
 
-Last updated: 2026-12-11
+Last updated: 2026-12-16
 
 ## Current features
 
@@ -24,6 +24,13 @@ Power Automate for desktop creates test cases for desktop flows automatically an
 - **More info:** [Microsoft 365 Roadmap item 579907](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=579907)
 
 Shared desktop flows that use connector actions can run attended or unattended from the cloud with the caller's own connections, instead of needing embedded connection references.
+
+### Built-in credential vault for desktop flows
+- **Status:** Roadmap
+- **Last change:** 2026-12-16, added to the Microsoft 365 Roadmap, general availability planned for March 2027
+- **More info:** [Microsoft 365 Roadmap item 579908](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=579908)
+
+A first-party credential store in Power Automate where makers can save and use credentials for desktop flows without setting up an external vault. Existing integrations such as Azure Key Vault and CyberArk keep working.
 
 ### Compare desktop flow versions
 - **Status:** GA
@@ -94,6 +101,13 @@ The Invoke LLM action in Power Automate for desktop lets makers send prompts and
 - **More info:** [Get started with the Power Automate plugin for GitHub Copilot CLI and Claude Code](https://learn.microsoft.com/en-us/power-automate/power-automate-plugin-external-tools)
 
 Makers create, edit, run, debug and manage cloud flows from a terminal coding agent by describing the task in natural language. The plugin also lists and runs desktop flows and checks environment routing. It is installed from the Power Platform Skills marketplace and acts with the signed-in user's permissions, licenses and data policies.
+
+### Remote monitoring and control of unattended runs
+- **Status:** Roadmap
+- **Last change:** 2026-12-16, added to the Microsoft 365 Roadmap, preview January 2027, general availability March 2027
+- **More info:** [Microsoft 365 Roadmap item 579909](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=579909)
+
+Users will be able to watch an unattended desktop flow run live from Power Automate and take control of the machine remotely when needed. It helps troubleshoot unattended automations without direct access to the machine.
 
 ### Scheduled triggers for desktop flows
 - **Status:** Preview

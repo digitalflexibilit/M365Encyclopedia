@@ -1,6 +1,6 @@
 # Microsoft 365 Copilot
 
-Last updated: 2026-12-15
+Last updated: 2026-12-16
 
 ## Current features
 
@@ -67,6 +67,13 @@ Brings business context from Dynamics 365 and Power Apps into Copilot and agents
 
 Copilot analyzes an organization's Power Automate flows, business process flows, Dataverse plug-ins and Dataverse schema and suggests business skills that describe its procedures and rules. Makers and admins review and refine each suggestion and decide when to activate it, and no suggested skill becomes active without approval. It saves writing every business skill for agents from scratch.
 
+### Business Skills in Sales Agent
+- **Status:** GA
+- **Last change:** 2026-12-16, Microsoft 365 Roadmap item 571394 marked as launched, December 2026
+- **More info:** [Microsoft 365 Roadmap item 571394](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=571394)
+
+Business Skills are plain-language instructions, stored in Dataverse, that tell Sales Agent how the organization works, for example lead qualification, pipeline reviews, account planning or opportunity scoring. Sellers ask Sales Agent questions in natural language and get answers that follow these admin-defined processes and policies. Admins and makers author the skills; sellers use them through Sales Agent.
+
 ### Business skills in Work IQ MCP
 - **Status:** Roadmap
 - **Last change:** 2026-11-14, added to the Microsoft 365 Roadmap, planned for November 2026
@@ -89,11 +96,11 @@ End users can select Anthropic Claude Fable 5.2 in the Cowork model selector. It
 End users who pick Claude Opus 5.5 in the Copilot Cowork model selector can turn on a Fast option to get quicker responses. It is useful for tasks where speed matters more than the deepest reasoning.
 
 ### Code in Copilot
-- **Status:** Preview
-- **Last change:** 2026-11-17, general availability planned for December 2026, local sandbox on Windows
+- **Status:** Rolling out
+- **Last change:** 2026-12-16, Microsoft 365 Roadmap item 571887 moved to rolling out, December 2026; 2026-11-17, general availability planned for December 2026, local sandbox on Windows
 - **More info:** [Use Copilot Code (Frontier)](https://learn.microsoft.com/en-us/copilot/code/use-code)
 
-Code lets users describe an app, tracker, dashboard or automation in natural language and have Copilot build it in a sandbox, using the same technology as GitHub Copilot. Results can be hosted inside the tenant. Needs a Copilot license and runs on usage-based billing.
+Code lets users describe an app, tracker, dashboard or automation in natural language and have Copilot build it in a sandbox, using the same technology as GitHub Copilot. Results can be published as managed apps on Copilot Managed Runtime inside the tenant and, optionally, connected to GitHub repositories and pull requests. Needs a Copilot license and runs on usage-based billing.
 
 ### Confluence Cloud connector query filters
 - **Status:** Rolling out
@@ -263,6 +270,13 @@ End users pick how much reasoning a Cowork model uses, from Light through Medium
 
 Sellers ask Sales Agent in plain language to create new CRM records, update existing information or delete records they no longer need, without leaving the conversation. The actions are off by default: an admin must turn them on per environment, and they respect the seller's existing CRM permissions. Requires Sales Agent connected to a supported CRM.
 
+### Data Enrichment for CRM records
+- **Status:** GA
+- **Last change:** 2026-12-16, listed in the December 15, 2026 Copilot release notes
+- **More info:** [AI-powered Data Enrichment for Contact, Opportunity, Lead, and Account records](https://learn.microsoft.com/en-us/dynamics365/sales/data-enrichment-agent-overview)
+
+Links relevant customer emails and Teams meetings to account, contact and lead records and suggests updates to contact and lead fields such as job title, email address and phone numbers, with source citations. Sellers review and accept or reject each suggestion; admins can turn on automatic updates, which sellers can undo. It does not create new records. Works with Dynamics 365 Sales and supported CRMs.
+
 ### Declarative agents in Copilot Cowork
 - **Status:** Preview
 - **Last change:** 2026-11-17, announced at Ignite 2026, private preview through the Frontier program
@@ -349,10 +363,10 @@ Researcher can add HubSpot data to its responses through the HubSpot connector. 
 
 ### Learning agent in Microsoft 365 Copilot
 - **Status:** Rolling out
-- **Last change:** 2026-12-01, admin-led Copilot onboarding announced: Frontier in December 2026, worldwide in January 2027; 2026-11-25, personalized AI upskilling notifications in Teams added to the Microsoft 365 Roadmap (item 579905): preview November 2026, general availability December 2026; 2026-11-21, AI upskilling tab, AI Skills Navigator playlists, starter prompts, prompt coaching and admin AI policy (Frontier) announced 2026-11-17
+- **Last change:** 2026-12-16, personalized homepage and learning experience based on memory from Teams, chats, email and meeting transcripts added to the Microsoft 365 Roadmap (item 579904), planned for December 2026; 2026-12-01, admin-led Copilot onboarding announced: Frontier in December 2026, worldwide in January 2027; 2026-11-25, personalized AI upskilling notifications in Teams added to the Microsoft 365 Roadmap (item 579905): preview November 2026, general availability December 2026; 2026-11-21, AI upskilling tab, AI Skills Navigator playlists, starter prompts, prompt coaching and admin AI policy (Frontier) announced 2026-11-17
 - **More info:** [Overview of Learning agent](https://learn.microsoft.com/en-us/viva/learning/learning-agent-overview)
 
-An agent in Microsoft Copilot that gives employees personalized microlearning and structured learning paths, including Copilot upskilling tips, plans and assessments. An AI upskilling tab, AI Skills Navigator playlists and prompt coaching help users practice Copilot in their own work, personalized with Work IQ memory. The agent will also send Teams notifications with learning suggestions based on the user's role, Copilot adoption stage and usage. End users add it from the agent store, and admins deploy it in the Microsoft 365 admin center, assign training and, in Frontier, add their AI usage policy. A Microsoft Copilot license is needed, and Viva Learning Premium unlocks advanced features. Admins can also run guided Copilot onboarding with short, role-based activities on prompting, work scenarios and AI safety, tailored to each user's experience and license.
+An agent in Microsoft Copilot that gives employees personalized microlearning and structured learning paths, including Copilot upskilling tips, plans and assessments. An AI upskilling tab, AI Skills Navigator playlists and prompt coaching help users practice Copilot in their own work, personalized with Work IQ memory. The agent will also send Teams notifications with learning suggestions based on the user's role, Copilot adoption stage and usage. End users add it from the agent store, and admins deploy it in the Microsoft 365 admin center, assign training and, in Frontier, add their AI usage policy. A Microsoft Copilot license is needed, and Viva Learning Premium unlocks advanced features. Admins can also run guided Copilot onboarding with short, role-based activities on prompting, work scenarios and AI safety, tailored to each user's experience and license. The agent also shows each user a personalized homepage based on Copilot memory from Teams, chats, email and meeting transcripts.
 
 ### Microsoft 365 Insights Agent
 - **Status:** GA
@@ -381,6 +395,20 @@ Copilot can answer questions about people and organizational structure using aut
 - **More info:** [Introducing the new Copilot with Home, Code and Autopilot](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/)
 
 A unified catalog of Microsoft, partner and custom plugins for Copilot. IT approves and manages plugins centrally, and developers publish once to extend Copilot across supported experiences.
+
+### Record in the Microsoft 365 Copilot mobile app
+- **Status:** GA
+- **Last change:** 2026-12-16, listed in the December 15, 2026 Copilot release notes
+- **More info:** [Microsoft 365 Copilot release notes](https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes)
+
+Users with a Microsoft 365 Copilot license can record in-person conversations or voice notes of up to 120 minutes in the Copilot mobile app for iOS and Android, from the + menu in the prompt box or by long-pressing Dictate. Recording continues in the background, the audio is stored in the user's OneDrive, and Copilot Chat returns a transcript and summary.
+
+### Researcher output formats
+- **Status:** GA
+- **Last change:** 2026-12-16, listed in the December 15, 2026 Copilot release notes
+- **More info:** [Microsoft 365 Copilot release notes](https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes)
+
+Users can export a Researcher report to PowerPoint, PDF, an infographic or an Audio Overview, next to the existing Word and Pages outputs, which get an updated design. It saves converting a research report by hand before sharing or presenting it.
 
 ### Rich entity cards for connector results
 - **Status:** Rolling out
@@ -423,6 +451,13 @@ A Copilot connector for Tableau lets end users ask Copilot about Tableau dashboa
 - **More info:** [Home: your starting place for work in the Microsoft Copilot app](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/home-your-starting-place-for-work-in-the-microsoft-copilot-app/4573945)
 
 Today surfaces an end user's priorities across mail, calendar, Teams chats, meetings and Cowork tasks, in the Copilot app and in Outlook. It prepares drafts and scheduling changes for the user to review and approve. Today Brief is included with a Microsoft 365 Copilot license, and Today Feed uses Copilot Credits.
+
+### Trello Copilot connector
+- **Status:** GA
+- **Last change:** 2026-12-16, listed in the December 15, 2026 Copilot release notes
+- **More info:** [Trello connector overview](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/trello-overview)
+
+A Copilot connector that brings Trello boards and cards into Microsoft 365 Copilot, so users can find and work with project information without switching tools. Admins set up the connector in the Microsoft 365 admin center.
 
 ### Usage-based billing default for Copilot Business
 - **Status:** Roadmap
@@ -521,6 +556,13 @@ An agent in Microsoft 365 Copilot that gives admins a workspace to set organizat
 - **More info:** [Microsoft 365 Roadmap item 581992](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=581992)
 
 Dynamics 365 Workforce Engagement Management connects to Microsoft 365 Copilot through MCP tools. Supervisors can list and filter time-off, shift-swap and shift-bid requests they may access, open a request to see scheduling context, and approve or reject pending time-off requests in natural language if they have the reviewer permission.
+
+### Zendesk Ticket Copilot connector
+- **Status:** GA
+- **Last change:** 2026-12-16, listed in the December 15, 2026 Copilot release notes
+- **More info:** [Zendesk Ticket Microsoft 365 Copilot connector overview](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/zendesk-ticket-overview)
+
+Indexes Zendesk tickets so support teams can search, summarize and triage them in Microsoft 365 Copilot and Microsoft Search. It respects Zendesk permissions, syncs users, organizations and groups, and crawls every 15 minutes (incremental) and daily (full). Attachments are not indexed. An AI administrator deploys it from the Microsoft 365 admin center.
 
 ## Retired / replaced
 

@@ -1,6 +1,6 @@
 # Other Microsoft 365 apps
 
-Last updated: 2026-12-13
+Last updated: 2026-12-16
 
 ## Current features
 
@@ -67,9 +67,16 @@ Analysts and admins with access to Copilot Analytics in Viva Insights can export
 
 Clipchamp Player on the web gets an updated Copilot experience. Viewers can ask questions about a video, pick out key information and interact with the content in the familiar Microsoft 365 Copilot interface without leaving the player.
 
+### Copilot starter prompt in Assignments
+- **Status:** GA
+- **Last change:** 2026-12-16, listed in the December 15, 2026 Copilot release notes
+- **More info:** [Microsoft 365 Copilot release notes](https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes)
+
+Educators can attach a Copilot starter prompt from Student AI Guidelines to an assignment in Teams or an LMS. When students open Copilot from the assignment, the prompt is already in the chat, so they start with instructions that match the task.
+
 ### Enhanced prompt categories in the Copilot Dashboard
-- **Status:** Roadmap
-- **Last change:** 2026-12-01, added to the Microsoft 365 Roadmap, planned for December 2026
+- **Status:** Rolling out
+- **Last change:** 2026-12-16, roadmap status changed to rolling out, December 2026; 2026-12-01, added to the Microsoft 365 Roadmap, planned for December 2026
 - **More info:** [Microsoft 365 Roadmap item 581736](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=581736)
 
 The Copilot Dashboard in Viva Insights classifies Copilot Chat prompts of licensed users into 13 categories and 41 subcategories, to show how people use Copilot Chat in their work. Admins and analysts use it to understand adoption. Replaces the four legacy prompt categories (Ask and find, Catch up, Draft and brainstorm, Other).
@@ -101,6 +108,13 @@ A standalone Microsoft 365 app for schools and universities that brings Assignme
 - **More info:** [Introducing unified tasks and plans for Copilot and Microsoft 365](https://techcommunity.microsoft.com/blog/plannerblog/introducing-unified-tasks-and-plans-for-copilot-and-microsoft-365/4573958)
 
 The Microsoft To Do apps are scheduled to retire on June 30, 2027, as personal tasks move into Planner. New private tasks go to a private plan in Planner, and existing To Do tasks are visible in Planner but are not migrated. Users with a personal Microsoft account need to choose another app. Microsoft says a separate retirement notice will follow.
+
+### Satisfaction rate metric in the Copilot Dashboard
+- **Status:** GA
+- **Last change:** 2026-12-16, listed in the December 15, 2026 Copilot release notes
+- **More info:** [Microsoft 365 Copilot release notes](https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes)
+
+The Copilot Dashboard in Viva Insights shows a satisfaction rate for Microsoft 365 Copilot based on aggregated thumbs up and thumbs down ratings, with trends over time and breakdowns by group. Admins and analysts use it to see how users rate Copilot and where to focus enablement.
 
 ### Visio Desktop MCP
 - **Status:** Preview
@@ -150,6 +164,13 @@ Viva Glint admins can upload a file to remove any number of participants from a 
 - **More info:** [Microsoft 365 Roadmap item 580455](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=580455)
 
 Expands the Viva Glint multi-attribute report export: more users can run it, it supports larger exports, and authorized users can choose which questions and attributes to include. Used by Viva Glint admins and survey report users.
+
+### Viva Glint Teams notification customization
+- **Status:** Rolling out
+- **Last change:** 2026-12-16, Microsoft 365 Roadmap item 577175 rolling out, December 2026
+- **More info:** [Microsoft 365 Roadmap item 577175](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=577175)
+
+Viva Glint admins can edit the title, message and button label of the Teams notifications sent for surveys, in each survey language, with a live preview. This keeps Teams and email survey messages consistent and in the organization's own voice.
 
 ## Retired / replaced
 

@@ -1,6 +1,6 @@
 # Admin and governance
 
-Last updated: 2026-12-14
+Last updated: 2026-12-16
 
 ## Current features
 
@@ -53,6 +53,13 @@ Lets admins roll Microsoft 365 resources back to a chosen point in time after ha
 
 Classifies agent sessions and Cowork activity against a built-in taxonomy of use cases and shows the result in Agent Map, the Registry and an agent's Activity tab. Admins use it to see what agents do, find agents doing similar work and link AI costs to use cases. It is on by default, can be turned off, and needs a Frontier tenant with at least 50 Copilot licenses.
 
+### Agent value metrics in the Microsoft 365 admin center
+- **Status:** Roadmap
+- **Last change:** 2026-12-16, added to the Microsoft 365 Roadmap, preview February 2027, general availability April 2027
+- **More info:** [Microsoft 365 Roadmap item 583100](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=583100)
+
+Admins will see AI value and task completion rate metrics for agents in the agent registry and on a new Cost tab in agent details. It lets them compare what an agent costs with the work it completes. Part of Microsoft Agent 365.
+
 ### Agents usage report
 - **Status:** Rolling out
 - **Last change:** 2026-11-05, 2026-11-04, new report in the Microsoft 365 admin center
@@ -101,6 +108,13 @@ Microsoft Purview auto-labeling can now label up to 500,000 SharePoint and OneDr
 - **More info:** [Announcing Microsoft Baseline security mode 2026 general availability](https://techcommunity.microsoft.com/blog/microsoft_365blog/ignite%E2%80%9926-spotlight-announcing-microsoft-baseline-security-mode-2026-general-ava/4572694)
 
 A set of Microsoft-recommended security settings that a Global Administrator applies or simulates from Microsoft 365 admin center > Org settings > Security & privacy > Baseline security mode. The 2026 version adds controls such as making external users wait in the Teams lobby, blocking guests from eDiscovery roles and requiring MFA for guests. Azure and Windows settings are in private preview.
+
+### Branded footer in the Microsoft Copilot app
+- **Status:** GA
+- **Last change:** 2026-12-16, listed in the December 15, 2026 Copilot release notes
+- **More info:** [Microsoft 365 Copilot release notes](https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes)
+
+Admins can show the organization logo from the Microsoft 365 admin center theme settings in the footer of the Copilot app Chat screen, with the label "Approved by". Users can then see that they are using the AI tool their organization approved.
 
 ### Certificate-based authentication for the RMS connector
 - **Status:** Roadmap
@@ -284,6 +298,13 @@ Environment routing for Copilot Managed Runtime is on in every tenant and admins
 
 Microsoft Edge for Business extends its Data Loss Prevention enterprise connectors. Admins can enforce policy consistently on download, upload, paste and print, require a justification to bypass a block and show their own guidance to users.
 
+### Frontier for Microsoft 365 public previews
+- **Status:** Rolling out
+- **Last change:** 2026-12-16, Frontier now covers eligible public previews in Teams, new Outlook for Windows, OneDrive and SharePoint (December 15, 2026 release notes)
+- **More info:** [Plan for the retirement of Targeted release in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/targeted-release-retirement)
+
+Frontier is the admin-controlled program for early access to eligible public previews. It now covers new Outlook for Windows, OneDrive, SharePoint and Teams in addition to Copilot, managed from one enrollment setting in the Microsoft 365 admin center; existing Frontier users do not need to re-enroll. Standard release and Deferred release still control generally available features. Frontier is not available in GCC, GCC High or DoD. Targeted release retires in January 2027, and admins should move early adopters to Frontier.
+
 ### High Volume Email for external recipients
 - **Status:** Roadmap
 - **Last change:** 2026-11-27, on the Microsoft 365 Roadmap, planned for March 2027
@@ -438,6 +459,13 @@ Admins use Priority cleanup in Purview Data Lifecycle Management to permanently 
 
 A Delete data permanently option in Purview Priority Cleanup lets admins hard-delete targeted SharePoint and OneDrive files, such as old Teams recordings and transcripts, even when retention policies or holds apply. Deleted files skip the recycle bins and disappear from SharePoint search, Microsoft 365 Copilot and eDiscovery. It needs simulation, a second Priority Cleanup admin and approvers, and eDiscovery approval for items under hold. It is off by default.
 
+### Profile data quality report
+- **Status:** GA
+- **Last change:** 2026-12-16, listed in the December 15, 2026 Copilot release notes
+- **More info:** [Microsoft 365 Copilot release notes](https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes)
+
+A report in Microsoft 365 Organizational Data Service that shows how complete people profile attributes are across the organization. Organizational data, People and AI administrators use it to find missing data that affects People Card, Org Explorer, Copilot and Cowork.
+
 ### Purview DLP for network traffic through Azure Firewall
 - **Status:** Preview
 - **Last change:** 2026-11-25, added to the Microsoft 365 Roadmap: preview November 2026, general availability March 2027
@@ -500,6 +528,13 @@ MCP tool calls from declarative agents and federated Copilot connectors come fro
 - **More info:** [Lock Copilot Chat to Study and Learn for students](https://techcommunity.microsoft.com/blog/educationblog/lock-copilot-chat-to-study-and-learn-for-students/4576011)
 
 Education IT admins can lock Copilot Chat for students to the Study and Learn agent, under Settings, Org settings, Microsoft Education in the Microsoft 365 admin center. Other agents and standard Copilot Chat are then blocked for students in the Copilot app, Edge, and Copilot Chat in Teams and Outlook, while teachers and staff are not affected. The setting applies to the whole tenant and does not cover premium Copilot in Word, Excel and PowerPoint.
+
+### Targeted release retirement
+- **Status:** Retiring
+- **Last change:** 2026-12-16, admins can no longer change Targeted release enrollment since November 2026; retirement in January 2027
+- **More info:** [Plan for the retirement of Targeted release in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/targeted-release-retirement)
+
+Targeted release, which gave selected users or the whole tenant features early in services such as Teams, OneDrive, SharePoint, Outlook and Office for the web, retires in January 2027. Users assigned to it then get updates according to Frontier, Standard release or Deferred release. Admins should enroll early adopters in Frontier. In government clouds, Standard release remains the only option.
 
 ### Teams channel backup
 - **Status:** Preview

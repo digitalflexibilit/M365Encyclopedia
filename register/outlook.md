@@ -1,6 +1,6 @@
 # Outlook
 
-Last updated: 2026-12-15
+Last updated: 2026-12-16
 
 ## Current features
 
@@ -164,6 +164,13 @@ In new Outlook, users pick free time slots from their calendar, or while writing
 - **More info:** [Microsoft 365 Roadmap item 579186](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=579186)
 
 Users sort all subfolders of a folder alphabetically from the parent folder in new Outlook for Windows and Outlook on the web, instead of moving them one by one.
+
+### Status bar
+- **Status:** Roadmap
+- **Last change:** 2026-12-16, added to the Microsoft 365 Roadmap, planned for January 2027
+- **More info:** [Microsoft 365 Roadmap item 583068](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=583068)
+
+A status bar at the bottom of the new Outlook for Windows and Outlook on the web shows the item and unread counts of the current folder and the reminder count, and has a zoom control. End users get this information without leaving the inbox.
 
 ### Updated Copilot Chat sheet in Outlook mobile
 - **Status:** Roadmap

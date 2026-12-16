@@ -1,6 +1,6 @@
 # Dataverse
 
-Last updated: 2026-12-11
+Last updated: 2026-12-16
 
 ## Current features
 
@@ -10,6 +10,20 @@ Last updated: 2026-12-11
 - **More info:** [Microsoft 365 Roadmap item 577860](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=577860)
 
 Security admins can secure Dataverse records based on column values, such as region or department, instead of record ownership. This suits data without a natural owner, such as reporting and aggregated tables, and avoids artificial ownership or complex sharing setups.
+
+### Customer-managed key in sovereign clouds
+- **Status:** Roadmap
+- **Last change:** 2026-12-16, added to the Microsoft 365 Roadmap, preview January 2027, general availability June 2027
+- **More info:** [Microsoft 365 Roadmap item 580463](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=580463)
+
+Admins in GCC and DoD will be able to encrypt Dataverse and Power Platform environment data with their own key in Azure Key Vault and control rotation and revocation. Brings customer-managed key support, already available in commercial clouds, to sovereign clouds.
+
+### Dataverse agent users with Microsoft Entra Agent ID
+- **Status:** Preview
+- **Last change:** 2026-12-16, Microsoft 365 Roadmap item 581894 added for GCC, GCC High and DoD, listed for March 2027
+- **More info:** [Create users (Agent users)](https://learn.microsoft.com/en-us/power-platform/admin/create-users#agent-users-preview)
+
+Admins can add AI agents that have a Microsoft Entra agent identity to a Dataverse environment as agent users with their own least-privilege security roles. Agents then access data only as far as their role allows, and their actions are audited like those of human users.
 
 ### Dataverse Ask API
 - **Status:** Preview

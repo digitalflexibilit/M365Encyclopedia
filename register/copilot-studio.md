@@ -1,6 +1,6 @@
 # Copilot Studio
 
-Last updated: 2026-12-10
+Last updated: 2026-12-16
 
 ## Current features
 
@@ -122,6 +122,13 @@ A published agent can be exposed as a remote Model Context Protocol (MCP) server
 - **More info:** [Use MCP apps in Copilot Studio (Microsoft Copilot)](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/mcp-apps)
 
 An MCP server connected to an agent as a tool can provide an interactive user interface for a tool, which is shown inside the conversation. The app can call tools and read resources on its MCP server and runs in a sandboxed iframe with content security policy limits. Makers or developers declare a UI resource for the tool following the MCP Apps standard. It works in Microsoft Copilot and Copilot Studio preview chat, not in Teams or web chat.
+
+### MCP tools in workflows
+- **Status:** GA
+- **Last change:** 2026-12-16, listed in the December 15, 2026 Copilot release notes
+- **More info:** [Microsoft 365 Copilot release notes](https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes)
+
+Makers can add MCP-compliant tools to Copilot Studio workflows to connect business systems, knowledge sources and custom actions. The same MCP integration can be reused across agents and workflows instead of being built separately for each.
 
 ### Memory for agents
 - **Status:** GA
