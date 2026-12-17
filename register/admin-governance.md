@@ -1,6 +1,6 @@
 # Admin and governance
 
-Last updated: 2026-12-16
+Last updated: 2026-12-17
 
 ## Current features
 
@@ -151,6 +151,13 @@ Cloud Update for Microsoft 365 Apps sends each device its update schedule in adv
 
 An option for regulated and government customers in which Copilot's web grounding comes only from a curated, compliant web index, with no logging of query data and in-region handling of queries. Admins turn it on for the tenant.
 
+### Connected platforms for third-party agents in Agent 365
+- **Status:** Preview
+- **Last change:** 2026-12-17, Entra Agent ID support for connected agents on 11 third-party platforms rolling out through December 2026, guided setup in preview
+- **More info:** [How Microsoft Agent 365 brings third-party agents into view](https://techcommunity.microsoft.com/blog/agent-365-blog/how-microsoft-agent-365-brings-third-party-agents-into-view/4583016)
+
+Admins connect third-party agent platforms to Agent 365 under Add connection in the Microsoft 365 admin center, and a panel shows what each connection supports before access is granted. Connected agents from Salesforce Agentforce, Amazon AgentCore, Google Vertex AI, Databricks, Snowflake, Anthropic Claude Managed Agents, OpenAI, Oracle, SAP, ServiceNow and UiPath get a Microsoft Entra Agent ID. Where supported, one organization-level connection covers several accounts and uses workload identity federation instead of stored secrets.
+
 ### Consent for recurring classification in Purview
 - **Status:** Roadmap
 - **Last change:** 2026-12-04, added to the Microsoft 365 Roadmap: preview December 2026, general availability January 2027
@@ -223,10 +230,10 @@ Extends a SharePoint document library's default sensitivity label to files alrea
 
 ### DLP for Copilot Cowork
 - **Status:** GA
-- **Last change:** 2026-12-12, file checks in Cowork prompts and web search added to the Microsoft 365 Roadmap (item 580459), preview January 2027, general availability February 2027; 2026-12-04, sensitive information type condition for Cowork grounding added to the Microsoft 365 Roadmap (item 582559), preview January 2027; 2026-11-12, roadmap status Launched, general availability October 2026
+- **Last change:** 2026-12-17, general availability of file checks in Cowork prompts and web search (item 580459) moved from February to March 2027; 2026-12-12, file checks in Cowork prompts and web search added to the Microsoft 365 Roadmap (item 580459), preview January 2027, general availability February 2027; 2026-12-04, sensitive information type condition for Cowork grounding added to the Microsoft 365 Roadmap (item 582559), preview January 2027; 2026-11-12, roadmap status Launched, general availability October 2026
 - **More info:** [Learn about using Microsoft Purview Data Loss Prevention to protect interactions with Microsoft 365 Copilot, Copilot Chat, and Cowork](https://learn.microsoft.com/purview/dlp-microsoft365-copilot-location-learn-about)
 
-The Purview DLP policy location for Microsoft Copilot and Copilot Chat now also covers Copilot Cowork, so one policy applies to all three. Admins can stop Cowork from processing labeled files and emails, block prompts that contain sensitive information types and stop such prompts from going to web search. Blocking external email and custom policy tip links are not yet supported for Cowork. From a January 2027 preview, a "Content contains sensitive information types" condition with the "Restrict Copilot from processing content" action will also keep Cowork from grounding on files and emails already classified with those types, even when they are not labeled. From a January 2027 preview, DLP will also check files that users upload, reference or attach in Cowork prompts, including local uploads, OneDrive and SharePoint files and links, block matching files before they reach the model, and keep them out of external web search. It reuses existing Copilot DLP policies and logs matches in audit and Activity Explorer.
+The Purview DLP policy location for Microsoft Copilot and Copilot Chat now also covers Copilot Cowork, so one policy applies to all three. Admins can stop Cowork from processing labeled files and emails, block prompts that contain sensitive information types and stop such prompts from going to web search. Blocking external email and custom policy tip links are not yet supported for Cowork. From a January 2027 preview, a "Content contains sensitive information types" condition with the "Restrict Copilot from processing content" action will also keep Cowork from grounding on files and emails already classified with those types, even when they are not labeled. From a January 2027 preview, DLP will also check files that users upload, reference or attach in Cowork prompts, including local uploads, OneDrive and SharePoint files and links, block matching files before they reach the model, and keep them out of external web search, with general availability planned for March 2027. It reuses existing Copilot DLP policies and logs matches in audit and Activity Explorer.
 
 ### DLP for Copilot Studio agents
 - **Status:** Roadmap
@@ -514,6 +521,13 @@ Admins choose custom organizational attributes in the Microsoft 365 Organization
 - **More info:** [Configure skills in the Power Platform admin center](https://learn.microsoft.com/en-us/power-platform/admin/skills-copilot-studio-rule)
 
 Admins choose which types of skills Copilot Studio agents can reference, per environment (Security, Data and privacy) or per environment group (Rules tab) in the Power Platform admin center. It gives environment-level governance and observability for skills. Advanced connector policies do not support this rule. Replaces Copilot Studio virtual connectors in classic data policies.
+
+### SMTP AUTH Basic authentication disabled by default
+- **Status:** Retiring
+- **Last change:** 2026-12-17, Exchange team reminder: default disablement starts gradually from late January 2027, self-service exemptions possible until March 31, 2027
+- **More info:** [Deprecation of Basic authentication in Exchange Online](https://learn.microsoft.com/exchange/clients-and-mobile-in-exchange-online/deprecation-of-basic-authentication-exchange-online)
+
+Exchange Online will turn off Basic authentication for SMTP AUTH by default, so apps, devices and workflows that send mail with a user name and password stop working. Admins find affected mailboxes in the SMTP AUTH Clients Submission report in the Exchange admin center and move them to OAuth. Global or Exchange admins can request exemptions for up to 50 mailboxes with a self-service diagnostic, valid until March 31, 2027.
 
 ### Static egress IP addresses for MCP connectors
 - **Status:** GA

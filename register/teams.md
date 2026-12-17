@@ -1,6 +1,6 @@
 # Microsoft Teams
 
-Last updated: 2026-12-16
+Last updated: 2026-12-17
 
 ## Current features
 
@@ -117,8 +117,8 @@ A Teams Rooms on Android device can be assigned to a breakout room and moved bet
 Teams meetings create a Planner plan for meeting tasks automatically. With this change, users can link a meeting to an existing Planner plan instead, so tasks from a series of meetings about one project are tracked in one plan.
 
 ### Consecutive interpretation in Interpreter
-- **Status:** Rolling out
-- **Last change:** 2026-12-01, rolled out in November 2026
+- **Status:** GA
+- **Last change:** 2026-12-17, Microsoft 365 Roadmap item 557180 marked as launched; 2026-12-01, rolled out in November 2026
 - **More info:** [Manage Interpreter agent for your organization](https://learn.microsoft.com/microsoftteams/interpreter-agent-teams)
 
 A turn-based Interpreter mode for Teams meetings: after each speaker finishes, Interpreter speaks the translation for everyone, which suits small bilingual discussions of up to 50 people. The organizer turns it on in Teams desktop and picks two languages, and all participants hear the interpretation without their own Copilot license. The organizer needs a Microsoft Copilot license, and usage is billed in Copilot Credits.
@@ -216,7 +216,7 @@ Registration capacity for town halls and webinars grows with the event's attende
 
 ### Expanded Markdown support
 - **Status:** Roadmap
-- **Last change:** 2026-11-26, on the Microsoft 365 Roadmap, planned for January 2027
+- **Last change:** 2026-12-17, preview January 2027, general availability moved to February 2027, now also for GCC, GCC High and DoD; 2026-11-26, on the Microsoft 365 Roadmap, planned for January 2027
 - **More info:** [Microsoft 365 Roadmap item 576199](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=576199)
 
 The Teams compose box will accept more Markdown syntax, so users can structure and format messages while typing Markdown. Planned for Teams on Windows, Mac and web.
@@ -487,6 +487,13 @@ Admins use meeting policies to decide who can start recording and transcription:
 
 People who join webinars and structured meetings from a Teams Rooms on Android device can view and interact with PowerPoint Live presentations, so the room stays in step with the active slide.
 
+### PowerPoint presentations from meetings with Facilitator
+- **Status:** Roadmap
+- **Last change:** 2026-12-17, on the Microsoft 365 Roadmap (item 571296), planned for March 2027
+- **More info:** [Microsoft 365 Roadmap item 571296](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=571296)
+
+Users will be able to ask Facilitator to create a PowerPoint presentation from what was said in a meeting, the meeting chat and shared files, for example a project update or a readout for leadership. Facilitator can already draft Word documents from a meeting.
+
 ### Profanity filtering control for meeting transcripts
 - **Status:** Rolling out
 - **Last change:** 2026-11-04, new meeting policy setting
@@ -629,7 +636,7 @@ When a user opens a PDF, Markdown or HTML file from a chat or channel message, t
 
 ### Voice phishing detection for external calls
 - **Status:** Roadmap
-- **Last change:** 2026-12-09, general availability moved from January to February 2027, preview still December 2026; 2026-11-25, added to the Microsoft 365 Roadmap
+- **Last change:** 2026-12-17, preview moved from December 2026 to January 2027, general availability still February 2027; 2026-12-09, general availability moved from January to February 2027, preview still December 2026; 2026-11-25, added to the Microsoft 365 Roadmap
 - **More info:** [Microsoft 365 Roadmap item 580443](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=580443)
 
 During one-to-one Teams calls with people outside the organization, AI analyzes the conversation for signs of social engineering and alerts the user when something looks suspicious, so they can decide how to proceed.

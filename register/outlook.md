@@ -1,6 +1,6 @@
 # Outlook
 
-Last updated: 2026-12-16
+Last updated: 2026-12-17
 
 ## Current features
 
@@ -24,6 +24,13 @@ In the new Outlook for Windows, tenant admins can set the default for Days of em
 - **More info:** [Microsoft 365 Roadmap item 582705](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582705)
 
 An Outlook calendar widget for the iPhone and iPad lock screen shows the next meeting, its start time and location without opening Outlook. Tapping the widget opens the meeting or the calendar.
+
+### Change the meeting organizer
+- **Status:** Rolling out
+- **Last change:** 2026-12-17, Microsoft 365 Roadmap item 569431 shows status rolling out
+- **More info:** [Microsoft 365 Roadmap item 569431](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=569431)
+
+The organizer of a meeting or recurring series can transfer ownership to another person in the organization, who must accept before the transfer completes. Attendees keep the existing event, which helps when the person running a long-running meeting changes role. Available in Outlook for Windows, Outlook on the web and the Teams calendar, including GCC, GCC High and DoD.
 
 ### Copilot Chat in shared and delegate mailboxes
 - **Status:** Rolling out

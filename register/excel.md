@@ -1,6 +1,6 @@
 # Excel
 
-Last updated: 2026-12-02
+Last updated: 2026-12-17
 
 ## Current features
 
@@ -73,6 +73,20 @@ Copilot chat responses in Excel now include clickable links that take you to the
 - **More info:** [What's New in Excel (November 2026)](https://techcommunity.microsoft.com/blog/excelblog/whats-new-in-excel-november-2026/4573867)
 
 End users can ask Copilot in Excel to group PivotTable data by dates, numeric ranges or custom groups, for example to roll daily sales up into months. The source data does not change. Available to Insiders on Excel for Windows, Mac and web.
+
+### Review Copilot edits
+- **Status:** Rolling out
+- **Last change:** 2026-12-17, rolling out to general availability in Excel for the web, available to Insiders Beta on desktop
+- **More info:** [Your Workbook, Your Call: Review, Filter, and Undo](https://techcommunity.microsoft.com/blog/excelblog/your-workbook-your-call-review-filter-and-undo/4573869)
+
+After Copilot changes a workbook, a review summary appears where the user made the request. Users can watch edits as they happen, jump to the changed cells, ranges or objects, and accept, undo single edits or revert all edits from that request.
+
+### Show Changes filters
+- **Status:** GA
+- **Last change:** 2026-12-17, generally available in Excel for the web and desktop
+- **More info:** [Your Workbook, Your Call: Review, Filter, and Undo](https://techcommunity.microsoft.com/blog/excelblog/your-workbook-your-call-review-filter-and-undo/4573869)
+
+In shared workbooks, users can filter the Show Changes history by person or Copilot, by date range with a calendar picker and by type of activity. It makes it faster to find who or what changed a value.
 
 ## Retired / replaced
 

@@ -1,6 +1,6 @@
 # Microsoft 365 Copilot
 
-Last updated: 2026-12-16
+Last updated: 2026-12-17
 
 ## Current features
 
@@ -186,6 +186,13 @@ The refreshed Edge new tab page combines search, chat, Copilot-suggested actions
 
 Copilot turns a prompt and source material into an interactive report, brief, dashboard or animation. Agents can keep the data in the page up to date in the background. Users can leave comments on a page to ask Copilot questions or request specific edits, and people and Copilot can work on the page at the same time with visible presence. End users with Microsoft 365 Copilot get it through the Frontier program. Pages shared in a Teams chat or channel will open in Teams, in the main window or a new window, for editing and discussion.
 
+### Copilot personalization with Edge browsing data
+- **Status:** Roadmap
+- **Last change:** 2026-12-17, added to the Microsoft 365 Roadmap (item 583238), planned for February 2027
+- **More info:** [Microsoft 365 Roadmap item 583238](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=583238)
+
+Microsoft 365 Copilot will be able to use Microsoft Edge browsing data, including page content, to give more personal answers, for example to find an article the user read last week. It is off by default: an admin must enable a new Edge policy, and then users signed in to Edge with an Entra ID account and an eligible Microsoft 365 Copilot license can turn it on in Edge settings or in Copilot. Browsing data is shared only after the user turns it on.
+
 ### Copilot Search with embedded chat
 - **Status:** Rolling out
 - **Last change:** 2026-10-06, chat embedded in Copilot Search results on Windows and web (Roadmap ID 512429)
@@ -283,6 +290,13 @@ Links relevant customer emails and Teams meetings to account, contact and lead r
 - **More info:** [Microsoft Ignite 2026 Book of News](https://news.microsoft.com/events/ignite/2026/book-of-news/)
 
 Cowork can suggest tasks for and call declarative agents that an organization has built, so company agents become part of Cowork tasks. End users with a Microsoft 365 Copilot license get it through the Frontier program while it is in private preview.
+
+### Dynamics 365 ERP data in Work IQ
+- **Status:** Roadmap
+- **Last change:** 2026-12-17, added to the Microsoft 365 Roadmap (item 580466), general availability planned for January 2027
+- **More info:** [Microsoft 365 Roadmap item 580466](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=580466)
+
+Through Work IQ, Copilot Chat, Cowork and agents will be able to retrieve data from the most commonly used Dynamics 365 finance and operations entities in natural language. It gives users governed access to ERP data without opening the finance and operations apps.
 
 ### Dynamics 365 plugins in Copilot
 - **Status:** GA
@@ -438,6 +452,13 @@ An agent that handles customer service questions around the clock, grounded in c
 
 Users teach Copilot Cowork a repeatable browser task by doing it once in Microsoft Edge. Skills Recorder turns the recorded actions into a personal skill that the user can review, save and later ask Cowork to run.
 
+### Slack Copilot connector
+- **Status:** Preview
+- **Last change:** 2026-12-17, announced in private preview, no general availability date
+- **More info:** [Find the Right People, Expertise, Context, and Decisions with Copilot](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/find-the-right-people-expertise-context-and-decisions-with-copilot/4582460)
+
+A Microsoft 365 Copilot connector that brings Slack messages and threads into Copilot, so users can catch up on discussions and decisions that happened in Slack. It is in private preview. Admins enable the connector, and users need a Microsoft 365 Copilot license and access in Slack.
+
 ### Tableau Copilot connector
 - **Status:** Rolling out
 - **Last change:** 2026-11-19, listed in the November 17, 2026 release notes
@@ -510,7 +531,7 @@ Agents built on Work IQ choose the most relevant skills for each request at run 
 
 ### Work IQ enterprise profiles
 - **Status:** Roadmap
-- **Last change:** 2026-12-12, added to the Microsoft 365 Roadmap (item 579901), planned for December 2026
+- **Last change:** 2026-12-17, planned date moved from December 2026 to January 2027; 2026-12-12, added to the Microsoft 365 Roadmap (item 579901), planned for December 2026
 - **More info:** [Microsoft 365 Roadmap item 579901](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=579901)
 
 New Work IQ paths (/people/me, /people/byEmail and /people/byObjectId) let the Work IQ MCP server read the full Microsoft 365 profile of any user in the organization. Developers and agent builders use it to give agents richer people context in their answers.
@@ -521,6 +542,13 @@ New Work IQ paths (/people/me, /people/byEmail and /people/byObjectId) let the W
 - **More info:** [What's new in Work IQ at Ignite 2026: agents that get work done](https://techcommunity.microsoft.com/blog/microsoft_365blog/whats-new-in-work-iq-at-ignite-2026-agents-that-get-work-done/4572219)
 
 Agents that use Work IQ can react to events, such as a new message or a business event, without a person starting the conversation and without polling for updates. Makers and developers use it to build proactive agents.
+
+### Work IQ memory for agents
+- **Status:** Roadmap
+- **Last change:** 2026-12-17, added to the Microsoft 365 Roadmap (item 578869), preview December 2026, general availability January 2027
+- **More info:** [Microsoft 365 Roadmap item 578869](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=578869)
+
+A new Work IQ MCP path, /memory/me/coreMemories, lets authorized agents read a user's Copilot memory profile, so agents can give more personal answers. At launch the profile includes custom instructions, saved memories, relevant work account data and memories derived from chat history. Used by developers and agent builders.
 
 ### Work IQ plugin for ChatGPT
 - **Status:** GA
@@ -563,6 +591,13 @@ Dynamics 365 Workforce Engagement Management connects to Microsoft 365 Copilot t
 - **More info:** [Zendesk Ticket Microsoft 365 Copilot connector overview](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/zendesk-ticket-overview)
 
 Indexes Zendesk tickets so support teams can search, summarize and triage them in Microsoft 365 Copilot and Microsoft Search. It respects Zendesk permissions, syncs users, organizations and groups, and crawls every 15 minutes (incremental) and daily (full). Attachments are not indexed. An AI administrator deploys it from the Microsoft 365 admin center.
+
+### Zoom Meetings Copilot connector
+- **Status:** GA
+- **Last change:** 2026-12-17, listed as available in the Microsoft Copilot blog
+- **More info:** [Zoom Meetings connector](https://learn.microsoft.com/microsoft-365/copilot/connectors/zoom-connector)
+
+A Copilot connector that indexes Zoom meeting transcripts, meeting details, key points, summaries and cloud recording links, so meeting owners can ask Copilot about their Zoom meetings. Only the original meeting owner can see the content, and webinars, meeting chat and local recordings are not indexed. An AI administrator sets it up in the Microsoft 365 admin center and needs a paid Zoom Business or Enterprise plan with cloud recording.
 
 ## Retired / replaced
 
