@@ -1,6 +1,6 @@
 # Microsoft 365 Copilot
 
-Last updated: 2026-12-17
+Last updated: 2026-12-18
 
 ## Current features
 
@@ -361,6 +361,20 @@ Copilot plugins connect to Google Drive, Sheets, Tasks, Calendar and Contacts, s
 
 Two new OpenAI models for Copilot. GPT-6.2 Sol is rolling out to eligible users in Copilot Chat, Copilot Cowork, Copilot Studio and Copilot in Word, Excel and PowerPoint. GPT-6.2 Astra is rolling out in Cowork and Copilot Studio, and Frontier users also get it in Copilot Chat and the Office apps. Admins manage model availability in the Microsoft 365 admin center.
 
+### GPT-6.3 Astra model
+- **Status:** Rolling out
+- **Last change:** 2026-12-17, available in Cowork, Word, Excel and PowerPoint; rolling out to Copilot Chat through Frontier
+- **More info:** [Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-3-astra-in-microsoft-copilot/4583376)
+
+OpenAI's GPT-6.3 Astra model is a model choice for eligible users in Copilot Cowork and Copilot in Word, Excel and PowerPoint, and comes to Copilot Chat through the Frontier program. Work IQ grounds it in the user's files, meetings, chats and business data. It uses usage-based billing, and admins control access and spending in the Microsoft 365 admin center.
+
+### Grok models in Copilot
+- **Status:** Rolling out
+- **Last change:** 2026-12-15, rolling out beyond the Frontier program to more organizations
+- **More info:** [Available today: Mistral Large 4 and more Grok availability in Microsoft Copilot](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-mistral-large-4-and-more-grok-availability-in-microsoft-copilot/4582112)
+
+Grok models, offered with SpaceXSI as a Microsoft subprocessor, are a model choice in Copilot Chat, Copilot Cowork, Copilot in Word, Excel and PowerPoint, and Copilot Studio. They use usage-based billing paid with Copilot Credits. Admins decide in the Microsoft 365 admin center which users can use them.
+
 ### HR Documents and Policies plugin
 - **Status:** GA
 - **Last change:** 2026-12-01, rolled out in November 2026
@@ -389,6 +403,13 @@ An agent in Microsoft Copilot that gives employees personalized microlearning an
 
 An agent in Copilot Chat that answers plain-language questions about agent usage in the tenant, such as daily, weekly and monthly active users, retention, stickiness and growth, and compares two agents. Agent owners can also read ratings and verbatim feedback when an admin turns on Agent feedback sharing in the Microsoft 365 admin center. Included with a Microsoft 365 Copilot license; programmatic access through Work IQ uses Copilot Credits.
 
+### Mistral Large 4 in Copilot Cowork
+- **Status:** Preview
+- **Last change:** 2026-12-14, available in Cowork for organizations in the Frontier program
+- **More info:** [Use the Mistral AI Large model in Microsoft Online Services (Copilot Cowork)](https://learn.microsoft.com/copilot/implement/mistral-ai-large)
+
+Mistral Large 4 is a model choice in Copilot Cowork for Frontier organizations, for those that want AI from a European provider. It is off by default: an AI or Global Administrator enables Mistral AI as an independent processor, then enables the model for users or groups, and sets up usage-based billing with Copilot Credits. Mistral's own terms apply instead of Microsoft's product terms, and it is not available in government or sovereign clouds.
+
 ### Office in Copilot
 - **Status:** GA
 - **Last change:** 2026-11-17, generally available in Chat and Cowork in the Copilot app
@@ -404,11 +425,11 @@ Word, Excel and PowerPoint are built into the Copilot app, so Copilot creates or
 Copilot can answer questions about people and organizational structure using authoritative HR data, including standard and custom attributes, and can calculate counts, ratios, averages and rankings. Organizational skills insights show how skills are spread across teams. Admins bring in HR data through the Microsoft 365 Organizational Data Service or Copilot connectors. In Frontier, admins and HR specialists can add company terminology, attribute definitions and guidelines in the Workforce Insights Agent, which needs Microsoft 365 Copilot licenses.
 
 ### Plugin registry
-- **Status:** Rolling out
-- **Last change:** 2026-09-25, rolling out now,  GA across surfaces in the coming weeks
-- **More info:** [Introducing the new Copilot with Home, Code and Autopilot](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/)
+- **Status:** GA
+- **Last change:** 2026-12-15, generally available in Word, Excel, Teams, Cowork, SharePoint and the Copilot app; PowerPoint rolling out by the end of December 2026
+- **More info:** [Your plugins, available across all apps](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/your-plugins-available-across-all-apps/4582076)
 
-A unified catalog of Microsoft, partner and custom plugins for Copilot. IT approves and manages plugins centrally, and developers publish once to extend Copilot across supported experiences.
+A unified catalog of Microsoft, partner and custom plugins for Copilot. IT approves and manages plugins centrally, and developers publish once to extend Copilot across supported experiences. A plugin installed in one Copilot app, such as Cowork, is also available in Word, Excel, PowerPoint and Copilot in SharePoint.
 
 ### Record in the Microsoft 365 Copilot mobile app
 - **Status:** GA
@@ -517,10 +538,10 @@ Developers can call Work IQ endpoints (A2A, MCP and REST) from their own agents 
 
 ### Work IQ context enhancements
 - **Status:** Preview
-- **Last change:** 2026-11-21, rolling out to public preview from November 2026 (announced 2026-11-17)
-- **More info:** [SharePoint and OneDrive at Microsoft Ignite 2026](https://techcommunity.microsoft.com/blog/spblog/sharepoint-and-onedrive-at-microsoft-ignite-2026-putting-ai-powered-content-to-w/4535416)
+- **Last change:** 2026-12-16, public preview for Copilot Studio agents and the Work IQ MCP server, billed in Copilot Credits
+- **More info:** [Now available: Work IQ context enhancements for agents](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/now-available-work-iq-context-enhancements-for-agents/4583052)
 
-Gives custom agents built on Work IQ the same document understanding that Copilot uses, including Markdown, images, thumbnails, summaries and lookups inside a file. Developers and makers get better answers from SharePoint and OneDrive content without building their own processing. Deeper context for sites, chats, meetings and email is planned later, without dates.
+Gives custom agents built on Work IQ the same document understanding that Copilot uses, including Markdown, images, thumbnails, summaries and lookups inside a file. Developers and makers get better answers from SharePoint and OneDrive content without building their own processing. Available to agents built in Copilot Studio and through the Work IQ MCP server, billed in Copilot Credits for customers with a Microsoft 365 Copilot license. Deeper context for sites, chats, meetings and email is planned later, without dates.
 
 ### Work IQ dynamic skills
 - **Status:** Preview

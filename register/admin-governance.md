@@ -1,6 +1,6 @@
 # Admin and governance
 
-Last updated: 2026-12-17
+Last updated: 2026-12-18
 
 ## Current features
 
@@ -178,6 +178,13 @@ Users without a Microsoft 365 Copilot license get fair use limits on more Copilo
 - **More info:** [Release Notes for Microsoft 365 Copilot](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes)
 
 Admins can edit the query string and user identity mapping rules of a Copilot connector under Settings, Search & intelligence, Data sources in the Microsoft 365 admin center. Before, this needed a support ticket.
+
+### Copilot Credit Capacity Pack price change
+- **Status:** Roadmap
+- **Last change:** 2026-12-16, announced; takes effect 2027-01-01
+- **More info:** [December 2026 announcements - Partner Center announcements](https://learn.microsoft.com/partner-center/announcements/2026-december)
+
+From 1 January 2027 the standard list price of a Copilot Credit Capacity Pack (25,000 Copilot Credits per tenant per month) rises from $200 to $250, Education and nonprofit discounts end for new purchases and renewals, and the CSP partner margin is removed. Copilot Credit, Agent and GitHub Pre-Purchase Plans can no longer be bought or renewed through MCA-E, direct online or CSP, and Enterprise Agreements lose built-in tiered volume discounts. Existing purchases and commitments keep their terms. Relevant for admins and buyers who plan Copilot Credit consumption.
 
 ### Copilot Credits cost management
 - **Status:** GA

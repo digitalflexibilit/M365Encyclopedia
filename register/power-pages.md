@@ -1,6 +1,6 @@
 # Power Pages
 
-Last updated: 2026-12-12
+Last updated: 2026-12-18
 
 ## Current features
 
@@ -24,6 +24,13 @@ A JavaScript API ($pages) for pro developers to work with forms, controls, moder
 - **More info:** [MCP Server for Power Pages overview](https://learn.microsoft.com/en-us/power-pages/configure/mcp-overview)
 
 Lets AI agents such as Microsoft 365 Copilot create, read, update and delete Dataverse records through a Power Pages site while respecting web roles and table permissions. Used by makers.
+
+### Near-real-time server-side cache invalidation
+- **Status:** GA
+- **Last change:** 2026-12-17, announced as available
+- **More info:** [How server-side caching works in Power Pages](https://learn.microsoft.com/power-pages/admin/clear-server-side-cache)
+
+When Dataverse records used by a site are created, changed or deleted outside the site, for example by Power Apps, Power Automate flows or integrations, the site cache is cleared typically within 15 to 20 seconds instead of after up to 15 minutes. Makers and admins only need Dataverse change tracking on the tables involved. Caching itself stays in place, and open browser pages do not refresh automatically. Not available in GCC, GCC High or DoD.
 
 ### Non-SPA sites with agentic coding tools
 - **Status:** Preview

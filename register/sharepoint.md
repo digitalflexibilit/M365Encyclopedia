@@ -1,6 +1,6 @@
 # SharePoint
 
-Last updated: 2026-12-16
+Last updated: 2026-12-18
 
 ## Current features
 
@@ -166,11 +166,11 @@ Classic SharePoint site settings pages get the modern SharePoint visual style. T
 Customers with Multi-Geo can move their default SharePoint and OneDrive geo location to a more specific region, such as Germany or Korea. This helps meet data residency requirements for the central location.
 
 ### Organization-wide page templates
-- **Status:** Roadmap
-- **Last change:** 2026-11-25, added to the Microsoft 365 Roadmap, planned for December 2026
-- **More info:** [Microsoft 365 Roadmap item 581865](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=581865)
+- **Status:** Rolling out
+- **Last change:** 2026-12-15, rolling out to Targeted Release; worldwide rollout planned from early January to early February 2027
+- **More info:** [Introducing organization-wide page templates in SharePoint](https://techcommunity.microsoft.com/blog/spblog/introducing-organization-wide-page-templates-in-sharepoint-create-once-reuse-acr/4580471)
 
-Organizations can publish approved page templates that authors can use on any site in the tenant. The templates are managed centrally in the SharePoint site linked to the organization's brand center, so pages start with consistent content and less setup.
+Organizations can publish approved page templates that authors can use on any site in the tenant. Brand Center site editors save a page as an organization page template in the SharePoint site linked to Brand Center and publish it; authors then find it under "From your organization" in the templates gallery. Updating a template does not change pages already created from it.
 
 ### Permission report for a group
 - **Status:** Rolling out
