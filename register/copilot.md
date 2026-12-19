@@ -1,6 +1,6 @@
 # Microsoft 365 Copilot
 
-Last updated: 2026-12-18
+Last updated: 2026-12-19
 
 ## Current features
 
@@ -146,10 +146,10 @@ A Microsoft Graph API that lets admins manage spending policies, configure servi
 
 ### Copilot Cowork in government clouds
 - **Status:** Rolling out
-- **Last change:** 2026-12-01, generally available in GCC since November 2026, GCC High planned for December 2026
+- **Last change:** 2026-12-18, GPT 6.2 Sol available in GCC, hosted in Azure Government, replacing the GPT-6.1 models; 2026-12-01, generally available in GCC since November 2026, GCC High planned for December 2026
 - **More info:** [Copilot Cowork is now generally available in GCC](https://techcommunity.microsoft.com/blog/publicsectorblog/copilot-cowork-is-now-generally-available-in-gcc-delegate-multi-step-work-inside/4574184)
 
-Copilot Cowork runs inside the GCC boundary for US government customers, using OpenAI models hosted in Azure Government; Anthropic models are not used there. Users need a Microsoft 365 Copilot license, with no separate Cowork license, and usage is billed through Copilot Credits. GCC High support follows.
+Copilot Cowork runs inside the GCC boundary for US government customers, using OpenAI models hosted in Azure Government, currently GPT 6.2 Sol; Anthropic models are not used there. Users need a Microsoft 365 Copilot license, with no separate Cowork license, and usage is billed through Copilot Credits. GCC High support follows.
 
 ### Copilot in Edge sidebar and new tab page for government clouds
 - **Status:** Roadmap
@@ -389,6 +389,13 @@ A plugin for Cowork and Word that gives HR teams source-grounded answers about t
 
 Researcher can add HubSpot data to its responses through the HubSpot connector. End users use it for research that needs CRM data.
 
+### Image generation in Cowork
+- **Status:** GA
+- **Last change:** 2026-12-18, Cowork now uses ChatGPT Images 2.6 for image generation
+- **More info:** [What's new in Copilot Cowork](https://learn.microsoft.com/en-us/copilot/cowork/whats-new)
+
+End users ask Cowork for an image in chat, and Cowork generates it and saves it to the conversation and their OneDrive output folder. It now uses ChatGPT Images 2.6. Where images are generated depends on the organization's OpenAI subprocessor setting, and no hosting option currently processes images in-country in Japan.
+
 ### Learning agent in Microsoft 365 Copilot
 - **Status:** Rolling out
 - **Last change:** 2026-12-16, personalized homepage and learning experience based on memory from Teams, chats, email and meeting transcripts added to the Microsoft 365 Roadmap (item 579904), planned for December 2026; 2026-12-01, admin-led Copilot onboarding announced: Frontier in December 2026, worldwide in January 2027; 2026-11-25, personalized AI upskilling notifications in Teams added to the Microsoft 365 Roadmap (item 579905): preview November 2026, general availability December 2026; 2026-11-21, AI upskilling tab, AI Skills Navigator playlists, starter prompts, prompt coaching and admin AI policy (Frontier) announced 2026-11-17
@@ -459,6 +466,13 @@ Results from Copilot connectors in Search appear as entity cards with metadata i
 
 A plugin that brings Salesforce account, opportunity and pipeline context into Copilot Cowork, with more than 38 prebuilt sales skills. Sales users work with Salesforce data without leaving Copilot. Admins control which plugins are available. Admins set it up in the Microsoft 365 admin center under Copilot > Connectors with a Salesforce External Client App. It uses the Salesforce beta MCP server, reads and writes live CRM data with each user's own Salesforce permissions, and asks for confirmation before saving changes.
 
+### Separate Copilot conversations across Edge tabs
+- **Status:** Roadmap
+- **Last change:** 2026-12-18, added to the Microsoft 365 Roadmap, planned for January 2027
+- **More info:** [Microsoft 365 Roadmap item 583361](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=583361)
+
+Copilot in Microsoft Edge keeps a separate conversation per browser tab, so end users can have several conversations open at once. Switching tabs shows the conversation that belongs to that tab, and tabs opened from an existing tab or a Copilot conversation keep that conversation. Page context capabilities do not change.
+
 ### Service Agent in Microsoft 365
 - **Status:** Roadmap
 - **Last change:** 2026-11-25, added to the Microsoft 365 Roadmap: preview December 2026, general availability December 2027
@@ -509,11 +523,11 @@ A Copilot connector that brings Trello boards and cards into Microsoft 365 Copil
 From Microsoft FY27 Q3 (January to March 2027), usage-based billing is on by default for new Microsoft 365 Copilot Business licenses bought through CSP, with a default limit of 4,000 Copilot Credits per user per month that admins can change. Not available at first in several markets.
 
 ### Usage-based billing models in Chat and Office
-- **Status:** Roadmap
-- **Last change:** 2026-11-25, announced: Frontier in early December 2026, general availability in mid-December 2026
+- **Status:** GA
+- **Last change:** 2026-12-18, Microsoft 365 Roadmap item 571400 marked as launched in December 2026: models with usage-based billing are selectable in the Chat model selector
 - **More info:** [Understand usage-based billing and cost management for Copilot Credits](https://learn.microsoft.com/en-us/copilot/plan/usage-based-billing-overview-copilot-credits)
 
-Users with a Microsoft 365 Copilot license who reach a model usage limit in Copilot Chat or in Word, Excel and PowerPoint can switch to Auto at no extra cost, or keep their chosen model and pay with Copilot Credits if usage-based billing is on for them. A credits icon shows when the current experience is metered, and the prompt /cost shows session usage. Admins allow it through the service "Models with usage-based billing in Chat and Office" in a spending policy.
+Users with a Microsoft 365 Copilot license who reach a model usage limit in Copilot Chat or in Word, Excel and PowerPoint can switch to Auto at no extra cost, or keep their chosen model and pay with Copilot Credits if usage-based billing is on for them. A credits icon shows when the current experience is metered, and the prompt /cost shows session usage. Admins allow it through the service "Models with usage-based billing in Chat and Office" in a spending policy and allocate credits; users who use up their credits can request more from their admin.
 
 ### Work IQ agent capabilities
 - **Status:** Roadmap

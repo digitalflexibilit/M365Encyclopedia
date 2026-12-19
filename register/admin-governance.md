@@ -1,6 +1,6 @@
 # Admin and governance
 
-Last updated: 2026-12-18
+Last updated: 2026-12-19
 
 ## Current features
 
@@ -73,6 +73,13 @@ Shows active agent users and agents for Microsoft 365 Copilot and Copilot Chat, 
 - **More info:** [Microsoft 365 Copilot release notes](https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes)
 
 Admins designate up to 100 SharePoint sites as authoritative under Copilot, Search, Authoritative content, with bulk import and export. Before this there was no central management for these sources.
+
+### Auto-claim Power Apps Premium licenses for Copilot Managed Runtime
+- **Status:** Roadmap
+- **Last change:** 2026-12-18, added to the Microsoft 365 Roadmap, planned for February 2027
+- **More info:** [Microsoft 365 Roadmap item 583236](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=583236)
+
+In tenants with an auto-claim policy for Power Apps Premium, the policy will also assign a license when an unlicensed user launches an app on Copilot Managed Runtime. Users covered by a Copilot Managed Runtime spending policy are not assigned a license and keep consuming Copilot Credits, unless admins turn on a setting to assign available licenses to them too.
 
 ### Auto-expanding archive up to 3 TB
 - **Status:** GA
@@ -179,6 +186,13 @@ Users without a Microsoft 365 Copilot license get fair use limits on more Copilo
 
 Admins can edit the query string and user identity mapping rules of a Copilot connector under Settings, Search & intelligence, Data sources in the Microsoft 365 admin center. Before, this needed a support ticket.
 
+### Copilot connectors usage report
+- **Status:** GA
+- **Last change:** 2026-12-18, Microsoft 365 Roadmap item marked as launched (November 2026)
+- **More info:** [Microsoft 365 Roadmap item 519571](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=519571)
+
+A usage report in the Microsoft 365 admin center shows how Copilot connectors are used in Microsoft 365 Copilot: overall connector activity, connector-powered responses over time and user-level adoption. Admins use it to monitor adoption and find usage patterns.
+
 ### Copilot Credit Capacity Pack price change
 - **Status:** Roadmap
 - **Last change:** 2026-12-16, announced; takes effect 2027-01-01
@@ -277,6 +291,20 @@ Purview DLP policies can stop Copilot from grounding responses on files that con
 
 Gives each agent one continuously updated risk level based on identity, access, data and activity signals. The same risk level is shown in the Microsoft 365 admin center, Defender, Entra and Purview, so admins and security teams work from one assessment.
 
+### Edge Protected Clipboard
+- **Status:** Roadmap
+- **Last change:** 2026-12-17, Microsoft 365 Roadmap item updated, planned for March 2027
+- **More info:** [Microsoft 365 Roadmap item 547828](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=547828)
+
+Microsoft Edge for Business uses Purview DLP policies to define trusted boundaries across managed cloud apps for copy and paste. Data copied inside those boundaries stays protected, while external data can still be pasted in. Admins get granular control without blocking copy and paste entirely.
+
+### Edge Watermarking Protection
+- **Status:** Roadmap
+- **Last change:** 2026-12-17, Microsoft 365 Roadmap item updated, planned for March 2027
+- **More info:** [Microsoft 365 Roadmap item 547827](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=547827)
+
+Microsoft Edge for Business overlays a persistent watermark on sensitive content viewed in the browser. It is meant to deter unauthorized sharing, such as screenshots, and remind users that the content is confidential. Admins configure it as part of their data protection policies.
+
 ### eDiscovery hold report
 - **Status:** Preview
 - **Last change:** 2026-12-11, general availability rollout paused; the Microsoft 365 Roadmap items (93268, and 93269 for US Government clouds) are marked Cancelled until Microsoft announces a new item
@@ -325,6 +353,13 @@ Frontier is the admin-controlled program for early access to eligible public pre
 - **More info:** [Microsoft 365 Roadmap item 581778](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=581778)
 
 High Volume Email (HVE) in Exchange Online, which today only sends to internal recipients, will also deliver to external recipients such as customers and partners. It is meant for transactional messages like notifications, alerts and receipts, not marketing. Admins turn it on per HVE account with a cmdlet, throttling and suppression protect sending reputation, and billing is per external recipient.
+
+### Information Barriers v2 upgrade
+- **Status:** Roadmap
+- **Last change:** 2026-12-17, Microsoft 365 Roadmap item updated: preview March 2027, general availability September 2027
+- **More info:** [Microsoft 365 Roadmap item 115482](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=115482)
+
+Information Barriers v2 supports more segments, users in multiple segments and more flexible people discoverability across Exchange, Teams, SharePoint and OneDrive. Tenants that still use Information Barriers v1 need an opt-in upgrade to get these capabilities; tenants that turn on Information Barriers later get v2 directly.
 
 ### Insider Risk Management triage summaries in Defender
 - **Status:** Roadmap

@@ -1,6 +1,6 @@
 # Microsoft Teams
 
-Last updated: 2026-12-17
+Last updated: 2026-12-19
 
 ## Current features
 
@@ -192,6 +192,13 @@ Teams admins see utilization analytics for bookable desks in the Teams Pro Manag
 - **More info:** [Microsoft 365 Roadmap item 582982](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582982)
 
 Teams admins can turn on detection of third-party applications on participants' devices that capture Teams meeting audio. Participants are made aware of possible unauthorized audio capture, which helps organizations protect sensitive conversations.
+
+### Event chat for large-audience events in government clouds
+- **Status:** Roadmap
+- **Last change:** 2026-12-17, added to the Microsoft 365 Roadmap, planned for February 2027
+- **More info:** [Microsoft 365 Roadmap item 573625](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=573625)
+
+Attendees of events with more than 1,000 people, or of any event optimized for a large audience, can chat with each other in a public event chat in GCC, GCC High and DoD. This brings the event chat that worldwide tenants have to the US government clouds.
 
 ### Event group chat on Teams Rooms on Android
 - **Status:** GA
@@ -474,8 +481,8 @@ AI-based detection uses the conversation context to find phishing and social eng
 Users pinch on their touchpad to zoom in on content shared in Teams calls and meetings and zoom out again for the full view. Existing zoom controls stay available.
 
 ### Policy control over who can record and transcribe
-- **Status:** Roadmap
-- **Last change:** 2026-11-14, added to the Microsoft 365 Roadmap, planned for December 2026
+- **Status:** Rolling out
+- **Last change:** 2026-12-18, rolling out (December 2026); 2026-11-14, added to the Microsoft 365 Roadmap
 - **More info:** [Microsoft 365 Roadmap item 579860](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=579860)
 
 Admins use meeting policies to decide who can start recording and transcription: only organizers and co-organizers, or presenters as well. They can also decide whether organizers may change these settings or whether the policy enforces them.

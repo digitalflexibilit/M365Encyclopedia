@@ -1,6 +1,6 @@
 # Power Pages
 
-Last updated: 2026-12-18
+Last updated: 2026-12-19
 
 ## Current features
 
@@ -52,6 +52,13 @@ Admins see Power Pages sites in Monitor in the Power Platform admin center, next
 - **More info:** [Power Pages sites in Power Platform inventory (preview)](https://learn.microsoft.com/en-us/power-pages/admin/power-pages-inventory)
 
 Power Pages sites now appear in the tenant-wide inventory in the Power Platform admin center (Manage > Inventory), next to apps, flows, agents and environments. Admins with the Global, Power Platform or Dynamics 365 administrator role can find sites, check owners, and review sites that allow anonymous access or public developer sites. Site data can also be queried through Azure Resource Graph, the Power Platform API or the Power Platform for Admins V2 connector.
+
+### Server diagnostics with Application Insights
+- **Status:** Preview
+- **Last change:** 2026-12-14, public preview announced
+- **More info:** [Monitor Power Pages server diagnostics with Application Insights (preview)](https://learn.microsoft.com/en-us/power-pages/go-live/monitor-server-diagnostics-application-insights)
+
+Makers and admins export a Power Pages site's server telemetry (requests, Dataverse and other dependency calls, exceptions, custom logs from server logic and Liquid, and sign-in and sign-out events) to their own Azure Application Insights resource. They turn it on with two site settings: the connection string and the telemetry categories. It helps find slow or failed requests; Application Insights ingestion and retention can incur Azure charges.
 
 ### Transfer site ownership
 - **Status:** GA

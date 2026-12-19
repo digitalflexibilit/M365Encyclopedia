@@ -1,6 +1,6 @@
 # SharePoint
 
-Last updated: 2026-12-18
+Last updated: 2026-12-19
 
 ## Current features
 
@@ -52,6 +52,13 @@ From 31 January 2027, apps that use app-only authentication to add or update pac
 - **More info:** [Restrict SharePoint site access for applications and agents with Application Restrictions](https://learn.microsoft.com/en-us/sharepoint/restrict-application-agent-access)
 
 Lets SharePoint admins decide which third-party apps and agents can reach a site, even when the app has Entra consent and SharePoint permissions. Each site gets an allow list or a deny list, and a tenant deny list blocks an app everywhere; an agent blueprint ID covers all agents built from it. Configured only with SharePoint Online PowerShell. Microsoft first-party apps and OneDrive are not in scope.
+
+### Audience-targeted news notifications
+- **Status:** Roadmap
+- **Last change:** 2026-12-18, added to the Microsoft 365 Roadmap, planned for January 2027
+- **More info:** [Microsoft 365 Roadmap item 583626](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=583626)
+
+Authors of news posts in organizational news sites, including home sites, can choose to notify only the intended audience instead of relying on SharePoint's automatic notifications. Readers in that audience are notified without having to follow the site. Planned for worldwide and US government clouds.
 
 ### Catalog management
 - **Status:** GA
