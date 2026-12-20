@@ -1,6 +1,6 @@
 # SharePoint
 
-Last updated: 2026-12-19
+Last updated: 2026-12-20
 
 ## Current features
 
@@ -137,6 +137,13 @@ The FAQ web part now offers a standard, non-AI experience for creating, editing 
 
 Admins can archive individual inactive files instead of whole sites. A policy sets how many months without access count as inactive, which file types are included and which SharePoint sites or OneDrive accounts are in scope, and a what-if mode reports what would be archived first. Policies are created with New-SPOFileArchivePolicy or through the SharePoint Admin Agent.
 
+### Home site management in the SharePoint admin center
+- **Status:** Rolling out
+- **Last change:** 2026-12-20, rolling out (Microsoft 365 Roadmap item 567887)
+- **More info:** [Set up Viva Connections](https://learn.microsoft.com/en-us/sharepoint/homesites/set-up-admin-center)
+
+SharePoint admins add home sites, set audiences, change the priority order and remove home sites under Settings, Home sites in the SharePoint admin center, instead of in the Viva Connections settings of the Microsoft 365 admin center. Existing experiences, audiences and order move over automatically. Two or more home sites need a Viva Suite or Viva Communications and Communities license for every user. The Viva Connections management pages in the Microsoft 365 admin center stay available during the transition and will then be retired.
+
 ### HTML list views with Copilot
 - **Status:** Rolling out
 - **Last change:** 2026-12-04, announced in What's New in Copilot in SharePoint: December 2026
@@ -145,11 +152,11 @@ Admins can archive individual inactive files instead of whole sites. A policy se
 Copilot in SharePoint turns a list or library into a live dashboard or report that is saved as a view and updates as items change. Generated pages can use built-in charts, diagrams, maps, 3D scenes and animations, and users can edit the HTML by hand and preview it before publishing. Included with a Microsoft 365 Copilot license.
 
 ### HTML pages with Copilot
-- **Status:** Preview
-- **Last change:** 2026-10-31, public preview from early October, general availability planned mid-November to late December 2026
+- **Status:** GA
+- **Last change:** 2026-12-20, Microsoft 365 Roadmap item 569208 marked as launched (general availability); 2026-10-31, public preview from early October
 - **More info:** [Create, edit and publish HTML pages in SharePoint](https://support.microsoft.com/en-us/sharepoint/create-edit-publish-html-pages)
 
-Authors create an HTML page with Copilot or upload their own HTML to the Site Pages library, then edit, publish and share it alongside ASPX pages. Creating or editing with Copilot needs a Microsoft 365 Copilot license. Site owners can control it with the Allow HTML files setting.
+Authors create an HTML page with Copilot or upload their own HTML to the Site Pages library, then edit, publish and share it alongside ASPX pages. Creating or editing with Copilot needs a Microsoft 365 Copilot license; uploading, editing directly, publishing and viewing do not. Site owners control it per site with the Allow HTML files setting, and tenant admins cannot turn it off for the whole tenant.
 
 ### Interactive forms with Copilot
 - **Status:** Rolling out

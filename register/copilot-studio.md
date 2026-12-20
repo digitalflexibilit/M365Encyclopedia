@@ -1,6 +1,6 @@
 # Copilot Studio
 
-Last updated: 2026-12-16
+Last updated: 2026-12-20
 
 ## Current features
 
@@ -144,6 +144,13 @@ Agents powered by the Microsoft Copilot harness remember a person's role, prefer
 
 The Microsoft Copilot harness is the runtime for reasoning-heavy agents and workflows in Copilot Studio. It breaks a goal into steps, calls connectors, knowledge, MCP tools and connected agents, recovers when a step fails, and creates and edits Word, Excel, PowerPoint and PDF files in a sandbox. Makers choose it when they create an agent, and usage is billed in Copilot Credits.
 
+### Model retirement lifecycle
+- **Status:** GA
+- **Last change:** 2026-12-20, upcoming retirements listed: GPT Chat Latest (Oct 2026) on 23 December 2026 and Claude Sonnet 4.6 on 15 January 2027 (standard harness); Claude Sonnet 4.6 on 1 February 2027 and Claude Opus 4.8, Claude Opus 5, Claude Sonnet 5 and GPT-6 Sol on 15 February 2027 (Microsoft Copilot harness)
+- **More info:** [Model availability in Copilot Studio (Microsoft Copilot)](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability)
+
+Microsoft aims to keep each model in Copilot Studio for six months after general availability and gives 60 days' notice before a retirement. The documentation lists each retiring model with its date and replacement, for example Claude Sonnet 5.5 for Claude Sonnet 4.6 and GPT-6.2 Sol for GPT-6 Sol on the Microsoft Copilot harness. Makers test agents on the replacement model before the date; on the standard harness some retirements allow up to 30 more days on the old model. Used by makers and admins.
+
 ### Per-agent operations analytics
 - **Status:** GA
 - **Last change:** 2026-06, build 2026.6.3
@@ -208,11 +215,11 @@ An agent powered by the Microsoft Copilot harness can hand a focused assignment,
 Organizations connect a Copilot Studio voice agent to Teams Phone Agent so callers are handed off to it for specialized tasks such as billing, prescription refills or order status. Makers publish the agent to the Teams Phone Agent channel, and admins assign it to a dial key or voice command in the Teams admin center, with tags to pass transfer targets. It needs Copilot Studio tenant and user licenses and the right Teams Phone licenses. Admins can turn off the channel in the Power Platform admin center.
 
 ### Triggers for autonomous agents
-- **Status:** Preview
-- **Last change:** 2026-11-12, listed in What's new in Copilot Studio for October 2026
-- **More info:** [Add triggers to an agent (GitHub Copilot) (preview)](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-add-event-trigger)
+- **Status:** GA
+- **Last change:** 2026-12-20, the Learn page no longer carries a preview label and adds a Runs in option per trigger (new chat each run or same session); 2026-11-12, listed in What's new in Copilot Studio for October 2026
+- **More info:** [Add triggers to an agent (Microsoft Copilot)](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-add-event-trigger)
 
-Makers add triggers so an agent built on the GitHub Copilot harness runs on its own when an event happens, such as a new SharePoint item, an incoming email or a scheduled time. After publishing, the maker activates the agent for themselves or shares it so others run it with their own credentials and edit only the trigger options the maker allows. Usage is billed in Copilot Credits through the hosting environment.
+Makers add triggers so an agent built on the Microsoft Copilot harness runs on its own when an event happens, such as a new SharePoint item, an incoming email or a scheduled time. For each trigger the maker chooses whether every run starts a new conversation or continues the same session, so the agent can build on earlier runs. After publishing, the maker activates the agent for themselves or shares it so others run it with their own credentials and edit only the trigger options the maker allows. Usage is billed in Copilot Credits through the hosting environment.
 
 ### Upgrade agents to the Microsoft Copilot harness
 - **Status:** Preview
