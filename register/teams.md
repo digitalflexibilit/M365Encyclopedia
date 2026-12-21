@@ -1,6 +1,6 @@
 # Microsoft Teams
 
-Last updated: 2026-12-19
+Last updated: 2026-12-21
 
 ## Current features
 
@@ -556,6 +556,13 @@ End users who decline an unexpected or suspicious invitation to join another org
 - **More info:** [Release notes for Microsoft Teams](https://learn.microsoft.com/en-us/officeupdates/teams-admin)
 
 Admins can require every participant to give explicit consent, for example to the organization's own terms and conditions, before joining any meeting hosted in the organization. The setting is configured in the Teams admin center.
+
+### Schedule Teams channel meetings from classic Outlook
+- **Status:** GA
+- **Last change:** 2026-12-21, listed in the Teams admin release notes of December 16, 2026
+- **More info:** [Release notes for Microsoft Teams](https://learn.microsoft.com/en-us/officeupdates/teams-admin)
+
+Users can schedule a Teams channel meeting from classic Outlook for Windows instead of having to switch to Teams. Earlier, the Teams Meeting add-in in Outlook only supported meetings with named participants, and channel meetings had to be scheduled in Teams. It is aimed at end users who plan their meetings from the Outlook calendar.
 
 ### Shared call history, Copilot and call recap in the Queues app on mobile
 - **Status:** Rolling out

@@ -1,6 +1,6 @@
 # Admin and governance
 
-Last updated: 2026-12-19
+Last updated: 2026-12-21
 
 ## Current features
 
@@ -521,6 +521,13 @@ A report in Microsoft 365 Organizational Data Service that shows how complete pe
 - **More info:** [Microsoft 365 Roadmap item 577828](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=577828)
 
 Microsoft Purview DLP policies can inspect supported network traffic through Azure Firewall, including text, files and AI interactions from servers, virtual machines and background services. This helps stop sensitive data going to cloud apps through browsers, apps and APIs, and sends signals to Insider Risk Management.
+
+### Real-time protection for AI agents in Microsoft Defender
+- **Status:** Preview
+- **Last change:** 2026-12-21, the earlier real-time protection onboarding for Copilot Studio retires on December 23, 2026; blocking settings do not migrate automatically
+- **More info:** [Protect AI agents in real time using Microsoft Defender](https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-real-time-protection)
+
+Microsoft Defender inspects what AI agents do while they run and blocks risky actions before they happen, based on rules that security admins set under Settings, Security for AI, Policies and rules. It covers Agent 365 tooling servers (GA), Microsoft Foundry agents and Copilot Studio agents built on the standard harness (both preview); for Copilot Studio only tool calls are checked. A default rule audits all agents, and custom rules block matching actions. Since November 22, 2026 Copilot Studio agents are onboarded automatically at tenant level; admins who used the earlier onboarding must disable it and re-create their blocking rules before December 23, 2026, or agents run in audit mode only.
 
 ### Retention and deletion for Copilot memory
 - **Status:** GA

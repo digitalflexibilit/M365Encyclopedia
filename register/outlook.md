@@ -1,6 +1,6 @@
 # Outlook
 
-Last updated: 2026-12-17
+Last updated: 2026-12-21
 
 ## Current features
 
@@ -185,6 +185,13 @@ A status bar at the bottom of the new Outlook for Windows and Outlook on the web
 - **More info:** [Microsoft 365 Roadmap item 579897](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=579897)
 
 Copilot Chat in Outlook for iOS and Android gets smoother animations, clearer text and a simpler header. The new chat and temporary chat button moves behind the "..." menu.
+
+### Voice catch-up in Outlook mobile
+- **Status:** GA
+- **Last change:** 2026-12-21, listed in the December 15, 2026 Microsoft 365 Copilot release notes; Microsoft 365 Roadmap item 516575 marked as launched
+- **More info:** [Catch up on your Inbox with Copilot voice in Outlook](https://support.microsoft.com/en-US/Outlook/catch-up-on-your-inbox-with-copilot-voice-in-outlook)
+
+Copilot voice walks users through their unread email and upcoming meetings hands-free in Outlook for iOS and Android. Users open Copilot from the message list and tap Voice catch-up, can interrupt at any time to ask about a message, and can say to flag, pin, mark as read, archive or delete an email or create a draft reply. Needs Outlook mobile version 5.2645.0 or later.
 
 ## Retired / replaced
 

@@ -1,6 +1,6 @@
 # Power BI
 
-Last updated: 2026-12-05
+Last updated: 2026-12-21
 
 ## Current features
 
@@ -59,6 +59,13 @@ When someone pastes a link to a Power BI report, app, dashboard or workspace in 
 - **More info:** [See What's New in the November 2026 Power BI Update](https://learn.microsoft.com/en-us/power-bi/fundamentals/whats-new)
 
 Report creators can embed a whole Power BI workspace app, including its navigation, sections and content, in a SharePoint page by using the app URL or a workspace picker. Existing Power BI permissions and audiences still apply.
+
+### Fabric apps in Power BI mobile
+- **Status:** GA
+- **Last change:** 2026-12-21, added in the December 2026 Power BI mobile update
+- **More info:** [View and navigate Fabric apps in Power BI mobile](https://learn.microsoft.com/en-us/power-bi/explore-reports/mobile/mobile-apps-fabric-apps)
+
+Fabric apps open directly in the Power BI mobile apps for iOS and Android instead of in the device browser. Users find them on the Apps and Workspaces pages, in org app navigation, in search, recent items and favorites, and can use full-screen view, sharing, deep links, launch item and Siri on iOS.
 
 ### Fabric IQ connectors for ChatGPT and Claude
 - **Status:** Preview
@@ -150,6 +157,13 @@ Fabric IQ brings governed Power BI semantic models into Copilot Chat and Cowork,
 - **More info:** [What are script visuals in Power BI?](https://learn.microsoft.com/en-us/power-bi/create-reports/script-visuals-overview#retirement-of-r-and-python-visuals)
 
 R and Python visuals, including R-powered custom visuals, retire in May 2027. After that they stop working in published reports in the Power BI service, and new Power BI Desktop versions no longer offer them. Report creators should replace them with built-in or custom visuals or move the analysis to a Fabric notebook. Python and R scripts in Power Query are not affected.
+
+### Refreshed design for Power BI on iOS
+- **Status:** GA
+- **Last change:** 2026-12-21, added in the December 2026 Power BI mobile update
+- **More info:** [What's new in the mobile apps for Power BI](https://learn.microsoft.com/en-us/power-bi/explore-reports/mobile/mobile-whats-new-in-the-mobile-apps)
+
+The Power BI app for iPhone and iPad uses Apple's Liquid Glass design. Features stay the same; only the look of the app changes for end users.
 
 ### Semantic views
 - **Status:** Preview

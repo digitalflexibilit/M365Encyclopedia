@@ -10,8 +10,8 @@ Maintained daily by a Claude Code routine. The rules are in [CLAUDE.md](CLAUDE.m
 |---|---|---|
 | [Microsoft 365 Copilot](register/copilot.md) | 90 | 2026-12-19 |
 | [Copilot Studio](register/copilot-studio.md) | 36 | 2026-12-20 |
-| [Teams](register/teams.md) | 92 | 2026-12-19 |
-| [Outlook](register/outlook.md) | 26 | 2026-12-17 |
+| [Teams](register/teams.md) | 93 | 2026-12-21 |
+| [Outlook](register/outlook.md) | 27 | 2026-12-21 |
 | [Word](register/word.md) | 6 | 2026-12-16 |
 | [Excel](register/excel.md) | 12 | 2026-12-17 |
 | [PowerPoint](register/powerpoint.md) | 8 | 2026-12-10 |
@@ -23,8 +23,8 @@ Maintained daily by a Claude Code routine. The rules are in [CLAUDE.md](CLAUDE.m
 | [Other Microsoft 365 apps](register/other-m365.md) | 24 | 2026-12-16 |
 | [Power Apps](register/power-apps.md) | 24 | 2026-12-20 |
 | [Power Automate](register/power-automate.md) | 17 | 2026-12-16 |
-| [Power BI](register/power-bi.md) | 25 | 2026-12-05 |
+| [Power BI](register/power-bi.md) | 27 | 2026-12-21 |
 | [Power Pages](register/power-pages.md) | 9 | 2026-12-19 |
 | [Dataverse](register/dataverse.md) | 12 | 2026-12-16 |
 | [AI Builder](register/ai-builder.md) | 2 | 2026-12-03 |
-| [Admin & governance](register/admin-governance.md) | 89 | 2026-12-19 |
+| [Admin & governance](register/admin-governance.md) | 90 | 2026-12-21 |
