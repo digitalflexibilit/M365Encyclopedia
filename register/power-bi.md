@@ -1,6 +1,6 @@
 # Power BI
 
-Last updated: 2026-12-21
+Last updated: 2026-12-22
 
 ## Current features
 
@@ -45,6 +45,13 @@ Report creators can set a solid fill for the plot area of bar, column, line, are
 - **More info:** [Surge protection](https://learn.microsoft.com/en-us/fabric/enterprise/surge-protection)
 
 Semantic models now report capacity unit usage continuously during long-running background operations instead of mostly at completion. Surge protection can then reject or delay work earlier. No settings change is needed. Used by capacity admins.
+
+### Copilot access setting for semantic models
+- **Status:** GA
+- **Last change:** 2026-12-22, setting can also be managed through the Power BI REST API with allowCopilotForReaders; setting introduced in the September 2026 update
+- **More info:** [Use Copilot with semantic models](https://learn.microsoft.com/en-us/power-bi/create-reports/copilot-semantic-models)
+
+People with write permission on a semantic model decide whether read-only users can use Copilot and Microsoft MCP tools on that model and its reports. The setting is on by default and is not inherited by models built on top of it. When it is off, the model is also left out of Copilot search results for everyone. Admins and developers can read and change it in bulk with the Get Dataset and Update Dataset REST APIs.
 
 ### Data freshness and sensitivity labels in Teams link preview cards
 - **Status:** GA

@@ -1,6 +1,6 @@
 # Microsoft 365 Copilot
 
-Last updated: 2026-12-19
+Last updated: 2026-12-22
 
 ## Current features
 
@@ -146,10 +146,10 @@ A Microsoft Graph API that lets admins manage spending policies, configure servi
 
 ### Copilot Cowork in government clouds
 - **Status:** Rolling out
-- **Last change:** 2026-12-18, GPT 6.2 Sol available in GCC, hosted in Azure Government, replacing the GPT-6.1 models; 2026-12-01, generally available in GCC since November 2026, GCC High planned for December 2026
+- **Last change:** 2026-12-22, Microsoft 365 Roadmap item 583099 plans GCC High for January 2027 (earlier December 2026); 2026-12-18, GPT 6.2 Sol available in GCC, hosted in Azure Government, replacing the GPT-6.1 models; 2026-12-01, generally available in GCC since November 2026, GCC High planned for December 2026
 - **More info:** [Copilot Cowork is now generally available in GCC](https://techcommunity.microsoft.com/blog/publicsectorblog/copilot-cowork-is-now-generally-available-in-gcc-delegate-multi-step-work-inside/4574184)
 
-Copilot Cowork runs inside the GCC boundary for US government customers, using OpenAI models hosted in Azure Government, currently GPT 6.2 Sol; Anthropic models are not used there. Users need a Microsoft 365 Copilot license, with no separate Cowork license, and usage is billed through Copilot Credits. GCC High support follows.
+Copilot Cowork runs inside the GCC boundary for US government customers, using OpenAI models hosted in Azure Government, currently GPT 6.2 Sol; Anthropic models are not used there. Users need a Microsoft 365 Copilot license, with no separate Cowork license, and usage is billed through Copilot Credits. GCC High is planned for January 2027.
 
 ### Copilot in Edge sidebar and new tab page for government clouds
 - **Status:** Roadmap
@@ -167,7 +167,7 @@ Microsoft-operated hosting for apps built in Copilot Code, Cowork, Copilot Studi
 
 ### Copilot memory
 - **Status:** Rolling out
-- **Last change:** 2026-12-11, Microsoft 365 Roadmap item 551195 (memory personalized with Microsoft 365 activity, with updated settings to view and manage what Copilot remembers) planned for general availability in February 2027; 2026-11-27, Microsoft 365 Roadmap item for memory in Researcher (562996) cancelled, memory in Word, Excel, PowerPoint, Workspaces and OneNote (580889) still planned for November 2026; 2026-11-21, memory expanding to Word, Excel, PowerPoint, Workspaces, Pages, Outlook and Teams; memory citations GA; email writing style and Work IQ MCP memory access rolling out (announced 2026-11-18)
+- **Last change:** 2026-12-22, rolling out in GCC, GCC High and DoD (announced 2026-12-21); 2026-12-11, Microsoft 365 Roadmap item 551195 (memory personalized with Microsoft 365 activity, with updated settings to view and manage what Copilot remembers) planned for general availability in February 2027; 2026-11-27, Microsoft 365 Roadmap item for memory in Researcher (562996) cancelled, memory in Word, Excel, PowerPoint, Workspaces and OneNote (580889) still planned for November 2026; 2026-11-21, memory expanding to Word, Excel, PowerPoint, Workspaces, Pages, Outlook and Teams; memory citations GA; email writing style and Work IQ MCP memory access rolling out (announced 2026-11-18)
 - **More info:** [The End of Starting Over: How Work IQ helps Copilot understand you and your work](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/the-end-of-starting-over-how-work-iq-helps-copilot-understand-you-and-your-work/4571169)
 
 Copilot remembers custom instructions, saved memories and details from chat history so users do not have to repeat context. Memory now also learns formatting, tone and work structure across Word, Excel, PowerPoint, Workspaces, Pages, Outlook and Teams, and learns a user's email writing style for drafts. Memory citations under a response show which instructions, memories and past chats were used, and users can delete memories from there. Authorized agents can read the memory profile through a Work IQ MCP tool. Admins control it with the Enhanced personalization setting, which is on by default and can be turned off for the tenant or an Entra group.

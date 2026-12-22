@@ -1,6 +1,6 @@
 # SharePoint
 
-Last updated: 2026-12-20
+Last updated: 2026-12-22
 
 ## Current features
 
@@ -165,6 +165,13 @@ Authors create an HTML page with Copilot or upload their own HTML to the Site Pa
 
 Copilot in SharePoint builds a guided form over a list or library that writes the answers back to SharePoint on submit, and the form can be saved as a skill or a list button. It can also turn an approved document template into a fill-in form and set up collection forms that gather documents into a library. Included with a Microsoft 365 Copilot license.
 
+### Microsoft Entra B2B for external sharing
+- **Status:** Rolling out
+- **Last change:** 2026-12-22, Microsoft 365 Roadmap item 557682 updated on 2026-12-17, still rolling out; retirement of SharePoint one-time passcode started in October 2026 for commercial tenants
+- **More info:** [SharePoint and OneDrive integration with Microsoft Entra B2B](https://learn.microsoft.com/en-us/sharepoint/sharepoint-azureb2b-integration)
+
+SharePoint and OneDrive use Microsoft Entra B2B guest accounts to invite and authenticate external people, and commercial tenants cannot opt out. External users without a matching guest account lose access to earlier "Specific people" links until an admin creates the account or someone shares an item with them again. Anyone links are not affected, and the email one-time passcode in Microsoft Entra B2B stays available. Replaces SharePoint one-time passcode (SPO OTP) authentication.
+
 ### Modernized site settings pages
 - **Status:** Roadmap
 - **Last change:** 2026-12-08, added to the Microsoft 365 Roadmap, planned for March 2027
@@ -230,7 +237,7 @@ A setting that limits Agentic Users to sharing sites and content only with their
 
 ### SharePoint Admin Agent
 - **Status:** GA
-- **Last change:** 2026-12-09, Content Governance Hub for admins generally available (announced 2026-12-08), Governance Hub for site owners still in public preview; 2026-11-22, Content Governance Hub expected GA in December 2026
+- **Last change:** 2026-12-22, Governance Hub for site owners planned for general availability in January 2027 (Microsoft 365 Roadmap item 560541); 2026-12-09, Content Governance Hub for admins generally available (announced 2026-12-08), Governance Hub for site owners still in public preview; 2026-11-22, Content Governance Hub expected GA in December 2026
 - **More info:** [SharePoint Admin Agent overview](https://learn.microsoft.com/en-us/sharepoint/content-governance-agent)
 
 An AI agent for SharePoint admins that answers natural-language questions about the tenant, such as oversharing, storage, inactive sites and agent access, and suggests remediation steps. Admins open it in the Copilot app, in Teams or through Copilot in the SharePoint admin center. A Content Governance Hub on the Home tab of the SharePoint admin center brings SharePoint Advanced Management reports, agent recommendations and admin actions together; admins can dry-run an action and review its projected impact before approving it, and each action is traced to the admin who authorized it. The hub is generally available since December 2026. A Governance Hub for site owners, in public preview, shows owners their pending governance reviews. Needs SharePoint Advanced Management and the SharePoint Advanced Management Administrator role.
@@ -295,3 +302,4 @@ Admins can trim old file versions across the whole tenant to free storage, with 
 
 | Feature | Date | Successor | More info |
 |---|---|---|---|
+| SharePoint one-time passcode (SPO OTP) authentication | 2026-10 | Microsoft Entra B2B for external sharing | [SharePoint and OneDrive integration with Microsoft Entra B2B](https://learn.microsoft.com/en-us/sharepoint/sharepoint-azureb2b-integration) |

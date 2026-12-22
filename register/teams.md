@@ -1,6 +1,6 @@
 # Microsoft Teams
 
-Last updated: 2026-12-21
+Last updated: 2026-12-22
 
 ## Current features
 
@@ -272,10 +272,17 @@ Facilitator, the Copilot agent in Teams meetings, detects questions that nobody 
 
 ### Facilitator follow-up mode
 - **Status:** Roadmap
-- **Last change:** 2026-11-14, added to the Microsoft 365 Roadmap, planned for December 2026
+- **Last change:** 2026-12-22, preview and general availability moved from December 2026 to April 2027; 2026-11-14, added to the Microsoft 365 Roadmap, planned for December 2026
 - **More info:** [Microsoft 365 Roadmap item 566523](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=566523)
 
 Users can keep chatting with Facilitator in a meeting without @mentioning it in every message. Facilitator is the Copilot agent that takes notes and helps run Teams meetings.
+
+### Facilitator in GCC
+- **Status:** Rolling out
+- **Last change:** 2026-12-22, rolling out in GCC (announced 2026-12-21)
+- **More info:** [Facilitator in Microsoft Teams meetings](https://support.microsoft.com/en-us/teams/copilot/facilitator-in-microsoft-teams-meetings)
+
+Facilitator, the Copilot agent in Teams meetings, becomes available to US government customers in GCC. It writes real-time notes that participants can edit together, summarizes decisions and open questions, answers questions in the meeting chat and shows an agenda timer.
 
 ### Facilitator in Teams mobile with speaker attribution
 - **Status:** Rolling out
@@ -538,7 +545,7 @@ If someone edits a slide while it is being presented in PowerPoint Live, the pre
 
 ### Refreshed Copilot experience in Teams
 - **Status:** Rolling out
-- **Last change:** 2026-12-02, listed in the Microsoft 365 Copilot release notes of 1 December 2026
+- **Last change:** 2026-12-22, the unified Copilot experience in chats, channels, calls and meetings is available in GCC, GCC High and DoD (announced 2026-12-21); 2026-12-02, listed in the Microsoft 365 Copilot release notes of 1 December 2026
 - **More info:** [Microsoft 365 Copilot release notes](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes)
 
 Copilot in Teams moves to a chat-centered design that matches the refreshed Microsoft Copilot app, with simpler navigation, an improved chat experience and new ways to organize work. It applies to Teams on Windows, Mac, web, iOS and Android.

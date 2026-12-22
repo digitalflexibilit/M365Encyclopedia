@@ -1,6 +1,6 @@
 # Admin and governance
 
-Last updated: 2026-12-21
+Last updated: 2026-12-22
 
 ## Current features
 
@@ -66,6 +66,13 @@ Admins will see AI value and task completion rate metrics for agents in the agen
 - **More info:** [Microsoft 365 Copilot release notes](https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes)
 
 Shows active agent users and agents for Microsoft 365 Copilot and Copilot Chat, split by licensed and unlicensed users and publisher type, with per-user, per-agent and user-agent detail. Admins use it to track agent adoption.
+
+### Attack surface graph for AI agents in Microsoft Defender
+- **Status:** Preview
+- **Last change:** 2026-12-22, public preview announced on 2026-12-15
+- **More info:** [AI agents are your new insiders. You can now see what they can reach.](https://techcommunity.microsoft.com/blog/microsoft-security-blog/ai-agents-are-your-new-insiders-you-can-now-see-what-they-can-reach-/4581144)
+
+Shows security teams which identities, tools, knowledge sources and other agents an AI agent is connected to, so they can see the possible impact if the agent is compromised. It is on the agent page in the Microsoft Defender portal under Assets, AI agents. Available to Agent 365 customers.
 
 ### Authoritative content management for Copilot Search
 - **Status:** Rolling out
@@ -242,12 +249,26 @@ From the Microsoft 365 admin center, admins can move data from one Microsoft 365
 
 Admins create a connector to their own Model Context Protocol (MCP) server in the Microsoft 365 admin center (Copilot, Connectors) and deploy it across the organization. Microsoft 365 Copilot can then read and act on internal data with user-scoped sign-in. Needs the Global Administrator or AI Administrator role.
 
+### Custom Message Trace retention in Exchange Online
+- **Status:** Roadmap
+- **Last change:** 2026-12-22, general availability moved from December 30, 2026 to January 8, 2027
+- **More info:** [Announcing general availability of customized Message Trace retention in Exchange Online](https://techcommunity.microsoft.com/blog/exchange/announcing-general-availability-of-customized-message-trace-retention-in-exchang/4581133)
+
+Exchange admins will be able to shorten how long Message Trace records are kept for the whole tenant, from the default 90 days to 21 or 7 days, with Set-MessageTraceRetentionConfiguration in PowerShell. It is meant for organizations with a legal or compliance requirement. An accepted change cannot be undone and the setting is locked for 365 days. Mailbox content, Purview retention policies and holds are not affected.
+
 ### Default library labels for existing files
 - **Status:** Rolling out
 - **Last change:** 2026-12-12, Microsoft 365 Roadmap item 575283 moved to rolling out, December 2026; 2026-11-19, public preview announced at Ignite 2026
 - **More info:** [Secure the data that fuels AI with Microsoft Purview](https://techcommunity.microsoft.com/blog/microsoft-security-blog/secure-the-data-that-fuels-ai-with-microsoft-purview/4573266)
 
 Extends a SharePoint document library's default sensitivity label to files already in the library, without anyone opening or editing them. Compliance admins use it to protect data at rest.
+
+### DLP alert tagging and auto-resolution rules
+- **Status:** Roadmap
+- **Last change:** 2026-12-22, preview planned for January 2027, general availability for March 2027
+- **More info:** [Microsoft 365 Roadmap item 568371](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=568371)
+
+Compliance admins define rules that Microsoft Purview Data Loss Prevention applies to every new alert. A rule can resolve predictable alerts automatically, for example low-severity alerts for mail to trusted partners, or tag alerts so the right team can find them.
 
 ### DLP for Copilot Cowork
 - **Status:** GA
@@ -430,6 +451,13 @@ Admins of eligible tenants in India, Japan, Canada and the United Kingdom, and e
 - **More info:** [Microsoft Agent 365, now generally available](https://www.microsoft.com/en-us/security/blog/2026/05/01/microsoft-agent-365-now-generally-available-expands-capabilities-and-integrations/)
 
 A control plane for AI agents with governance, observability and security for the agents an organization runs. Used by admins and security teams.
+
+### Microsoft Graph PowerShell sign-in change
+- **Status:** Roadmap
+- **Last change:** 2026-12-22, announced on 2026-12-17, enforcement on February 23, 2027
+- **More info:** [Upcoming security change to Microsoft Graph PowerShell interactive sign-in](https://devblogs.microsoft.com/microsoft365dev/upcoming-security-change-to-microsoft-graph-powershell-interactive-sign-in/)
+
+From February 23, 2027, browser-based interactive sign-in with the default Microsoft Graph PowerShell application fails in version 2.36.0 and earlier. Admins who use it must update to version 2.37.0 or later. Windows brokered sign-in, device code, app-only authentication and customer-owned app registrations are not directly affected.
 
 ### Monitor alert routing to connector destinations
 - **Status:** Preview

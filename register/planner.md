@@ -1,6 +1,6 @@
 # Planner
 
-Last updated: 2026-12-16
+Last updated: 2026-12-22
 
 ## Current features
 
@@ -17,6 +17,13 @@ Capacity view shows a timeline of who is working on what in a plan. Plan owners 
 - **More info:** [Microsoft 365 Roadmap item 582255](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582255)
 
 Users can create, publish and reuse custom Planner templates in shared and private channels in Microsoft Teams, not only in standard channels. This helps teams start new plans in a consistent way.
+
+### Custom views for plans
+- **Status:** Roadmap
+- **Last change:** 2026-12-22, planned for January 2027, including GCC, GCC High and DoD
+- **More info:** [Microsoft 365 Roadmap item 576275](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=576275)
+
+Users can save a view of a plan with its filters, sorting, grouping and other settings, and return to it later without setting it up again. Teams can reuse saved views for triage, prioritization and work tracking.
 
 ### Keyword search across task details
 - **Status:** Roadmap

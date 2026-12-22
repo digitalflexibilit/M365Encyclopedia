@@ -1,6 +1,6 @@
 # OneDrive
 
-Last updated: 2026-12-15
+Last updated: 2026-12-22
 
 ## Current features
 
@@ -52,6 +52,13 @@ Admins can let selected OneDrive accounts grow beyond their licensed storage thr
 - **More info:** [Microsoft 365 Roadmap item 582960](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582960)
 
 Users of the OneDrive app on iOS can add blank pages, reorder pages and delete pages in a PDF without switching to another editing app.
+
+### PDF viewer comments on the web
+- **Status:** GA
+- **Last change:** 2026-12-22, anchored comments marked as launched on the Microsoft 365 Roadmap (updated 2026-12-16)
+- **More info:** [Microsoft 365 Roadmap item 569020](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=569020)
+
+In the PDF viewer of OneDrive and SharePoint on the web, users can attach a comment to a spot on a page or to selected text, reply and @mention colleagues. This lets teams review PDFs in a similar way to Office documents. It is on by default and needs no admin action.
 
 ### Presentation mode for PDFs on iPad
 - **Status:** Rolling out
