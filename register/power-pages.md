@@ -1,6 +1,6 @@
 # Power Pages
 
-Last updated: 2026-12-19
+Last updated: 2026-12-23
 
 ## Current features
 
@@ -17,6 +17,13 @@ Admins with the Power Platform Administrator or Dynamics 365 Administrator role 
 - **More info:** [Power Pages Client APIs overview](https://learn.microsoft.com/en-us/power-pages/configure/client-api/)
 
 A JavaScript API ($pages) for pro developers to work with forms, controls, modern lists, user authentication, languages and Dataverse records, files and images on a site. It can call server logic and cloud flows, and send messages or events to Copilot Studio agents with $pages.agent.SendActivity.
+
+### Git integration for Power Pages
+- **Status:** GA
+- **Last change:** 2026-12-23, general availability announced on 2026-12-18
+- **More info:** [Use Git integration with Power Pages](https://learn.microsoft.com/en-us/power-platform/alm/power-pages/power-pages-source-control)
+
+Makers and developers connect a Power Pages development environment to an Azure DevOps Git repository and commit and pull site changes from the Source control page of a solution. Teams can review changes in pull requests and work in separate environments on separate branches. It supports sites on the enhanced data model and single-page application (SPA) code sites, not the standard data model. It needs Managed Environments and the System Administrator role; GitHub is not supported yet. Test and production deployments still use managed solutions or pipelines.
 
 ### MCP server for Power Pages
 - **Status:** Preview

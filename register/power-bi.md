@@ -1,6 +1,6 @@
 # Power BI
 
-Last updated: 2026-12-22
+Last updated: 2026-12-23
 
 ## Current features
 
@@ -125,10 +125,10 @@ Personal bookmarks keep resized and reordered columns in tables and matrices, so
 
 ### Power BI Desktop for Apps
 - **Status:** Preview
-- **Last change:** 2026-11-19, announced as an upcoming preview in the November 2026 update
-- **More info:** [See What's New in the November 2026 Power BI Update](https://learn.microsoft.com/en-us/power-bi/fundamentals/whats-new)
+- **Last change:** 2026-12-23, public preview available since 2026-12-15, with publishing to Pro and Fabric capacity workspaces; 2026-11-19, announced as an upcoming preview in the November 2026 update
+- **More info:** [What is Power BI Desktop for Apps (preview)?](https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-for-apps/overview)
 
-A new Power BI Desktop experience to build interactive Fabric apps on a semantic model. It offers AI-assisted authoring, direct text editing, a Design pane and local preview. Aimed at report and app creators.
+A separate desktop application to build interactive Fabric apps on semantic models hosted in the Power BI service. Report creators describe the app in chat, refine it with prompts or manual edits, and publish it to a workspace. It is turned on under Preview features in Power BI Desktop and needs Windows 11, a GitHub account with a GitHub Copilot license and Build permission on each model. The tenant setting is on by default, and Fabric admins can restrict it.
 
 ### Power BI integration with OneDrive and SharePoint
 - **Status:** GA

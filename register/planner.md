@@ -1,6 +1,6 @@
 # Planner
 
-Last updated: 2026-12-22
+Last updated: 2026-12-23
 
 ## Current features
 
@@ -73,6 +73,13 @@ Teams keep a product backlog, plan time-boxed sprints and focus on the current s
 - **More info:** [Microsoft 365 Roadmap item 580879](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=580879)
 
 Users can nest tasks under other tasks in unified plans to break down complex work and make the plan structure clearer.
+
+### Undo and redo in unified plans
+- **Status:** Roadmap
+- **Last change:** 2026-12-23, added to the Microsoft 365 Roadmap, planned for January 2027, including GCC and GCC High
+- **More info:** [Microsoft 365 Roadmap item 583108](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=583108)
+
+Users can undo and redo changes in unified plans in Planner on the web and desktop, such as edited task details, moved tasks or deletions. It lets them correct mistakes without restoring the information by hand.
 
 ### Unified plans
 - **Status:** GA

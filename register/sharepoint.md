@@ -1,6 +1,6 @@
 # SharePoint
 
-Last updated: 2026-12-22
+Last updated: 2026-12-23
 
 ## Current features
 
@@ -31,6 +31,13 @@ Brings AI in SharePoint to GCC, GCC High and DoD tenants. Users describe what th
 - **More info:** [Microsoft 365 Roadmap item 574106](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=574106)
 
 Users of Copilot in SharePoint see saved and unsaved preview content beside the chat, and can fill in HTML forms that Copilot creates and send their answers back to the chat. It helps review and refine what Copilot builds before saving it.
+
+### AI-powered workflows
+- **Status:** Roadmap
+- **Last change:** 2026-12-23, added to the Microsoft 365 Roadmap, planned for January 2027
+- **More info:** [Microsoft 365 Roadmap item 583886](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=583886)
+
+Users describe a business process in plain language to create a SharePoint workflow, and can add AI steps next to the existing workflow actions. AI steps analyze SharePoint content, for example to review a newly uploaded document against business requirements and notify the right people. Workflows run on triggers or schedules. AI steps consume Copilot Credits.
 
 ### App Intelligence for SharePoint and OneDrive
 - **Status:** Roadmap

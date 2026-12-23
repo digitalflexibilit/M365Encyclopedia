@@ -1,6 +1,6 @@
 # Admin and governance
 
-Last updated: 2026-12-22
+Last updated: 2026-12-23
 
 ## Current features
 
@@ -123,6 +123,13 @@ Microsoft Purview auto-labeling can now label up to 500,000 SharePoint and OneDr
 
 A set of Microsoft-recommended security settings that a Global Administrator applies or simulates from Microsoft 365 admin center > Org settings > Security & privacy > Baseline security mode. The 2026 version adds controls such as making external users wait in the Teams lobby, blocking guests from eDiscovery roles and requiring MFA for guests. Azure and Windows settings are in private preview.
 
+### Block high-risk service principals policy in Microsoft Entra
+- **Status:** Rolling out
+- **Last change:** 2026-12-23, Microsoft-managed policy being created in eligible tenants in report-only mode; switches on from the week of January 21, 2027 if left unchanged
+- **More info:** [Microsoft-managed Conditional Access policies](https://learn.microsoft.com/en-us/entra/identity/conditional-access/managed-policies)
+
+A Microsoft-managed Conditional Access policy that blocks token requests from single-tenant service principals that Microsoft Entra ID Protection rates as high risk. It protects against compromised app credentials, but can interrupt apps and automated processes. Admins review the Report-only tab in the service principal sign-in logs, add exclusions, and can turn the policy on or off themselves before Microsoft enables it.
+
 ### Branded footer in the Microsoft Copilot app
 - **Status:** GA
 - **Last change:** 2026-12-16, listed in the December 15, 2026 Copilot release notes
@@ -138,18 +145,25 @@ Admins can show the organization logo from the Microsoft 365 admin center theme 
 The Microsoft Rights Management (RMS) connector moves from a shared secret to certificate-based authentication. Admins register their own Microsoft Entra app and certificate and configure it per workload (connector, Exchange, SharePoint, FCI) with a new PowerShell module. Setup no longer creates a service principal or secret for the customer, so admins should plan the app registration before installing or upgrading.
 
 ### Claude models enabled by default in the EU, EFTA and UK
-- **Status:** Roadmap
-- **Last change:** 2026-12-05, change takes effect on December 9, 2026; the "All users for Microsoft 365 apps only" option is removed
+- **Status:** GA
+- **Last change:** 2026-12-23, Microsoft Learn confirms the change took effect on December 9, 2026; 2026-12-05, change takes effect on December 9, 2026; the "All users for Microsoft 365 apps only" option is removed
 - **More info:** [Enable Claude models only for Copilot experiences in Microsoft 365 apps](https://learn.microsoft.com/en-us/copilot/implement/copilot-anthropic-apps)
 
-On December 9, 2026, Claude models from Anthropic will be turned on for all users in EU, EFTA and UK tenants that have not chosen an option for Anthropic under AI providers operating as Microsoft subprocessors, and in tenants that limited Claude to Copilot in Word, Excel and PowerPoint. Tenants that already made another choice keep it. Admins with the AI Administrator or Global Administrator role can change the setting in the Microsoft 365 admin center under Copilot > Settings.
+Since December 9, 2026, Claude models from Anthropic are on for all users in eligible tenants that had not chosen an option for Anthropic under AI providers operating as Microsoft subprocessors, and in tenants that had limited Claude to Copilot in Word, Excel and PowerPoint. Tenants that had made another choice, including No users, keep it. The remaining options are All users, No users, and Specific users and groups. Admins with the AI Administrator or Global Administrator role can change the setting in the Microsoft 365 admin center under Copilot > Settings.
 
 ### Claude models in the EU Data Boundary
-- **Status:** Roadmap
-- **Last change:** 2026-11-05, announced: processing moves into the EU Data Boundary by the end of 2026
-- **More info:** [Bringing Claude models in Microsoft Copilot into the EU Data Boundary](https://www.microsoft.com/en-us/copilot/blog/2026/11/05/bringing-claude-models-in-microsoft-copilot-into-the-eu-data-boundary/)
+- **Status:** GA
+- **Last change:** 2026-12-23, available to eligible customers since December 9, 2026, for Claude Opus 5.5 and Claude Sonnet 5.5 only; 2026-11-05, announced: processing moves into the EU Data Boundary by the end of 2026
+- **More info:** [Claude models from Anthropic in Microsoft Online Services](https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor)
 
-Anthropic Claude models in Copilot, including Copilot Cowork, will be processed inside the EU Data Boundary for organizations in the EU and EFTA by the end of 2026. Organizations that already use Claude need to do nothing, because processing moves automatically once available. The admin setting for Claude stays off by default in the EU and EFTA, and admins can turn it on for all users or for selected users and groups in the Microsoft 365 admin center.
+Eligible EU Data Boundary customers can use Claude Opus 5.5 and Claude Sonnet 5.5 with processing inside the EU Data Boundary. Other Claude models are not covered. In the Microsoft 365 admin center, admins choose between "Models hosted within the EU" and "Models hosted within and outside the EU"; tenants that enabled Claude before December 9, 2026 are set to the second option until an admin changes it. With flex routing on, processing can still leave the EU at peak demand, so admins who want all processing inside the boundary also turn off flex routing.
+
+### Clipchamp usage report
+- **Status:** Preview
+- **Last change:** 2026-12-23, preview rolling out from late December 2026, documented on Microsoft Learn on 2026-12-21
+- **More info:** [Microsoft Clipchamp usage report](https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/clipchamp-activity)
+
+A report under Reports > Usage in the Microsoft 365 admin center that shows how many people use the Clipchamp editor and player, with a daily trend and activity per user. Admins can view 7, 28, 90 or 180 days and export the data to a .csv file.
 
 ### Cloud Update scheduling improvements
 - **Status:** Roadmap
@@ -272,10 +286,10 @@ Compliance admins define rules that Microsoft Purview Data Loss Prevention appli
 
 ### DLP for Copilot Cowork
 - **Status:** GA
-- **Last change:** 2026-12-17, general availability of file checks in Cowork prompts and web search (item 580459) moved from February to March 2027; 2026-12-12, file checks in Cowork prompts and web search added to the Microsoft 365 Roadmap (item 580459), preview January 2027, general availability February 2027; 2026-12-04, sensitive information type condition for Cowork grounding added to the Microsoft 365 Roadmap (item 582559), preview January 2027; 2026-11-12, roadmap status Launched, general availability October 2026
+- **Last change:** 2026-12-23, GCC High added to the Microsoft 365 Roadmap (item 583635), planned for January 2027; 2026-12-17, general availability of file checks in Cowork prompts and web search (item 580459) moved from February to March 2027; 2026-12-12, file checks in Cowork prompts and web search added to the Microsoft 365 Roadmap (item 580459), preview January 2027, general availability February 2027; 2026-12-04, sensitive information type condition for Cowork grounding added to the Microsoft 365 Roadmap (item 582559), preview January 2027; 2026-11-12, roadmap status Launched, general availability October 2026
 - **More info:** [Learn about using Microsoft Purview Data Loss Prevention to protect interactions with Microsoft 365 Copilot, Copilot Chat, and Cowork](https://learn.microsoft.com/purview/dlp-microsoft365-copilot-location-learn-about)
 
-The Purview DLP policy location for Microsoft Copilot and Copilot Chat now also covers Copilot Cowork, so one policy applies to all three. Admins can stop Cowork from processing labeled files and emails, block prompts that contain sensitive information types and stop such prompts from going to web search. Blocking external email and custom policy tip links are not yet supported for Cowork. From a January 2027 preview, a "Content contains sensitive information types" condition with the "Restrict Copilot from processing content" action will also keep Cowork from grounding on files and emails already classified with those types, even when they are not labeled. From a January 2027 preview, DLP will also check files that users upload, reference or attach in Cowork prompts, including local uploads, OneDrive and SharePoint files and links, block matching files before they reach the model, and keep them out of external web search, with general availability planned for March 2027. It reuses existing Copilot DLP policies and logs matches in audit and Activity Explorer.
+The Purview DLP policy location for Microsoft Copilot and Copilot Chat now also covers Copilot Cowork, so one policy applies to all three. Admins can stop Cowork from processing labeled files and emails, block prompts that contain sensitive information types and stop such prompts from going to web search. Blocking external email and custom policy tip links are not yet supported for Cowork. From a January 2027 preview, a "Content contains sensitive information types" condition with the "Restrict Copilot from processing content" action will also keep Cowork from grounding on files and emails already classified with those types, even when they are not labeled. From a January 2027 preview, DLP will also check files that users upload, reference or attach in Cowork prompts, including local uploads, OneDrive and SharePoint files and links, block matching files before they reach the model, and keep them out of external web search, with general availability planned for March 2027. It reuses existing Copilot DLP policies and logs matches in audit and Activity Explorer. GCC High support is planned for January 2027.
 
 ### DLP for Copilot Studio agents
 - **Status:** Roadmap
@@ -298,6 +312,13 @@ Microsoft Purview will show the activity of local agents on Windows, such as Cla
 
 Admins create a Microsoft Purview DLP policy for the Agents location, scope it to specific agents built in Microsoft Foundry, and block sensitive information in user prompts, agent responses and supported tool calls and results. Policy matches show in DLP alerts and Activity Explorer, and alerts also flow to Microsoft Defender.
 
+### DLP for non-Microsoft connected apps in government clouds
+- **Status:** Roadmap
+- **Last change:** 2026-12-23, added to the Microsoft 365 Roadmap for GCC, GCC High and DoD, planned for March 2027
+- **More info:** [Microsoft 365 Roadmap item 575286](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=575286)
+
+Purview data loss prevention and auto-labeling extend to connected non-Microsoft apps such as Google Workspace, Box, Dropbox, Salesforce, ServiceNow, AWS and Cisco Webex for US government customers. The supported conditions differ per app.
+
 ### DLP for sensitive files in Copilot grounding
 - **Status:** Preview
 - **Last change:** 2026-11-17, public preview planned for January 2027
@@ -311,6 +332,13 @@ Purview DLP policies can stop Copilot from grounding responses on files that con
 - **More info:** [What's new in Microsoft Agent 365: Ignite 2026](https://techcommunity.microsoft.com/blog/agent-365-blog/whats-new-in-microsoft-agent-365-ignite-2026/4571753)
 
 Gives each agent one continuously updated risk level based on identity, access, data and activity signals. The same risk level is shown in the Microsoft 365 admin center, Defender, Entra and Purview, so admins and security teams work from one assessment.
+
+### Edge messages about clearing browsing data on exit
+- **Status:** Roadmap
+- **Last change:** 2026-12-23, added to the Microsoft 365 Roadmap, planned for January 2027
+- **More info:** [Microsoft 365 Roadmap item 583416](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=583416)
+
+When an organization requires browsing data to be cleared on exit, Edge tells users with a warning at closing, a notice in the password save bubble and a banner on the Passwords settings page. Admins turn the messages on or off with the ClearBrowsingDataOnExitEducationEnabled policy. What gets deleted does not change.
 
 ### Edge Protected Clipboard
 - **Status:** Roadmap

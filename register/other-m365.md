@@ -1,6 +1,6 @@
 # Other Microsoft 365 apps
 
-Last updated: 2026-12-16
+Last updated: 2026-12-23
 
 ## Current features
 
@@ -177,3 +177,4 @@ Viva Glint admins can edit the title, message and button label of the Teams noti
 | Feature | Date | Successor | More info |
 |---|---|---|---|
 | Agent Dashboard and agent metrics export (Viva Insights) | 2026-12-11 | None (cancelled before general availability) | [Microsoft 365 Roadmap item 506749](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=506749) |
+| LinkedIn sections on Microsoft 365 profile cards | 2026-12-17 | None (LinkedIn profiles stay available on LinkedIn.com) | [Disconnect your LinkedIn and personal accounts](https://support.microsoft.com/en-us/accounts-billing/manage/disconnect-your-linkedin-and-personal-accounts) |

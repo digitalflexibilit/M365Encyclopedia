@@ -1,6 +1,6 @@
 # Outlook
 
-Last updated: 2026-12-21
+Last updated: 2026-12-23
 
 ## Current features
 
@@ -31,6 +31,13 @@ An Outlook calendar widget for the iPhone and iPad lock screen shows the next me
 - **More info:** [Microsoft 365 Roadmap item 569431](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=569431)
 
 The organizer of a meeting or recurring series can transfer ownership to another person in the organization, who must accept before the transfer completes. Attendees keep the existing event, which helps when the person running a long-running meeting changes role. Available in Outlook for Windows, Outlook on the web and the Teams calendar, including GCC, GCC High and DoD.
+
+### Conversational email drafting with Copilot in government clouds
+- **Status:** Roadmap
+- **Last change:** 2026-12-23, updated on the Microsoft 365 Roadmap for GCC, GCC High and DoD; still in development although the listed date is January 2026
+- **More info:** [Microsoft 365 Roadmap item 573280](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=573280)
+
+Copilot in Outlook works side by side with users to draft, refine and format emails in a conversation, with the same agentic capabilities as in Word, Excel and PowerPoint. This item brings it to US government cloud customers.
 
 ### Copilot Chat in shared and delegate mailboxes
 - **Status:** Rolling out

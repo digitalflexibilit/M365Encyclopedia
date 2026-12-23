@@ -1,6 +1,6 @@
 # Microsoft Teams
 
-Last updated: 2026-12-22
+Last updated: 2026-12-23
 
 ## Current features
 
@@ -96,15 +96,22 @@ In Teams mobile, typing in the search bar shows an option to ask Copilot next to
 Admins can turn on a policy that plays an audio announcement in a meeting when recording or transcription starts, for the whole tenant or specific groups. It makes sure all participants, including those not watching the screen, know the meeting is being recorded or transcribed. Available in worldwide, GCC, GCC High and DoD clouds.
 
 ### Automatic recording and transcription choices follow policy
-- **Status:** Rolling out
-- **Last change:** 2026-11-14, rolling out in November 2026
+- **Status:** GA
+- **Last change:** 2026-12-23, Microsoft 365 Roadmap item marked as launched; 2026-11-14, rolling out in November 2026
 - **More info:** [Microsoft 365 Roadmap item 570468](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=570468)
 
 In Meeting options, organizers only see the automatic recording and transcription choices that their meeting policies allow. A new "Record only" choice starts recording automatically without transcription. If policy turns off both recording and transcription, the automatic setting is hidden.
 
+### Automatic recording indicator for call queue calls on mobile
+- **Status:** GA
+- **Last change:** 2026-12-23, Microsoft 365 Roadmap item marked as launched, December 2026
+- **More info:** [Microsoft 365 Roadmap item 578867](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=578867)
+
+When an organization automatically records call queue calls, Teams on iOS and Android shows that recording and transcription started automatically and cannot be stopped. Call queue agents get the same information on mobile as on desktop.
+
 ### Breakout rooms on Teams Rooms on Android
-- **Status:** Rolling out
-- **Last change:** 2026-12-02, roadmap status changed to rolling out, December 2026
+- **Status:** GA
+- **Last change:** 2026-12-23, Microsoft 365 Roadmap item marked as launched; 2026-12-02, roadmap status changed to rolling out, December 2026
 - **More info:** [Microsoft 365 Roadmap item 569447](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=569447)
 
 A Teams Rooms on Android device can be assigned to a breakout room and moved between the main meeting and breakout rooms like other participants. This helps organizers run breakout sessions that include people in a meeting room.
@@ -152,8 +159,8 @@ In the Recap tab of a recorded call queue call in the Queues app, users can open
 When a user has missed many messages in a chat, Copilot automatically summarizes the new messages so they can catch up without reading them all. Requires a Microsoft 365 Copilot license.
 
 ### Custom blocked file types for Weaponizable File Protection
-- **Status:** Rolling out
-- **Last change:** 2026-12-04, Microsoft 365 Roadmap item marked as rolling out, general availability December 2026
+- **Status:** GA
+- **Last change:** 2026-12-23, Microsoft 365 Roadmap item marked as launched; 2026-12-04, Microsoft 365 Roadmap item marked as rolling out, general availability December 2026
 - **More info:** [Microsoft 365 Roadmap item 571298](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=571298)
 
 Admins can choose which file types Weaponizable File Protection blocks in Teams, or keep the Microsoft-recommended default list. It lets organizations match file blocking to their own security requirements.
@@ -523,8 +530,8 @@ Admins use a meeting policy to decide whether profane words are masked in live t
 Attendees at Teams events with up to 100,000 people can send and see reactions and raise their hand. Organizers can let someone with a raised hand turn on their microphone and camera to ask a question.
 
 ### Real-time queue metrics in the Queues app on mobile
-- **Status:** Rolling out
-- **Last change:** 2026-12-08, roadmap status changed to rolling out, December 2026; 2026-11-11, added to roadmap, planned for December 2026
+- **Status:** GA
+- **Last change:** 2026-12-23, Microsoft 365 Roadmap item marked as launched; 2026-12-08, roadmap status changed to rolling out, December 2026; 2026-11-11, added to roadmap, planned for December 2026
 - **More info:** [Microsoft 365 Roadmap item 579859](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=579859)
 
 Call queue agents and supervisors see live call queue metrics in the Queues app on iOS and Android. They can check queue activity and decide on their availability without switching to the desktop app.
@@ -550,6 +557,13 @@ If someone edits a slide while it is being presented in PowerPoint Live, the pre
 
 Copilot in Teams moves to a chat-centered design that matches the refreshed Microsoft Copilot app, with simpler navigation, an improved chat experience and new ways to organize work. It applies to Teams on Windows, Mac, web, iOS and Android.
 
+### Rename the Teams chat files folder in OneDrive
+- **Status:** Roadmap
+- **Last change:** 2026-12-23, added to the Microsoft 365 Roadmap, planned for February 2027
+- **More info:** [Microsoft 365 Roadmap item 582563](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582563)
+
+Files that users share in Teams chats are stored in the Microsoft Teams chat files folder under My files in OneDrive. It becomes a special folder, so users can give it any name they want.
+
 ### Report suspicious guest invitations
 - **Status:** Rolling out
 - **Last change:** 2026-11-18, rolling out worldwide between early and mid-November 2026 (MC1530615)
@@ -572,8 +586,8 @@ Admins can require every participant to give explicit consent, for example to th
 Users can schedule a Teams channel meeting from classic Outlook for Windows instead of having to switch to Teams. Earlier, the Teams Meeting add-in in Outlook only supported meetings with named participants, and channel meetings had to be scheduled in Teams. It is aimed at end users who plan their meetings from the Outlook calendar.
 
 ### Shared call history, Copilot and call recap in the Queues app on mobile
-- **Status:** Rolling out
-- **Last change:** 2026-12-08, Microsoft 365 Roadmap items 578858, 578859 and 578871 rolling out, December 2026
+- **Status:** GA
+- **Last change:** 2026-12-23, Microsoft 365 Roadmap items 578858, 578859 and 578871 marked as launched; 2026-12-08, Microsoft 365 Roadmap items 578858, 578859 and 578871 rolling out, December 2026
 - **More info:** [Microsoft 365 Roadmap item 578858](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=578858)
 
 Call queue agents and supervisors can see the shared call history of their queues in the Queues app on iOS and Android, ask Copilot questions about a past call, and read the intelligent call recap with notes, key points and follow-up tasks. This lets them handle customer follow-up without the desktop app.

@@ -1,6 +1,6 @@
 # Microsoft 365 Copilot
 
-Last updated: 2026-12-22
+Last updated: 2026-12-23
 
 ## Current features
 
@@ -94,6 +94,13 @@ End users can select Anthropic Claude Fable 5.2 in the Cowork model selector. It
 - **More info:** [What's new in Copilot Cowork](https://learn.microsoft.com/en-us/copilot/cowork/whats-new)
 
 End users who pick Claude Opus 5.5 in the Copilot Cowork model selector can turn on a Fast option to get quicker responses. It is useful for tasks where speed matters more than the deepest reasoning.
+
+### Claude Opus 5.6 and Claude Sonnet 5.6 models
+- **Status:** Rolling out
+- **Last change:** 2026-12-23, rolling out from 2026-12-22 in Cowork, Copilot Studio, Copilot Chat, Word, Excel and PowerPoint
+- **More info:** [Available today: Anthropic's Claude Opus 5.6 and Claude Sonnet 5.6 in Microsoft Copilot](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-anthropics-claude-opus-5-6-and-claude-sonnet-5-6-in-microsoft-copilot/4584239)
+
+Two Anthropic models that eligible users can use in Copilot Cowork, Copilot Studio, Copilot Chat and Copilot in Word, Excel and PowerPoint. Sonnet 5.6 runs with Anthropic as a Microsoft subprocessor, without data retention by Anthropic. Opus 5.6 runs the same way only for eligible organizations; all others must have an admin opt in to data retention, which is off by default. Admins control access to Anthropic models in the Microsoft 365 admin center, and availability varies by region and organization.
 
 ### Code in Copilot
 - **Status:** Rolling out
