@@ -1,6 +1,6 @@
 # Admin and governance
 
-Last updated: 2026-12-23
+Last updated: 2026-12-24
 
 ## Current features
 
@@ -340,6 +340,13 @@ Gives each agent one continuously updated risk level based on identity, access, 
 
 When an organization requires browsing data to be cleared on exit, Edge tells users with a warning at closing, a notice in the password save bubble and a banner on the Passwords settings page. Admins turn the messages on or off with the ClearBrowsingDataOnExitEducationEnabled policy. What gets deleted does not change.
 
+### Edge modernized network error pages
+- **Status:** Roadmap
+- **Last change:** 2026-12-24, added to the Microsoft 365 Roadmap (item 583239), planned for February 2027
+- **More info:** [Microsoft 365 Roadmap item 583239](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=583239)
+
+The built-in network error pages in Microsoft Edge get an updated look and accessibility improvements. What the pages do, offline behavior and enterprise policies stay the same, so admins do not need to change settings.
+
 ### Edge Protected Clipboard
 - **Status:** Roadmap
 - **Last change:** 2026-12-17, Microsoft 365 Roadmap item updated, planned for March 2027
@@ -486,6 +493,13 @@ A control plane for AI agents with governance, observability and security for th
 - **More info:** [Upcoming security change to Microsoft Graph PowerShell interactive sign-in](https://devblogs.microsoft.com/microsoft365dev/upcoming-security-change-to-microsoft-graph-powershell-interactive-sign-in/)
 
 From February 23, 2027, browser-based interactive sign-in with the default Microsoft Graph PowerShell application fails in version 2.36.0 and earlier. Admins who use it must update to version 2.37.0 or later. Windows brokered sign-in, device code, app-only authentication and customer-owned app registrations are not directly affected.
+
+### Microsoft Perception
+- **Status:** GA
+- **Last change:** 2026-12-24, trial with up to USD 6,000 in usage credits open to Microsoft 365 E5 and E7 customers since 2026-12-21, until 2027-01-31
+- **More info:** [Get started with Microsoft Perception](https://learn.microsoft.com/en-us/security/agentic-security/agentic-security-get-started)
+
+An agentic security system in the Microsoft Defender portal. Security teams use chat, agents and playbooks to triage alerts, investigate incidents and work with threat intelligence. It needs at least one Defender P2 workload, the Security Administrator role for setup and pay-as-you-go billing. It is not available in government clouds or with Frontline licenses.
 
 ### Monitor alert routing to connector destinations
 - **Status:** Preview

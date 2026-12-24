@@ -1,6 +1,6 @@
 # Power Apps
 
-Last updated: 2026-12-20
+Last updated: 2026-12-24
 
 ## Current features
 
@@ -10,20 +10,6 @@ Last updated: 2026-12-20
 - **More info:** [Data Grid modern control in canvas apps](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/controls/modern-controls/modern-control-data-grid#ai-row-summaries)
 
 Makers set the ShowAIRowSummary property on a canvas app Data Grid so users can open a short AI summary of a Dataverse row without leaving the grid. The grid reuses the row summary configured on the Dataverse table. An admin must allow "Summary in canvas data grid" for the environment in the Copilot settings of the Power Platform admin center. It is off by default.
-
-### AI-generated descriptions for canvas apps
-- **Status:** Retiring
-- **Last change:** 2026-11-14, removal after 2026-11-30 announced
-- **More info:** [Important changes (deprecations) coming in Power Platform](https://learn.microsoft.com/en-us/power-platform/important-changes-coming)
-
-After 30 November 2026 the "Create descriptions using AI" option is no longer available for canvas apps in the Publish dialog or the app designer Settings panel. Existing descriptions stay, and makers can still write or edit them by hand.
-
-### AI-generated descriptions for model-driven apps
-- **Status:** Retiring
-- **Last change:** 2026-11-02, option removed after 2026-11-30
-- **More info:** [Important changes (deprecations) coming in Power Platform](https://learn.microsoft.com/en-us/power-platform/important-changes-coming)
-
-After 30 November 2026 the "Create descriptions using AI" option is no longer available in the Publish dialog or the app designer Settings panel. Existing descriptions stay, and makers can still write them by hand. Makers who want AI help can use the model app-builder skill.
 
 ### Attachments modern control in canvas apps
 - **Status:** GA
@@ -38,6 +24,13 @@ Makers add a modern Attachments control to a canvas app so users can add, downlo
 - **More info:** [Build canvas apps with the authoring agent in Power Apps canvas studio (preview)](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/canvas-authoring-agent)
 
 An agent pane in Power Apps Studio builds or edits a canvas app from a plain-language description. The agent shows a plan for approval, then creates screens, controls and Power Fx formulas in the open app. Makers sign in with a GitHub account, and GitHub bills that account for usage. A tenant admin must turn on "Agentic Coauthoring in Power Apps using GitHub". The preview is limited to the United States and English.
+
+### Breadcrumb modern control in canvas apps
+- **Status:** Rolling out
+- **Last change:** 2026-12-24, generally available from Power Apps version 3.26122, worldwide rollout listed for January 11 (the control page still says preview)
+- **More info:** [Breadcrumb modern control in canvas apps](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/controls/modern-controls/modern-control-breadcrumb)
+
+Shows a navigation trail in a canvas app so users see where they are and can go back to a higher level. Makers supply the trail as a table in the Items property and add the navigation with Power Fx in OnSelect. The control does not build the trail by itself.
 
 ### Build model-driven apps with Copilot Cowork
 - **Status:** Preview
@@ -61,25 +54,18 @@ Makers can show a view as a calendar or as a stack of cards instead of the defau
 Lets makers and coding agents such as GitHub Copilot or Claude Code coauthor the same canvas app. Agents use an MCP server to create screens, add controls, write Power Fx formulas and validate changes. Power Apps Studio must be open with coauthoring enabled.
 
 ### Card gallery, Persona, Avatar group and Metrics card controls
-- **Status:** Roadmap
-- **Last change:** 2026-11-25, general availability added to the Microsoft 365 Roadmap, planned for January 2027
+- **Status:** Rolling out
+- **Last change:** 2026-12-24, Metrics card generally available from Power Apps version 3.26122, worldwide rollout listed for January 11; 2026-11-25, general availability added to the Microsoft 365 Roadmap, planned for January 2027
 - **More info:** [Microsoft 365 Roadmap item 580456](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=580456)
 
 New modern controls for canvas apps: a card gallery for responsive record cards, Persona and Avatar group for people and presence, and a Metrics card for key figures. Makers supply data, presence and calculations through properties and Power Fx.
 
-### Copresence in Power Apps plans
-- **Status:** Retiring
-- **Last change:** 2026-11-11, removed after 2026-11-30
-- **More info:** [Important changes (deprecations) coming in Power Platform](https://learn.microsoft.com/en-us/power-platform/important-changes-coming)
-
-After 30 November 2026 plans in Power Apps no longer show which other authors are working on the plan, and multi-author editing is not supported. Makers coordinate so that only one author edits a plan at a time.
-
 ### Cross-environment comment import and export
 - **Status:** Retiring
-- **Last change:** 2026-11-02, dedicated action removed after 2026-12-31
+- **Last change:** 2026-12-24, removal date moved from 2026-12-31 to 2027-01-11; 2026-11-02, dedicated action removed after 2026-12-31
 - **More info:** [Important changes (deprecations) coming in Power Platform](https://learn.microsoft.com/en-us/power-platform/important-changes-coming)
 
-After 31 December 2026 makers can no longer use the dedicated action to import and export comments between environments in the Power Platform component designers, including the model-driven app designer. Comments inside an environment keep working and existing comments are not removed. Microsoft suggests keeping collaboration notes in source-controlled documentation or ALM pipelines.
+After 11 January 2027 makers can no longer use the dedicated action to import and export comments between environments in the Power Platform component designers, including the model-driven app designer. Comments inside an environment keep working and existing comments are not removed. Microsoft suggests keeping collaboration notes in source-controlled documentation or ALM pipelines.
 
 ### Data Grid pagination in canvas apps
 - **Status:** Rolling out
@@ -137,20 +123,6 @@ App users open Copilot in a canvas app and ask questions in plain language about
 
 The Personal settings page in model-driven apps gets clearer organization, updated navigation and a more consistent design. It is on by default, and users can switch back to the classic page with a button.
 
-### Record-level copresence in model-driven apps
-- **Status:** Retiring
-- **Last change:** 2026-11-11, removed after 2026-11-30
-- **More info:** [Important changes (deprecations) coming in Power Platform](https://learn.microsoft.com/en-us/power-platform/important-changes-coming)
-
-After 30 November 2026 users of model-driven apps no longer see who else is working on the same record or open a presence card from that view. Record sharing and user pictures and status in grids and lookups are not affected, and no data migration is needed.
-
-### Rename controls with Copilot
-- **Status:** Retiring
-- **Last change:** 2026-11-11, removed after 2026-12-11
-- **More info:** [Important changes (deprecations) coming in Power Platform](https://learn.microsoft.com/en-us/power-platform/important-changes-coming)
-
-After 11 December 2026 Copilot no longer suggests names for canvas app controls or applies suggested names to several controls at once. Makers rename controls by hand in Tree view, and Power Apps updates references automatically.
-
 ### Responsive SharePoint list form template
 - **Status:** Rolling out
 - **Last change:** 2026-11-10, announced in the October/November feature update
@@ -178,3 +150,8 @@ Apps that makers generate from a SharePoint list get a responsive records screen
 |---|---|---|---|
 | Copilot control in canvas apps | 2026-02-02 | Microsoft Copilot in canvas apps | [Add a Copilot control to a canvas app](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/add-ai-copilot) |
 | Power Apps Ideas and formula generation in canvas apps | 2026-12-11 | Writing Power Fx in the formula bar; Explain this formula stays | [Important changes (deprecations) coming in Power Platform](https://learn.microsoft.com/en-us/power-platform/important-changes-coming) |
+| AI-generated descriptions for canvas apps | 2026-11-30 | Writing descriptions by hand | [Important changes (deprecations) coming in Power Platform](https://learn.microsoft.com/en-us/power-platform/important-changes-coming) |
+| AI-generated descriptions for model-driven apps | 2026-11-30 | Writing descriptions by hand, or the model app-builder skill | [Important changes (deprecations) coming in Power Platform](https://learn.microsoft.com/en-us/power-platform/important-changes-coming) |
+| Copresence in Power Apps plans | 2026-11-30 | None | [Important changes (deprecations) coming in Power Platform](https://learn.microsoft.com/en-us/power-platform/important-changes-coming) |
+| Record-level copresence in model-driven apps | 2026-11-30 | None; record sharing stays | [Important changes (deprecations) coming in Power Platform](https://learn.microsoft.com/en-us/power-platform/important-changes-coming) |
+| Rename controls with Copilot | 2026-12-11 | Renaming controls by hand in Tree view | [Important changes (deprecations) coming in Power Platform](https://learn.microsoft.com/en-us/power-platform/important-changes-coming) |

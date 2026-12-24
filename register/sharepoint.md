@@ -1,6 +1,6 @@
 # SharePoint
 
-Last updated: 2026-12-23
+Last updated: 2026-12-24
 
 ## Current features
 
@@ -257,11 +257,11 @@ An AI agent for SharePoint admins that answers natural-language questions about 
 Custom agents get deeper understanding of SharePoint documents through Work IQ, including Markdown content, images and thumbnails, summaries and semantic lookup within files. Makers use it to give agents better context to complete tasks.
 
 ### SharePoint extra storage pay-as-you-go
-- **Status:** Preview
-- **Last change:** 2026-11-17, public preview, GA planned for January 2027
-- **More info:** [Microsoft 365 Copilot and AI Agent readiness and resiliency with SharePoint Content Governance](https://techcommunity.microsoft.com/blog/spblog/microsoft-365-copilot-and-ai-agent-readiness-and-resiliency-with-sharepoint-cont/4573034)
+- **Status:** Rolling out
+- **Last change:** 2026-12-24, Microsoft 365 Roadmap item 506743 changed to rolling out, general availability January 2027; 2026-11-17, public preview, GA planned for January 2027
+- **More info:** [Add more SharePoint and OneDrive storage to your Microsoft 365 subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/add-storage-space?view=o365-worldwide)
 
-A pay-as-you-go meter for SharePoint storage beyond the tenant quota, billed at USD 0.20 per GB per month at GA. Admins pay for what they use instead of buying fixed storage add-ons.
+A pay-as-you-go meter for SharePoint storage beyond the tenant quota, billed at USD 0.20 per GB per month. Admins pay for what they use instead of buying fixed storage add-ons, and set it up with a billing policy in the Microsoft 365 admin center. While it is on, the usual quota warnings stop, so a budget alert is useful. Not available for Education or GCC during the preview.
 
 ### SharePoint list agent
 - **Status:** Rolling out

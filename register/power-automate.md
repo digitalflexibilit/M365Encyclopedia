@@ -1,6 +1,6 @@
 # Power Automate
 
-Last updated: 2026-12-16
+Last updated: 2026-12-24
 
 ## Current features
 
@@ -17,6 +17,13 @@ An assistant in the desktop flow designer points out errors, design problems and
 - **More info:** [Microsoft 365 Roadmap item 581788](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=581788)
 
 Power Automate for desktop creates test cases for desktop flows automatically and updates them when the flow changes. Makers review the proposed tests before they are applied. Initially for environments in the United States region.
+
+### Auto-recovery of desktop flows
+- **Status:** Roadmap
+- **Last change:** 2026-12-24, added to the Microsoft 365 Roadmap (item 580473), general availability planned for March 2027
+- **More info:** [Microsoft 365 Roadmap item 580473](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=580473)
+
+Power Automate will automatically recover desktop flows after an unexpected failure, so makers lose fewer unsaved changes. Makers can continue their work without redoing the changes they made before the failure.
 
 ### Bring your own connection in cloud-triggered desktop flow runs
 - **Status:** Roadmap

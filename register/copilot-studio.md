@@ -1,6 +1,6 @@
 # Copilot Studio
 
-Last updated: 2026-12-20
+Last updated: 2026-12-24
 
 ## Current features
 
@@ -144,6 +144,13 @@ Agents powered by the Microsoft Copilot harness remember a person's role, prefer
 
 The Microsoft Copilot harness is the runtime for reasoning-heavy agents and workflows in Copilot Studio. It breaks a goal into steps, calls connectors, knowledge, MCP tools and connected agents, recovers when a step fails, and creates and edits Word, Excel, PowerPoint and PDF files in a sandbox. Makers choose it when they create an agent, and usage is billed in Copilot Credits.
 
+### Mistral Large 4 in Copilot Studio
+- **Status:** GA
+- **Last change:** 2026-12-24, listed as generally available since 2026-12-07 for agents on the Microsoft Copilot harness
+- **More info:** [Model availability in Copilot Studio (Microsoft Copilot)](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability)
+
+Makers can select Mistral Large 4 as the model for agents on the Microsoft Copilot harness. The Mistral provider setting is off by default: an admin accepts Mistral's terms in the Microsoft 365 admin center, and a Power Platform admin also allows the provider's models per environment or environment group. Mistral works as an independent processor under its own terms. Usage is billed in Copilot Credits. Replaces Mistral Medium 3.5 in Copilot Studio.
+
 ### Model retirement lifecycle
 - **Status:** GA
 - **Last change:** 2026-12-20, upcoming retirements listed: GPT Chat Latest (Oct 2026) on 23 December 2026 and Claude Sonnet 4.6 on 15 January 2027 (standard harness); Claude Sonnet 4.6 on 1 February 2027 and Claude Opus 4.8, Claude Opus 5, Claude Sonnet 5 and GPT-6 Sol on 15 February 2027 (Microsoft Copilot harness)
@@ -260,3 +267,4 @@ Makers can share a Copilot Studio workflow with other users as co-owners, from t
 
 | Feature | Date | Successor | More info |
 |---|---|---|---|
+| Mistral Medium 3.5 in Copilot Studio | 2026-11-30 | Mistral Large 4 in Copilot Studio | [Model availability in Copilot Studio (Microsoft Copilot)](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability) |

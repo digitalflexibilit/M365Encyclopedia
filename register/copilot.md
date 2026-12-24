@@ -1,6 +1,6 @@
 # Microsoft 365 Copilot
 
-Last updated: 2026-12-23
+Last updated: 2026-12-24
 
 ## Current features
 
@@ -370,10 +370,10 @@ Two new OpenAI models for Copilot. GPT-6.2 Sol is rolling out to eligible users 
 
 ### GPT-6.3 Astra model
 - **Status:** Rolling out
-- **Last change:** 2026-12-17, available in Cowork, Word, Excel and PowerPoint; rolling out to Copilot Chat through Frontier
+- **Last change:** 2026-12-24, listed as generally available in Copilot Studio since 2026-12-16; 2026-12-17, available in Cowork, Word, Excel and PowerPoint; rolling out to Copilot Chat through Frontier
 - **More info:** [Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-3-astra-in-microsoft-copilot/4583376)
 
-OpenAI's GPT-6.3 Astra model is a model choice for eligible users in Copilot Cowork and Copilot in Word, Excel and PowerPoint, and comes to Copilot Chat through the Frontier program. Work IQ grounds it in the user's files, meetings, chats and business data. It uses usage-based billing, and admins control access and spending in the Microsoft 365 admin center.
+OpenAI's GPT-6.3 Astra model is a model choice for eligible users in Copilot Cowork and Copilot in Word, Excel and PowerPoint, is generally available for agents in Copilot Studio, and comes to Copilot Chat through the Frontier program. Work IQ grounds it in the user's files, meetings, chats and business data. It uses usage-based billing, and admins control access and spending in the Microsoft 365 admin center.
 
 ### Grok models in Copilot
 - **Status:** Rolling out
