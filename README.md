@@ -27,4 +27,4 @@ Maintained daily by a Claude Code routine. The rules are in [CLAUDE.md](CLAUDE.m
 | [Power Pages](register/power-pages.md) | 10 | 2026-12-23 |
 | [Dataverse](register/dataverse.md) | 12 | 2026-12-16 |
 | [AI Builder](register/ai-builder.md) | 2 | 2026-12-03 |
-| [Admin & governance](register/admin-governance.md) | 100 | 2026-12-24 |
+| [Admin & governance](register/admin-governance.md) | 103 | 2026-12-25 |

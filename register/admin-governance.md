@@ -1,6 +1,6 @@
 # Admin and governance
 
-Last updated: 2026-12-24
+Last updated: 2026-12-25
 
 ## Current features
 
@@ -116,6 +116,13 @@ Microsoft Purview server-side auto-labeling will also evaluate and label legacy 
 
 Microsoft Purview auto-labeling can now label up to 500,000 SharePoint and OneDrive files per tenant per day, up from 100,000, and simulation preview covers up to 20 million items. Admins can target sites by attribute with no cap on matching sites.
 
+### Automatic attack disruption outcomes in advanced hunting
+- **Status:** Preview
+- **Last change:** 2026-12-24, DisruptionAndResponseEvents table records the outcome of each action request
+- **More info:** [DisruptionAndResponseEvents](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-disruptionandresponseevents-table)
+
+Security teams can query in Microsoft Defender advanced hunting whether each automatic attack disruption action, such as containing a device or disabling a user, succeeded, failed or was skipped. The records link to the alert that triggered the action. A succeeded request means the action was started, not that the policy was applied on every device.
+
 ### Baseline Security Mode 2026
 - **Status:** GA
 - **Last change:** 2026-11-17, generally available with phased rollout, adds Intune, Purview and Dynamics 365
@@ -136,6 +143,13 @@ A Microsoft-managed Conditional Access policy that blocks token requests from si
 - **More info:** [Microsoft 365 Copilot release notes](https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes)
 
 Admins can show the organization logo from the Microsoft 365 admin center theme settings in the footer of the Copilot app Chat screen, with the label "Approved by". Users can then see that they are using the AI tool their organization approved.
+
+### Browser-native XSLT in Microsoft Edge
+- **Status:** Retiring
+- **Last change:** 2026-12-10, off by default in the Stable channel from Edge 159
+- **More info:** [Microsoft Edge release notes for Stable Channel](https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnote-stable-channel)
+
+XSLT lets web pages transform XML in the browser, and older business apps still depend on it. According to Message Center post MC1592704, legacy Power Apps features such as legacy Advanced Find and the report viewer can appear blank or incomplete without it. Admins can temporarily turn it back on with the XSLTEnabled policy, which is planned to stop working in Edge 176, and should move users to the modern experiences.
 
 ### Certificate-based authentication for the RMS connector
 - **Status:** Roadmap
@@ -255,6 +269,13 @@ Admins decide who can let Copilot Cowork act in Microsoft Edge on their device a
 - **More info:** [Microsoft 365 Roadmap item 576273](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=576273)
 
 From the Microsoft 365 admin center, admins can move data from one Microsoft 365 tenant to another. User data migration covers mailboxes, OneDrive, Teams chats and meetings. Shared data migration covers Microsoft 365 Groups, SharePoint sites, group mailboxes, and teams and channels.
+
+### CSP offers for Copilot and Microsoft 365
+- **Status:** GA
+- **Last change:** 2026-12-17, nonprofit Copilot promotions extended through 2027-06-30; 2026-12-16, new and extended offers for Copilot Business, Microsoft 365 E3 and E7
+- **More info:** [December 2026 announcements - Partner Center announcements](https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#grow-ai-activation-and-microsoft-365-core-with-new-and-extended-cloud-solution-provider-csp-offers)
+
+Time-limited promotions that customers get through Cloud Solution Provider partners. Copilot Business is up to 15% off through 30 June 2027, and eligible nonprofits can combine Copilot promotions of 15%, 20% or 30% with their 15% nonprofit offer until the same date. A one-year 15% offer on at least 100 new Microsoft 365 E3 licenses, for customers with 25 or fewer E3, E5 or E7 licenses, runs from 1 January to 30 June 2027 and replaces the 20% offer. New subscriptions with at least 300 new E7 licenses can get USD 7,500 in Copilot Credits for six months, through 31 March 2027.
 
 ### Custom MCP connectors
 - **Status:** Rolling out
