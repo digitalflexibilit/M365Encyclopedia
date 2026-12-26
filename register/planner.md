@@ -1,6 +1,6 @@
 # Planner
 
-Last updated: 2026-12-23
+Last updated: 2026-12-26
 
 ## Current features
 
@@ -10,6 +10,13 @@ Last updated: 2026-12-23
 - **More info:** [Microsoft 365 Roadmap item 569733](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=569733)
 
 Capacity view shows a timeline of who is working on what in a plan. Plan owners and team members use it to see how work is spread across the team and spot people who are overloaded or have room for more work.
+
+### Completion (%) column and Blocked status
+- **Status:** Roadmap
+- **Last change:** 2026-12-26, editable Completion (%) column (Roadmap ID 569610) and new Blocked status announced for mid-January 2027 in Message Center post MC1603756 of December 23; the roadmap item still shows October 2026
+- **More info:** [Microsoft 365 Roadmap item 569610](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=569610)
+
+Users can view and edit how far a task is as a percentage, and mark a task as Blocked next to Not started, In progress and Completed. The two are independent, so a task can be Blocked at 60%, but Completed always means 100%. It applies to unified plans only, not to To Do or premium plans. Older clients do not know the Blocked status and derive the status from the percentage, so users may see different statuses.
 
 ### Custom templates in shared and private channels
 - **Status:** Roadmap

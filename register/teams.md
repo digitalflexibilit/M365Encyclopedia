@@ -1,6 +1,6 @@
 # Microsoft Teams
 
-Last updated: 2026-12-23
+Last updated: 2026-12-26
 
 ## Current features
 
@@ -419,7 +419,7 @@ A shared countdown timer for meetings in Microsoft Teams Rooms on Windows. Peopl
 
 ### Microsoft 365 Copilot in Teams workflows
 - **Status:** Roadmap
-- **Last change:** 2026-12-05, added to the Microsoft 365 Roadmap, planned for January 2027
+- **Last change:** 2026-12-26, rollout planned from late January to late February 2027 according to Message Center post MC1602122 of December 21 (Roadmap item 582104 shows January 2027); 2026-12-05, added to the Microsoft 365 Roadmap, planned for January 2027
 - **More info:** [Microsoft 365 Roadmap item 582104](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582104)
 
 Users can add Microsoft 365 Copilot steps to workflows in Teams, from templates or custom workflows, to summarize information, generate content and transform data. Human review steps can be added to keep people in control.

@@ -1,6 +1,6 @@
 # Microsoft 365 Copilot
 
-Last updated: 2026-12-24
+Last updated: 2026-12-26
 
 ## Current features
 
@@ -24,6 +24,13 @@ Federated Copilot connectors for products where each customer has its own MCP en
 - **More info:** [Microsoft 365 Roadmap item 577743](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=577743)
 
 App Blocks turns a Copilot Chat request and its data into an interactive element inside the conversation, such as a calculator, dashboard, form, planner, comparison tool or simulation. Users can change inputs and see the result in place instead of reading a static answer. It can also retrieve current information first and then show it in the interactive element.
+
+### Audio Overview updates in Copilot Workspaces
+- **Status:** Rolling out
+- **Last change:** 2026-12-26, topic-based episodes, sensitivity labels and more source types (Roadmap ID 570966, rolling out); Message Center post MC1492959, updated December 22, moves completion from late November 2026 to mid-January 2027
+- **More info:** [Microsoft 365 Roadmap item 570966](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=570966)
+
+Audio Overview turns the content of a Copilot Workspace (formerly Copilot Notebook) into a spoken discussion. Longer overviews can be split into topic-based episodes, and new formats such as Critique and Debate are added. Overviews can also use OneNote and Loop pages, .txt files, emails, Teams meetings and Teams chats as sources. An overview saved to OneDrive takes over the most restrictive sensitivity label of its sources, if the tenant has turned on sensitivity labels for video files.
 
 ### Auto model routing
 - **Status:** Preview
@@ -405,7 +412,7 @@ End users ask Cowork for an image in chat, and Cowork generates it and saves it 
 
 ### Learning agent in Microsoft 365 Copilot
 - **Status:** Rolling out
-- **Last change:** 2026-12-16, personalized homepage and learning experience based on memory from Teams, chats, email and meeting transcripts added to the Microsoft 365 Roadmap (item 579904), planned for December 2026; 2026-12-01, admin-led Copilot onboarding announced: Frontier in December 2026, worldwide in January 2027; 2026-11-25, personalized AI upskilling notifications in Teams added to the Microsoft 365 Roadmap (item 579905): preview November 2026, general availability December 2026; 2026-11-21, AI upskilling tab, AI Skills Navigator playlists, starter prompts, prompt coaching and admin AI policy (Frontier) announced 2026-11-17
+- **Last change:** 2026-12-26, general availability of the personalized homepage and of the upskilling notifications in Teams moved from mid-December 2026 to mid-January 2027 according to Message Center posts MC1556094 and MC1556093, updated December 23 (Roadmap items 579904 and 579905 still show December 2026); 2026-12-16, personalized homepage and learning experience based on memory from Teams, chats, email and meeting transcripts added to the Microsoft 365 Roadmap (item 579904), planned for December 2026; 2026-12-01, admin-led Copilot onboarding announced: Frontier in December 2026, worldwide in January 2027; 2026-11-25, personalized AI upskilling notifications in Teams added to the Microsoft 365 Roadmap (item 579905): preview November 2026, general availability December 2026; 2026-11-21, AI upskilling tab, AI Skills Navigator playlists, starter prompts, prompt coaching and admin AI policy (Frontier) announced 2026-11-17
 - **More info:** [Overview of Learning agent](https://learn.microsoft.com/en-us/viva/learning/learning-agent-overview)
 
 An agent in Microsoft Copilot that gives employees personalized microlearning and structured learning paths, including Copilot upskilling tips, plans and assessments. An AI upskilling tab, AI Skills Navigator playlists and prompt coaching help users practice Copilot in their own work, personalized with Work IQ memory. The agent will also send Teams notifications with learning suggestions based on the user's role, Copilot adoption stage and usage. End users add it from the agent store, and admins deploy it in the Microsoft 365 admin center, assign training and, in Frontier, add their AI usage policy. A Microsoft Copilot license is needed, and Viva Learning Premium unlocks advanced features. Admins can also run guided Copilot onboarding with short, role-based activities on prompting, work scenarios and AI safety, tailored to each user's experience and license. The agent also shows each user a personalized homepage based on Copilot memory from Teams, chats, email and meeting transcripts.

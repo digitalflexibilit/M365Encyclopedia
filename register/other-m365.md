@@ -1,6 +1,6 @@
 # Other Microsoft 365 apps
 
-Last updated: 2026-12-23
+Last updated: 2026-12-26
 
 ## Current features
 
@@ -25,6 +25,13 @@ Global, AI and Viva Insights admins will manage who can use Viva Insights Copilo
 
 Eligible organizations can use agent insights in Viva Insights without an Agent 365 license. They still need at least 50 Microsoft 365 Copilot licenses. Analysts and leaders use it to see how agents are used.
 
+### Clipchamp AI video creation
+- **Status:** GA
+- **Last change:** 2026-12-26, AI video creation moved from Copilot Create and the video editor to Clipchamp Home, and is turned off by default with an admin policy
+- **More info:** [How to create video with Copilot](https://support.microsoft.com/en-us/clipchamp/how-to-create-video-with-copilot)
+
+Users describe a video in a prompt in Clipchamp Home, and Copilot writes a script, adds an AI voice-over and picks stock footage. The result can be edited further in Clipchamp. It is for work accounts with a Microsoft 365 plan and access to Copilot Chat. It is off by default: admins allow it by disabling the policy "Turn off Clipchamp AI video project creation" in the Microsoft 365 Apps admin center.
+
 ### Clipchamp inline recorder with voiceovers
 - **Status:** Roadmap
 - **Last change:** 2026-12-12, added to the Microsoft 365 Roadmap (item 581722), planned for January 2027
@@ -33,11 +40,11 @@ Eligible organizations can use agent insights in Viva Insights without an Agent 
 A new recorder built into the Clipchamp editor captures screen, camera or audio without leaving the editing workflow. Users can also record a voiceover while the timeline plays, which makes it easier to narrate what happens on screen.
 
 ### Clipchamp videos from PowerPoint with Copilot
-- **Status:** Roadmap
-- **Last change:** 2026-12-02, added to the Microsoft 365 Roadmap, planned for December 2026
+- **Status:** Rolling out
+- **Last change:** 2026-12-26, rollout starts in late December 2026 and completes by mid-January 2027 according to Message Center post MC1605705 (Roadmap item 582054 still shows In development); 2026-12-02, added to the Microsoft 365 Roadmap, planned for December 2026
 - **More info:** [Microsoft 365 Roadmap item 582054](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582054)
 
-Users can turn a PowerPoint presentation into a shareable video with Copilot and Clipchamp, directly from PowerPoint on Windows and Mac. It helps reuse existing decks as video content.
+Users can turn a PowerPoint presentation into a shareable video with Copilot and Clipchamp, directly from PowerPoint on Windows and Mac. Copilot uses the slides, text and speaker notes to write a script and add an AI voice-over. Users can preview and adjust the video before they export it as an MP4 file. A Microsoft 365 Copilot license and access to Clipchamp are needed.
 
 ### Communities in Teams
 - **Status:** GA
