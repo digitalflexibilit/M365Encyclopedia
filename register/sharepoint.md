@@ -1,6 +1,6 @@
 # SharePoint
 
-Last updated: 2026-12-24
+Last updated: 2026-12-27
 
 ## Current features
 
@@ -80,6 +80,13 @@ Groups SharePoint sites into categories and groups from existing metadata, such 
 - **More info:** [Microsoft 365 Roadmap item 582729](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582729)
 
 Users in organizations that have turned on Copilot Credits pick the AI model that Copilot in SharePoint and OneDrive uses and set the reasoning effort from Light to Max. Auto stays the default and is included with the Microsoft 365 Copilot license, while choosing a specific model uses Copilot Credits for that chat. Admins control which model providers are available.
+
+### Classic pages in the SharePoint admin center
+- **Status:** Retiring
+- **Last change:** 2026-12-27, rollout from late December 2026 to late February 2027 (Message Center post MC1605702)
+- **More info:** [Prepare for transitioning classic pages in SharePoint admin center](https://learn.microsoft.com/en-us/sharepoint/spo-tenant-admin-readonly)
+
+Classic pages in the tenant admin site of the SharePoint admin center become read-only or are retired, so SharePoint admins can no longer save changes there. A banner on each page shows which of the two applies. Examples are the pages for the term store, search configuration and site settings. Admins should use the modern admin experience for edits and update their runbooks.
 
 ### Classic publishing sites and classic pages
 - **Status:** Retiring

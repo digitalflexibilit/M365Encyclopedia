@@ -1,6 +1,6 @@
 # Microsoft Teams
 
-Last updated: 2026-12-26
+Last updated: 2026-12-27
 
 ## Current features
 
@@ -216,10 +216,10 @@ During webinars and structured meetings, organizers, co-organizers and presenter
 
 ### Event Highlights
 - **Status:** Roadmap
-- **Last change:** 2026-12-02, added to the Microsoft 365 Roadmap, planned for January 2027
+- **Last change:** 2026-12-27, rollout planned for late January 2027 (Message Center post MC1605704); 2026-12-02, added to the Microsoft 365 Roadmap, planned for January 2027
 - **More info:** [Microsoft 365 Roadmap item 581727](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=581727)
 
-After a large event (previously called a town hall), organizers can use AI to create highlights from the event transcript and publish them from the event details in the Events app. Attendees and people who missed the event can catch up on the key moments.
+After a large event (previously called a town hall), organizers can use AI to create highlights from the event transcript and publish them from the event details in the Events app. The highlights contain a summary, key topics, relevant questions and answers, and speaker information if supplied, and organizers can edit them before publishing. Published highlights replace the event details, so attendees and people who missed the event can catch up without the full recording. It is for customers with Microsoft 365 Copilot.
 
 ### Event registrations up to 20,000
 - **Status:** Roadmap

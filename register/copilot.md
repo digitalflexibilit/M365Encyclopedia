@@ -1,6 +1,6 @@
 # Microsoft 365 Copilot
 
-Last updated: 2026-12-26
+Last updated: 2026-12-27
 
 ## Current features
 
@@ -475,7 +475,7 @@ Results from Copilot connectors in Search appear as entity cards with metadata i
 
 ### Salesforce in Copilot
 - **Status:** Preview
-- **Last change:** 2026-12-11, documented as the Salesforce connector (Copilotforce), an admin-published federated connector for Copilot Chat and Cowork in public preview; on the Microsoft 365 Roadmap (item 583107) for January 2027; 2026-11-17, public preview announced
+- **Last change:** 2026-12-27, general availability targeted for January 30, 2027 (Message Center post MC1603749); 2026-12-11, documented as the Salesforce connector (Copilotforce), an admin-published federated connector for Copilot Chat and Cowork in public preview; on the Microsoft 365 Roadmap (item 583107) for January 2027; 2026-11-17, public preview announced
 - **More info:** [Salesforce connector (preview) - Copilotforce](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-admin-published-federated-connector)
 
 A plugin that brings Salesforce account, opportunity and pipeline context into Copilot Cowork, with more than 38 prebuilt sales skills. Sales users work with Salesforce data without leaving Copilot. Admins control which plugins are available. Admins set it up in the Microsoft 365 admin center under Copilot > Connectors with a Salesforce External Client App. It uses the Salesforce beta MCP server, reads and writes live CRM data with each user's own Salesforce permissions, and asks for confirmation before saving changes.
