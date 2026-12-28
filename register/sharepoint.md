@@ -1,6 +1,6 @@
 # SharePoint
 
-Last updated: 2026-12-27
+Last updated: 2026-12-28
 
 ## Current features
 
@@ -34,10 +34,10 @@ Users of Copilot in SharePoint see saved and unsaved preview content beside the 
 
 ### AI-powered workflows
 - **Status:** Roadmap
-- **Last change:** 2026-12-23, added to the Microsoft 365 Roadmap, planned for January 2027
+- **Last change:** 2026-12-28, rollout planned from early to late January 2027 (MC1603746); 2026-12-23, added to the Microsoft 365 Roadmap
 - **More info:** [Microsoft 365 Roadmap item 583886](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=583886)
 
-Users describe a business process in plain language to create a SharePoint workflow, and can add AI steps next to the existing workflow actions. AI steps analyze SharePoint content, for example to review a newly uploaded document against business requirements and notify the right people. Workflows run on triggers or schedules. AI steps consume Copilot Credits.
+Users describe a business process in plain language to create a SharePoint workflow, and can add AI steps next to the existing workflow actions. AI steps analyze SharePoint content, for example to review a newly uploaded document against business requirements and notify the right people. Workflows run on triggers or schedules. AI steps run on Copilot Studio and consume Copilot Credits, so admins need to set up billing for them.
 
 ### App Intelligence for SharePoint and OneDrive
 - **Status:** Roadmap

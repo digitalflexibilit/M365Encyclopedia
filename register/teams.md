@@ -1,6 +1,6 @@
 # Microsoft Teams
 
-Last updated: 2026-12-27
+Last updated: 2026-12-28
 
 ## Current features
 
@@ -615,7 +615,7 @@ Participants can start one-to-one or small-group conversations from inside a mee
 
 ### Silent network tests at 1080p for Teams events
 - **Status:** Roadmap
-- **Last change:** 2026-12-08, added to the Microsoft 365 Roadmap, planned for January 2027
+- **Last change:** 2026-12-28, rollout planned from mid to late January 2027 (MC1603751); 2026-12-08, added to the Microsoft 365 Roadmap
 - **More info:** [Microsoft 365 Roadmap item 582565](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582565)
 
 When admins schedule a silent network test for a Teams event in the Teams admin center, they can choose 720p or 1080p (4 Mbps). This shows whether the network can handle the event at the planned resolution before it starts.

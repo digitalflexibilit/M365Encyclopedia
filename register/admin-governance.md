@@ -1,6 +1,6 @@
 # Admin and governance
 
-Last updated: 2026-12-27
+Last updated: 2026-12-28
 
 ## Current features
 
@@ -664,10 +664,17 @@ Admins choose which types of skills Copilot Studio agents can reference, per env
 
 ### SMTP AUTH Basic authentication disabled by default
 - **Status:** Retiring
-- **Last change:** 2026-12-17, Exchange team reminder: default disablement starts gradually from late January 2027, self-service exemptions possible until March 31, 2027
+- **Last change:** 2026-12-28, rollout completes by mid-March 2027, including government clouds (MC1603745); 2026-12-17, Exchange team reminder: default disablement starts gradually from late January 2027, self-service exemptions possible until March 31, 2027
 - **More info:** [Deprecation of Basic authentication in Exchange Online](https://learn.microsoft.com/exchange/clients-and-mobile-in-exchange-online/deprecation-of-basic-authentication-exchange-online)
 
 Exchange Online will turn off Basic authentication for SMTP AUTH by default, so apps, devices and workflows that send mail with a user name and password stop working. Admins find affected mailboxes in the SMTP AUTH Clients Submission report in the Exchange admin center and move them to OAuth. Global or Exchange admins can request exemptions for up to 50 mailboxes with a self-service diagnostic, valid until March 31, 2027.
+
+### SOCHealth table in advanced hunting
+- **Status:** Preview
+- **Last change:** 2026-12-28, preview added to the December 2026 Defender XDR what's new
+- **More info:** [SOCHealth in Microsoft Defender (preview)](https://learn.microsoft.com/en-us/defender-xdr/sochealth-overview)
+
+Security teams use this table in Microsoft Defender advanced hunting to find automated actions and playbooks that failed or wait for approval, with the reason. They can query it or create a custom detection rule that raises an alert on failures. It needs no setup and keeps records for 90 days. It is not available in US government or sovereign clouds, and playbooks that run through the Microsoft Sentinel connector are not included.
 
 ### Static egress IP addresses for MCP connectors
 - **Status:** GA

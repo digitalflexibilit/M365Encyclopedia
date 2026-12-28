@@ -1,6 +1,6 @@
 # Power BI
 
-Last updated: 2026-12-23
+Last updated: 2026-12-28
 
 ## Current features
 
@@ -104,7 +104,7 @@ List slicers can show as a dropdown with dismissible selection pills, configurab
 
 ### Microsoft Copilot in Power BI and Fabric
 - **Status:** Preview
-- **Last change:** 2026-12-05, tenant setting switches to on by default on December 8, 2026
+- **Last change:** 2026-12-28, Power BI blog gives December 18, 2026 as the date the tenant setting switches to on by default (Learn page still shows December 8), existing admin choices are kept
 - **More info:** [Microsoft Copilot in Power BI and Microsoft Fabric (preview)](https://learn.microsoft.com/en-us/fabric/iq/connectors/copilot-power-bi-fabric)
 
 A Microsoft Copilot entry point in the Power BI and Fabric navigation that answers questions over Power BI reports, semantic models and other Fabric items through Fabric IQ. Copilot Chat (basic) licenses are supported in this entry point and no Fabric capacity is needed, but users need access to the content. Fabric admins control it with the tenant setting "Users can access Microsoft Copilot available in Power BI and Fabric". It replaces standalone Power BI Copilot.
@@ -181,10 +181,10 @@ Data modelers define tables, relationships and shared business metrics in a sema
 
 ### Standalone Power BI Copilot
 - **Status:** Retiring
-- **Last change:** 2026-12-05, tenant setting switches to off by default on December 8, 2026 and retirement set for January 15, 2027; 2026-11-19, support planned to end by the end of January 2027 (November 2026 update)
+- **Last change:** 2026-12-28, Power BI blog gives December 18, 2026 as the date the tenant setting switches to off by default (Learn page still shows December 8); 2026-12-05, retirement set for January 15, 2027; 2026-11-19, support planned to end by the end of January 2027 (November 2026 update)
 - **More info:** [Microsoft Copilot in Power BI and Microsoft Fabric (preview)](https://learn.microsoft.com/en-us/fabric/iq/connectors/copilot-power-bi-fabric)
 
-The standalone Copilot experience in Power BI on the web, in Teams and in Power BI mobile retires on January 15, 2027. On December 8, 2026 its tenant setting switches to off by default, and admins can turn it back on until retirement. Copilot inside reports remains supported. Microsoft Copilot in Power BI and Fabric is the replacement.
+The standalone Copilot experience in Power BI on the web, in Teams and in Power BI mobile retires on January 15, 2027. On December 18, 2026 its tenant setting switches to off by default unless an admin already configured it, and admins can turn it back on until retirement. Copilot inside reports remains supported. Microsoft Copilot in Power BI and Fabric is the replacement.
 
 ### Visual style presets
 - **Status:** GA
