@@ -1,6 +1,6 @@
 # Outlook
 
-Last updated: 2026-12-23
+Last updated: 2026-12-29
 
 ## Current features
 
@@ -144,6 +144,13 @@ Outlook for iOS and Android will allow more than one Intune-managed government a
 
 When a user opens an email that contains a meeting invitation, a Copilot card at the top of the message offers a short meeting brief of three to four key points, based on related emails, documents and chats the user can access. The user can continue in Copilot Chat for more detail. It helps end users prepare for a meeting without leaving the inbox.
 
+### Quick actions for calendar events on mobile
+- **Status:** Roadmap
+- **Last change:** 2026-12-29, added to the Microsoft 365 Roadmap, planned for January 2027
+- **More info:** [Microsoft 365 Roadmap item 582580](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582580)
+
+In Outlook for iOS and Android, users long-press an event in the calendar to edit, duplicate or respond to it from a menu, without opening the event details. Planned for worldwide, GCC and GCC High.
+
 ### Recoverable items storage usage
 - **Status:** Roadmap
 - **Last change:** 2026-11-11, added to roadmap, planned for February 2027
@@ -164,6 +171,13 @@ End users can create an inbox rule that automatically replies to matching incomi
 - **More info:** [Release Notes for Microsoft 365 Copilot](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes)
 
 In classic Outlook for Windows, users can ask Copilot in chat, or use the Schedule with Copilot button, to find times, book rooms, draft an agenda and send the invite. Needs a Microsoft 365 Copilot license and is rolling out in phases.
+
+### Select cells in a table column in received email
+- **Status:** Roadmap
+- **Last change:** 2026-12-29, added to the Microsoft 365 Roadmap, planned for January 2027
+- **More info:** [Microsoft 365 Roadmap item 583235](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=583235)
+
+In Outlook on the web and the new Outlook for Windows, users can select a range of cells in one column of a table in a received email with the mouse. Until now, selection worked only across rows or for the whole table. Planned for worldwide and GCC.
 
 ### Share availability
 - **Status:** Roadmap

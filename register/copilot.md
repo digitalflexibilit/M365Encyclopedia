@@ -1,6 +1,6 @@
 # Microsoft 365 Copilot
 
-Last updated: 2026-12-27
+Last updated: 2026-12-29
 
 ## Current features
 
@@ -438,6 +438,13 @@ Mistral Large 4 is a model choice in Copilot Cowork for Frontier organizations, 
 
 Word, Excel and PowerPoint are built into the Copilot app, so Copilot creates or updates real, editable documents, workbooks and presentations that people can coauthor and share. Files save to OneDrive and keep Microsoft 365 permissions, sensitivity labels and compliance controls. Used by end users with a Copilot license, with no metered usage for creating decks or spreadsheets.
 
+### PagerDuty Copilot connectors
+- **Status:** GA
+- **Last change:** 2026-12-29, roadmap item 515161 marked as launched
+- **More info:** [PagerDuty Schedules connector overview](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/pagerduty-schedules-overview)
+
+Two connectors index PagerDuty on-call schedules and escalation policies, so users can ask Copilot or Microsoft Search who is on call or how an incident escalates. They respect PagerDuty permissions. Admins set them up in the Microsoft 365 admin center, and makers can use the content as knowledge in agents.
+
 ### People and organizational context in Work IQ
 - **Status:** Rolling out
 - **Last change:** 2026-11-21, people and org data, analytical reasoning and skills insights rolling out to GA through December 2026; organizational context in Frontier (announced 2026-11-16)
@@ -493,6 +500,13 @@ Copilot in Microsoft Edge keeps a separate conversation per browser tab, so end 
 - **More info:** [Microsoft 365 Roadmap item 577829](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=577829)
 
 An agent that handles customer service questions around the clock, grounded in company knowledge, Microsoft 365 data and connected CRM systems. Managers onboard it with knowledge sources, communication guidelines and escalation rules, choose semi or fully autonomous mode, and can review its activity, reasoning and performance. A CRM is optional. It is built on Agent 365 and Work IQ.
+
+### SharePoint Server Copilot connector
+- **Status:** GA
+- **Last change:** 2026-12-29, roadmap item 513284 marked as launched
+- **More info:** [SharePoint Server connector overview](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/sharepoint-server-overview)
+
+Indexes documents and site pages from an on-premises SharePoint Server farm, so users can find them in Copilot and Microsoft Search with their existing permissions. Admins need the Microsoft Graph connector agent and one connection per web application. The content can be used in declarative agents, but not as a knowledge source in Copilot Studio.
 
 ### Skills Recorder in Edge
 - **Status:** Roadmap

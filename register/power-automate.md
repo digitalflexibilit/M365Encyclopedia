@@ -1,6 +1,6 @@
 # Power Automate
 
-Last updated: 2026-12-24
+Last updated: 2026-12-29
 
 ## Current features
 
@@ -81,6 +81,13 @@ Makers save a desktop flow as a template, for example with standard error handli
 
 Desktop flows will start directly when a supported event happens, without an intermediate cloud flow. This simplifies connecting desktop automation to business processes.
 
+### External logging links for desktop flow runs
+- **Status:** Roadmap
+- **Last change:** 2026-12-29, added to the Microsoft 365 Roadmap, planned for January 2027
+- **More info:** [Microsoft 365 Roadmap item 582583](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582583)
+
+Organizations that keep desktop flow execution logs in their own logging system can open those logs directly from the run history in Power Automate. Admins set the external logging URL once per environment in the Power Platform admin center. Planned for worldwide and US government clouds.
+
 ### Flowchart mode for desktop flows
 - **Status:** Preview
 - **Last change:** 2026-11-10, public preview announced in the October/November feature update
@@ -102,6 +109,13 @@ A new Power Automate for desktop action lets makers describe a UI task in natura
 
 The Invoke LLM action in Power Automate for desktop lets makers send prompts and files to their own model through Microsoft Foundry or an OpenAI-compatible endpoint, hosted in the cloud, on-premises or locally, and use the answer in later steps. With Foundry, the model can also call MCP servers available in Power Platform, such as Work IQ. Prompts and files go to the configured endpoint, so organizations must check it meets their data handling rules.
 
+### Power Automate for desktop MCP server
+- **Status:** Roadmap
+- **Last change:** 2026-12-29, added to the Microsoft 365 Roadmap: preview February 2027, general availability March 2027
+- **More info:** [Microsoft 365 Roadmap item 582581](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582581)
+
+Makers will build, troubleshoot and maintain desktop flows with an AI coding assistant such as GitHub Copilot CLI, Claude Code, Codex, Cursor or OpenCode, connected through the Model Context Protocol. The assistant can also be used in a terminal inside the flow designer. It creates regular desktop flow actions, so the AI model is not needed to repeat the same steps when the flow runs.
+
 ### Power Automate plugin for GitHub Copilot CLI and Claude Code
 - **Status:** GA
 - **Last change:** 2026-11-16, announced in the October/November 2026 Power Platform feature update
@@ -115,6 +129,13 @@ Makers create, edit, run, debug and manage cloud flows from a terminal coding ag
 - **More info:** [Microsoft 365 Roadmap item 579909](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=579909)
 
 Users will be able to watch an unattended desktop flow run live from Power Automate and take control of the machine remotely when needed. It helps troubleshoot unattended automations without direct access to the machine.
+
+### Replay desktop flow runs in the designer
+- **Status:** Roadmap
+- **Last change:** 2026-12-29, added to the Microsoft 365 Roadmap, planned for January 2027
+- **More info:** [Microsoft 365 Roadmap item 582582](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582582)
+
+Makers open an earlier desktop flow run from the Power Automate portal and step through it in the designer, with the actions, logs and variable values shown together. For unattended runs with video logging, the recording plays alongside. The replay is read-only and does not run the flow again.
 
 ### Scheduled triggers for desktop flows
 - **Status:** Preview

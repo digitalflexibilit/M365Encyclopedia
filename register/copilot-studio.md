@@ -1,6 +1,6 @@
 # Copilot Studio
 
-Last updated: 2026-12-24
+Last updated: 2026-12-29
 
 ## Current features
 
@@ -66,6 +66,13 @@ When Copilot Studio upgrades the default model, makers can keep an agent on the 
 - **More info:** [Connect to Microsoft Copilot Studio with MCP](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/copilot-studio-mcp)
 
 Copilot Studio MCP brings Copilot Studio tools into MCP-compatible clients such as Visual Studio Code and GitHub Copilot CLI. The client starts the Microsoft-published @microsoft/copilot-studio-mcp npm package, the maker signs in and picks an environment, and can then create, test, deploy and monitor agents and workflows from that tool. Used by makers and developers.
+
+### Custom pronunciation for voice agents
+- **Status:** Preview
+- **Last change:** 2026-12-29, general availability announced for January 29, 2027 (Message Center post MC1609301 of December 28)
+- **More info:** [Add custom pronunciations to a voice agent (preview)](https://learn.microsoft.com/en-us/microsoft-copilot-studio/voice-custom-pronunciation)
+
+Makers define how a voice agent says brand names, product names, acronyms and technical terms, with a phonetic (IPA) or "sounds like" spelling in the voice settings. It works for basic voice agents and for real-time agents that use the GPT-5-Chat (Preview) model, on the standard harness. Items can be imported from a CSV file, up to 2,500 per language, and take effect after training and publishing the agent.
 
 ### Customer Conversation harness
 - **Status:** GA
@@ -181,7 +188,7 @@ The Review panel in the top menu bar lists blocking issues and warnings while a 
 
 ### Service principal owner for workflows
 - **Status:** Roadmap
-- **Last change:** 2026-11-25, added to the Microsoft 365 Roadmap, planned for December 2026
+- **Last change:** 2026-12-29, added to the roadmap for GCC (January 2027, item 583878) and GCC High (February 2027, item 583879); worldwide planned for December 2026
 - **More info:** [Microsoft 365 Roadmap item 580863](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=580863)
 
 A Copilot Studio workflow can be owned by a service principal (a Microsoft Entra app registration) instead of a named user. This keeps production workflows running when the person who built them leaves or changes role.
@@ -258,7 +265,7 @@ Work IQ grounds an agent in the user's work context from SharePoint, OneDrive, O
 
 ### Workflow co-owners
 - **Status:** Roadmap
-- **Last change:** 2026-11-25, added to the Microsoft 365 Roadmap, planned for December 2026
+- **Last change:** 2026-12-29, added to the roadmap for GCC (January 2027, item 583880) and GCC High (February 2027, item 583881); worldwide planned for December 2026
 - **More info:** [Microsoft 365 Roadmap item 580864](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=580864)
 
 Makers can share a Copilot Studio workflow with other users as co-owners, from the workflows page or the designer. Before sharing, the maker reviews the connections the workflow uses. Co-owners can view, edit, manage and run the workflow.

@@ -1,6 +1,6 @@
 # Admin and governance
 
-Last updated: 2026-12-28
+Last updated: 2026-12-29
 
 ## Current features
 
@@ -368,12 +368,26 @@ When an organization requires browsing data to be cleared on exit, Edge tells us
 
 The built-in network error pages in Microsoft Edge get an updated look and accessibility improvements. What the pages do, offline behavior and enterprise policies stay the same, so admins do not need to change settings.
 
+### Edge PDF viewer performance and visual update
+- **Status:** Roadmap
+- **Last change:** 2026-12-29, roadmap item updated, planned for February 2027
+- **More info:** [Microsoft 365 Roadmap item 516043](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=516043)
+
+The PDF viewer in Microsoft Edge becomes more responsive and gets small visual changes that match the rest of the browser. Existing workflows for users do not change.
+
 ### Edge Protected Clipboard
 - **Status:** Roadmap
 - **Last change:** 2026-12-17, Microsoft 365 Roadmap item updated, planned for March 2027
 - **More info:** [Microsoft 365 Roadmap item 547828](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=547828)
 
 Microsoft Edge for Business uses Purview DLP policies to define trusted boundaries across managed cloud apps for copy and paste. Data copied inside those boundaries stays protected, while external data can still be pasted in. Admins get granular control without blocking copy and paste entirely.
+
+### Edge Select Password in the context menu
+- **Status:** Roadmap
+- **Last change:** 2026-12-29, roadmap item updated, planned for March 2027
+- **More info:** [Microsoft 365 Roadmap item 570662](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=570662)
+
+When Edge does not suggest a saved password, users can right-click a recognized username or password field and choose Select Password. No configuration is needed and existing password management policies continue to apply.
 
 ### Edge Watermarking Protection
 - **Status:** Roadmap
@@ -500,6 +514,13 @@ From 1 December 2026 the Microsoft 365 Copilot EDU Faculty and EDU Student SKUs 
 - **More info:** [December 2026 announcements - Microsoft 365 data residency update](https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#microsoft-365-data-residency-update)
 
 Admins of eligible tenants in India, Japan, Canada and the United Kingdom, and eligible Education tenants in France, Germany, Norway, Sweden and Switzerland, choose whether Microsoft 365 customer data at rest is stored in-country or in the macro region. It covers Exchange Online, SharePoint, OneDrive, Teams, Copilot and Copilot Chat. The setting is under Settings > Org settings > Organization profile > Data location in the Microsoft 365 admin center, each tenant already has a default, and no data moves before 9 March 2027.
+
+### Microsoft 365 Education portfolio change
+- **Status:** Retiring
+- **Last change:** 2026-12-29, Message Center post MC1609347 confirms the retirement of Office 365 A1, the Student Use Benefit and free Exchange Online for Alumni
+- **More info:** [Microsoft 365 Education portfolio evolution](https://learn.microsoft.com/en-us/training/educator-center/instructor-materials/microsoft-365-education-portfolio)
+
+Office 365 A1 can no longer be bought through partners from May 1, 2027. Office 365 A1, the Student Use Benefit and free Exchange Online for Alumni retire on January 1, 2028, and existing licenses stay valid until the end of the current enrollment term. The new lineup runs from the free, student-only A0, without Exchange Online, SharePoint Online and Teams, to A7. From the first renewal on or after January 1, 2028, the 100 TB base storage is removed and storage depends on the number of paid licenses. Admins of schools and universities should check their licenses, storage and renewal date.
 
 ### Microsoft Agent 365
 - **Status:** GA
