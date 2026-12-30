@@ -1,6 +1,6 @@
 # Copilot Studio
 
-Last updated: 2026-12-29
+Last updated: 2026-12-30
 
 ## Current features
 
@@ -230,10 +230,10 @@ Organizations connect a Copilot Studio voice agent to Teams Phone Agent so calle
 
 ### Triggers for autonomous agents
 - **Status:** GA
-- **Last change:** 2026-12-20, the Learn page no longer carries a preview label and adds a Runs in option per trigger (new chat each run or same session); 2026-11-12, listed in What's new in Copilot Studio for October 2026
+- **Last change:** 2026-12-30, channels such as Teams, Copilot and web apps are now set up as triggers (Learn page of 2026-12-29), and GCC High is planned for February 2027 (Microsoft 365 Roadmap item 583883); 2026-12-20, the Learn page no longer carries a preview label and adds a Runs in option per trigger (new chat each run or same session); 2026-11-12, listed in What's new in Copilot Studio for October 2026
 - **More info:** [Add triggers to an agent (Microsoft Copilot)](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-add-event-trigger)
 
-Makers add triggers so an agent built on the Microsoft Copilot harness runs on its own when an event happens, such as a new SharePoint item, an incoming email or a scheduled time. For each trigger the maker chooses whether every run starts a new conversation or continues the same session, so the agent can build on earlier runs. After publishing, the maker activates the agent for themselves or shares it so others run it with their own credentials and edit only the trigger options the maker allows. Usage is billed in Copilot Credits through the hosting environment.
+Makers add triggers so an agent built on the Microsoft Copilot harness runs on its own when an event happens, such as a new SharePoint item, an incoming email or a scheduled time. For each trigger the maker chooses whether every run starts a new conversation or continues the same session, so the agent can build on earlier runs. After publishing, the maker activates the agent for themselves or shares it so others run it with their own credentials and edit only the trigger options the maker allows. Triggers also replace the separate Channels page: makers add a "Chat with the agent" trigger to make the agent available in Teams or Copilot. Usage is billed in Copilot Credits through the hosting environment.
 
 ### Upgrade agents to the Microsoft Copilot harness
 - **Status:** Preview

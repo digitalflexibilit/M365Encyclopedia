@@ -1,6 +1,6 @@
 # Admin and governance
 
-Last updated: 2026-12-29
+Last updated: 2026-12-30
 
 ## Current features
 
@@ -67,6 +67,13 @@ Admins will see AI value and task completion rate metrics for agents in the agen
 
 Shows active agent users and agents for Microsoft 365 Copilot and Copilot Chat, split by licensed and unlicensed users and publisher type, with per-user, per-agent and user-agent detail. Admins use it to track agent adoption.
 
+### Attack simulation training reports and names
+- **Status:** Roadmap
+- **Last change:** 2026-12-30, rollout planned from mid-January to mid-February 2027 (Message Center post MC1610557)
+- **More info:** [Reports for Attack simulation training](https://learn.microsoft.com/en-us/defender-office-365/attack-simulation-training-insights)
+
+Reports for individual simulations in Microsoft Defender for Office 365 will show compromise and reporting rates for all targeted users and for users who received the simulation email. New simulations created by an automation get the automation name at the start of their name. Admins do not need to configure anything, but should check scripts, filters and reports that match on simulation names.
+
 ### Attack surface graph for AI agents in Microsoft Defender
 - **Status:** Preview
 - **Last change:** 2026-12-22, public preview announced on 2026-12-15
@@ -115,6 +122,13 @@ Microsoft Purview server-side auto-labeling will also evaluate and label legacy 
 - **More info:** [Secure the data that fuels AI with Microsoft Purview](https://techcommunity.microsoft.com/blog/microsoft-security-blog/secure-the-data-that-fuels-ai-with-microsoft-purview/4573266)
 
 Microsoft Purview auto-labeling can now label up to 500,000 SharePoint and OneDrive files per tenant per day, up from 100,000, and simulation preview covers up to 20 million items. Admins can target sites by attribute with no cap on matching sites.
+
+### Automatic attack disruption for agentic attacks
+- **Status:** Preview
+- **Last change:** 2026-12-30, can disable a compromised application and isolate servers
+- **More info:** [Automatic attack disruption in Microsoft Defender](https://learn.microsoft.com/en-us/defender-xdr/automatic-attack-disruption#app-compromise)
+
+When Microsoft Defender determines that an attack uses an agentic offensive framework, it can automatically disable the service principal of a compromised application in Microsoft Entra ID. It can also isolate servers, while automatic isolation otherwise covers only end-user workstations. Isolation ends after a defined time, and security teams can release a device earlier.
 
 ### Automatic attack disruption outcomes in advanced hunting
 - **Status:** Preview
@@ -389,6 +403,13 @@ Microsoft Edge for Business uses Purview DLP policies to define trusted boundari
 
 When Edge does not suggest a saved password, users can right-click a recognized username or password field and choose Select Password. No configuration is needed and existing password management policies continue to apply.
 
+### Edge simpler downloads
+- **Status:** Roadmap
+- **Last change:** 2026-12-30, added to the Microsoft 365 Roadmap (item 582961), planned for January 2027
+- **More info:** [Microsoft 365 Roadmap item 582961](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582961)
+
+Edge on Windows and macOS opens the Save As dialog directly when users are set to choose where each file is saved. A pop-up shows when a download finishes, and users can undo removing an item from the downloads list. Users can turn the start and finish pop-ups on or off separately, and existing download policies still apply.
+
 ### Edge Watermarking Protection
 - **Status:** Roadmap
 - **Last change:** 2026-12-17, Microsoft 365 Roadmap item updated, planned for March 2027
@@ -528,6 +549,13 @@ Office 365 A1 can no longer be bought through partners from May 1, 2027. Office 
 - **More info:** [Microsoft Agent 365, now generally available](https://www.microsoft.com/en-us/security/blog/2026/05/01/microsoft-agent-365-now-generally-available-expands-capabilities-and-integrations/)
 
 A control plane for AI agents with governance, observability and security for the agents an organization runs. Used by admins and security teams.
+
+### Microsoft AutoUpdate 4.87 for Mac
+- **Status:** GA
+- **Last change:** 2026-12-30, install by January 31, 2027 to keep receiving updates (Message Center post MC1610553); released 2026-12-17
+- **More info:** [Release history for Microsoft AutoUpdate (MAU)](https://learn.microsoft.com/en-us/officeupdates/release-history-microsoft-autoupdate)
+
+Microsoft AutoUpdate installs updates for Office and other Microsoft apps on Mac. Version 4.87 supports the new certificate that signs these updates from February 1, 2027; older versions reject all updates after that date, including security fixes. Admins who manage Macs, host update files or defer updates need to deploy 4.87 or later. Apps updated only through the Mac App Store are not affected.
 
 ### Microsoft Graph PowerShell sign-in change
 - **Status:** Roadmap

@@ -1,6 +1,6 @@
 # Power Apps
 
-Last updated: 2026-12-24
+Last updated: 2026-12-30
 
 ## Current features
 
@@ -87,6 +87,13 @@ A Power Fx function that requests the unmasked value of one masked (secured) Dat
 - **More info:** [Appearance settings for model-driven apps (preview)](https://learn.microsoft.com/en-us/power-apps/user/appearance-settings)
 
 Users pick Comfortable, Cozy or Compact spacing in the Appearance tab of Personal settings, so data-heavy work fits more information on screen. Admins can set an environment default and makers an app default, or turn the option off for an app. Requires the header and navigation refresh (wave 2) on the app.
+
+### Generative pages: AI models through GitHub
+- **Status:** Preview
+- **Last change:** 2026-12-30, added to this register; general availability planned for February 2027 (Microsoft 365 Roadmap item 576285)
+- **More info:** [Generate a page using natural language](https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/generative-pages#connect-a-github-account-to-use-additional-ai-models-preview)
+
+Makers connect their GitHub account in the generative page designer to choose from additional AI models when they create or refine a page in a model-driven app. Use is billed in GitHub AI Credits to that account, and prompts and app context are sent to GitHub under its terms. According to the roadmap, the connection also makes the designer available in regions without dedicated Power Apps GPU capacity.
 
 ### Generative pages: custom APIs and Application Insights telemetry
 - **Status:** Preview

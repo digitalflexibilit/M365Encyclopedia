@@ -1,6 +1,6 @@
 # SharePoint
 
-Last updated: 2026-12-28
+Last updated: 2026-12-30
 
 ## Current features
 
@@ -269,6 +269,13 @@ Custom agents get deeper understanding of SharePoint documents through Work IQ, 
 - **More info:** [Add more SharePoint and OneDrive storage to your Microsoft 365 subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/add-storage-space?view=o365-worldwide)
 
 A pay-as-you-go meter for SharePoint storage beyond the tenant quota, billed at USD 0.20 per GB per month. Admins pay for what they use instead of buying fixed storage add-ons, and set it up with a billing policy in the Microsoft 365 admin center. While it is on, the usual quota warnings stop, so a budget alert is useful. Not available for Education or GCC during the preview.
+
+### SharePoint Knowledge Base
+- **Status:** Preview
+- **Last change:** 2026-12-30, public preview planned for February to March 2027 and general availability for May 2027 (Message Center post MC1610559); in preview for Frontier organizations
+- **More info:** [Plan and set up SharePoint Knowledge Base (preview)](https://learn.microsoft.com/en-us/sharepoint/sharepoint-knowledge-base)
+
+A knowledge base is a library of linked Markdown pages on a SharePoint site that brings together guidance, decisions and procedures from files, emails and meetings. Users create and edit pages by hand, import Markdown files, a Confluence space or classic wiki pages, or let Copilot in SharePoint or Autopilot build and update them. Work by an agent needs a Microsoft 365 Copilot license and Copilot Credits, and during the preview users must be in the Frontier program and enabled for usage-based billing. Pages use the permissions of the site, not those of their sources, and do not carry sensitivity labels.
 
 ### SharePoint list agent
 - **Status:** Rolling out
