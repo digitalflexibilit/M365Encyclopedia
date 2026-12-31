@@ -1,6 +1,6 @@
 # Power Pages
 
-Last updated: 2026-12-23
+Last updated: 2026-12-31
 
 ## Current features
 
@@ -13,7 +13,7 @@ Admins with the Power Platform Administrator or Dynamics 365 Administrator role 
 
 ### Client API
 - **Status:** GA
-- **Last change:** 2026-11-16, announced in the October/November 2026 Power Platform feature update
+- **Last change:** 2026-12-31, general availability blog post of December 30; the ready function Microsoft.Dynamic365.Portal.onPagesClientApiReady is deprecated in favor of Microsoft.PowerPages.onPagesClientApiReady; 2026-11-16, announced in the October/November 2026 Power Platform feature update
 - **More info:** [Power Pages Client APIs overview](https://learn.microsoft.com/en-us/power-pages/configure/client-api/)
 
 A JavaScript API ($pages) for pro developers to work with forms, controls, modern lists, user authentication, languages and Dataverse records, files and images on a site. It can call server logic and cloud flows, and send messages or events to Copilot Studio agents with $pages.agent.SendActivity.

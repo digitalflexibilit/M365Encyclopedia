@@ -1,6 +1,6 @@
 # Microsoft Teams
 
-Last updated: 2026-12-28
+Last updated: 2026-12-31
 
 ## Current features
 
@@ -116,6 +116,13 @@ When an organization automatically records call queue calls, Teams on iOS and An
 
 A Teams Rooms on Android device can be assigned to a breakout room and moved between the main meeting and breakout rooms like other participants. This helps organizers run breakout sessions that include people in a meeting room.
 
+### Call history upgrade in the Calls app
+- **Status:** Rolling out
+- **Last change:** 2026-12-31, rollout to complete by late January 2027 (MC1485056 and MC1484013)
+- **More info:** [Microsoft 365 Roadmap item 570843](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=570843)
+
+The Teams Calls app keeps up to 3,000 call records or 6 months of history, whichever comes first, instead of 100 records. A missed call and its voicemail appear as one entry. Users with several phone lines get a separate history tab per line (roadmap item 570962).
+
 ### Connect meetings to existing Planner plans
 - **Status:** Roadmap
 - **Last change:** 2026-12-03, on the Microsoft 365 Roadmap, general availability planned for March 2027
@@ -157,6 +164,13 @@ In the Recap tab of a recorded call queue call in the Queues app, users can open
 - **More info:** [Microsoft 365 Roadmap item 501201](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=501201)
 
 When a user has missed many messages in a chat, Copilot automatically summarizes the new messages so they can catch up without reading them all. Requires a Microsoft 365 Copilot license.
+
+### Custom admin roles in the Teams admin center
+- **Status:** Rolling out
+- **Last change:** 2026-12-31, listed in the Teams What's New post for October to December 2026, without rollout dates
+- **More info:** [What's New in Microsoft Teams | October - December 2026](https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--october---december-2026/4572650)
+
+Admins create custom roles with granular permissions for managing Teams policies, so that delegated administrators only get the access they need. This adds to the built-in Teams administrator roles.
 
 ### Custom blocked file types for Weaponizable File Protection
 - **Status:** GA
@@ -263,6 +277,13 @@ Users who opt in can create a face profile with their camera during eligible Tea
 
 Users can opt in to create a voice profile from audio captured in their Teams meetings, from the Recognition tab in Teams settings, instead of recording a separate enrollment. The voice profile helps Teams identify speakers in transcripts and recaps. Admins can turn the feature on or off. Available on Windows and Mac.
 
+### External messaging limits for onmicrosoft.com tenants
+- **Status:** GA
+- **Last change:** 2026-12-31, documented on Microsoft Learn; the Teams What's New post still describes the limits as upcoming
+- **More info:** [Limits and specifications for Microsoft Teams](https://learn.microsoft.com/en-us/microsoftteams/limits-specifications-teams#messaging)
+
+Organizations that only use their default onmicrosoft.com domain are subject to limits on outbound external Teams messages, to reduce spam and phishing. When a limit is reached, users may temporarily be unable to message external people; internal messages are not affected. Admins avoid these limits by adding a custom domain.
+
 ### External presenters in event group chat
 - **Status:** Roadmap
 - **Last change:** 2026-12-11, added to the Microsoft 365 Roadmap, preview February 2027, general availability March 2027
@@ -283,6 +304,13 @@ Facilitator, the Copilot agent in Teams meetings, detects questions that nobody 
 - **More info:** [Microsoft 365 Roadmap item 566523](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=566523)
 
 Users can keep chatting with Facilitator in a meeting without @mentioning it in every message. Facilitator is the Copilot agent that takes notes and helps run Teams meetings.
+
+### Facilitator for in-person meetings in Teams Rooms
+- **Status:** Rolling out
+- **Last change:** 2026-12-31, launched for Teams Rooms on Windows and rolling out on Android according to the roadmap; the Teams What's New post still calls it public preview
+- **More info:** [Microsoft 365 Roadmap item 560318](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=560318)
+
+People in a meeting room add Facilitator with one tap on the room console, and it captures notes, decisions and action items of an in-person meeting. Notes appear on the room display and are deleted if nobody shares them. Requires Teams Rooms Pro. The Android version is roadmap item 560700.
 
 ### Facilitator in GCC
 - **Status:** Rolling out
@@ -431,6 +459,13 @@ Users can add Microsoft 365 Copilot steps to workflows in Teams, from templates 
 
 When building a workflow from scratch in the Teams Workflows app, users describe what they want to automate and AI drafts the workflow steps. The user then reviews and adjusts the steps before saving.
 
+### NDI switchboard for events and meetings
+- **Status:** Rolling out
+- **Last change:** 2026-12-31, listed in the Teams What's New post for October to December 2026
+- **More info:** [Microsoft 365 Roadmap item 573453](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=573453)
+
+Event producers send individual Teams video feeds as separate NDI (Network Device Interface) sources to their production software from one switchboard. It works in Teams events and structured meetings.
+
 ### New meeting controls
 - **Status:** Rolling out
 - **Last change:** 2026-11-21, becoming broadly available (announced 2026-11-19)
@@ -522,6 +557,13 @@ Users will be able to ask Facilitator to create a PowerPoint presentation from w
 
 Admins use a meeting policy to decide whether profane words are masked in live transcription and saved meeting transcripts. Masking is on by default, and the meeting organizer's policy decides the behavior. Live captions keep following each participant's own profanity setting.
 
+### QR code protection for external messages
+- **Status:** GA
+- **Last change:** 2026-12-31, Microsoft 365 Roadmap item 570439 is marked as launched
+- **More info:** [Microsoft 365 Roadmap item 570439](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=570439)
+
+Images with QR codes in messages from external senders are hidden by default. Users must choose to reveal the image before they can view or scan it, which lowers the risk of phishing.
+
 ### Raise hand and reactions in events with up to 100,000 attendees
 - **Status:** Rolling out
 - **Last change:** 2026-12-04, raise hand (item 581720) marked as rolling out, general availability December 2026; 2026-11-25, added to the Microsoft 365 Roadmap (items 581720 and 581719), planned for December 2026
@@ -559,7 +601,7 @@ Copilot in Teams moves to a chat-centered design that matches the refreshed Micr
 
 ### Rename the Teams chat files folder in OneDrive
 - **Status:** Roadmap
-- **Last change:** 2026-12-23, added to the Microsoft 365 Roadmap, planned for February 2027
+- **Last change:** 2026-12-31, general availability now March 2027, with preview in February 2027; 2026-12-23, added to the Microsoft 365 Roadmap, planned for February 2027
 - **More info:** [Microsoft 365 Roadmap item 582563](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582563)
 
 Files that users share in Teams chats are stored in the Microsoft Teams chat files folder under My files in OneDrive. It becomes a special folder, so users can give it any name they want.
@@ -627,6 +669,13 @@ When admins schedule a silent network test for a Teams event in the Teams admin 
 
 Helps detect deepfake participants in Teams meetings. Admins pick a certified third-party detection provider, grant consent to its app and turn detection on in a meeting policy; the provider's bot then joins scheduled and recurring meetings to analyze audio and video. Organizers get an alert and can remove the flagged participant. Events, calls and end-to-end encrypted meetings are not supported, and the provider's own license is needed.
 
+### Third-party voice agents for Teams Phone
+- **Status:** GA
+- **Last change:** 2026-12-31, AudioCodes, CentrePal, Heedify and NiCE are certified
+- **More info:** [Teams Unify Integration Model for voice agents](https://learn.microsoft.com/en-us/microsoftteams/teams-voice-agents)
+
+Organizations connect a certified voice agent from another provider to their Teams Phone lines. The agent answers calls, collects the caller's intent and passes the call with its context to an auto attendant, call queue or user. The provider has its own licensing, and Microsoft supports only certified solutions.
+
 ### Threaded replies, plans and HTML widgets for agents
 - **Status:** GA
 - **Last change:** 2026-12-05, listed as generally available in the Teams What's New roundup for October to December 2026; 2026-11-17, public preview announced at Ignite 2026
@@ -640,6 +689,13 @@ New building blocks for agents in Teams: each task in a one-on-one agent chat ge
 - **More info:** [Release notes for Microsoft Teams](https://learn.microsoft.com/en-us/officeupdates/teams-admin)
 
 Town hall attendees on Windows virtual desktops such as Azure Virtual Desktop, Windows 365 and Citrix can offload audio and video to the local device.
+
+### Transcript API access controls
+- **Status:** GA
+- **Last change:** 2026-12-31, listed in the Teams What's New post for October to December 2026
+- **More info:** [Manage transcript API access for Teams meetings](https://learn.microsoft.com/en-us/microsoftteams/meeting-transcript-api-access)
+
+Teams admins decide whether apps and agents can read meeting transcripts through Microsoft Graph, and whether speaker names are included. A separate setting controls access to real-time transcripts through Work IQ. All these settings are off by default and are found in the Teams admin center under Meeting settings, or in PowerShell.
 
 ### Two presenters sharing at the same time
 - **Status:** Roadmap
@@ -661,6 +717,13 @@ Teams Rooms on Android can show up to two shared screens side by side, with an e
 - **More info:** [Microsoft 365 Roadmap item 579184](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=579184)
 
 Teams Rooms on Windows can show up to two shared screens side by side during meetings, with an expanded view, presenter labels and layouts for single or dual displays. It reduces interruptions from handing over the screen. Needs Teams Rooms Pro.
+
+### Video sharing from OneDrive in events and meetings
+- **Status:** Rolling out
+- **Last change:** 2026-12-31, worldwide and GCC rollout to complete by end of December 2026 (MC1506734)
+- **More info:** [Microsoft 365 Roadmap item 562340](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=562340)
+
+Organizers and producers load a video from OneDrive and play it on stage with built-in controls, instead of sharing a screen. It works when an eligible organizer has turned on Manage what attendees see.
 
 ### View files and conversations side by side
 - **Status:** Rolling out

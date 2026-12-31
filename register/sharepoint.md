@@ -1,6 +1,6 @@
 # SharePoint
 
-Last updated: 2026-12-30
+Last updated: 2026-12-31
 
 ## Current features
 
@@ -283,6 +283,13 @@ A knowledge base is a library of linked Markdown pages on a SharePoint site that
 - **More info:** [Microsoft 365 Copilot release notes](https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes)
 
 The list agent creates a Microsoft List from a natural-language prompt and generates the list schema and setup. End users use it on the web instead of building columns by hand.
+
+### SharePoint mobile app redesign
+- **Status:** Rolling out
+- **Last change:** 2026-12-31, Android rollout now expected to complete by end of January 2027 (was end of November 2026); available on iOS (MC1480870)
+- **More info:** [About SharePoint mobile app](https://support.microsoft.com/en-us/sharepoint/get-started-with-sharepoint/about-sharepoint-mobile-app)
+
+The SharePoint app for iOS and Android opens on a redesigned home that brings together relevant files, sites, people and news. End users browse sites, preview files in the app, read news with an unread filter and can use dark mode. Following is now called Favorites, and Save for later for news is also replaced by Favorites. No admin action is needed.
 
 ### SharePoint tools in Work IQ
 - **Status:** Preview
