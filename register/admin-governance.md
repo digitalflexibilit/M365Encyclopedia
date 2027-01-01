@@ -1,6 +1,6 @@
 # Admin and governance
 
-Last updated: 2026-12-30
+Last updated: 2027-01-01
 
 ## Current features
 
@@ -66,6 +66,13 @@ Admins will see AI value and task completion rate metrics for agents in the agen
 - **More info:** [Microsoft 365 Copilot release notes](https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes)
 
 Shows active agent users and agents for Microsoft 365 Copilot and Copilot Chat, split by licensed and unlicensed users and publisher type, with per-user, per-agent and user-agent detail. Admins use it to track agent adoption.
+
+### Annual local currency price update
+- **Status:** GA
+- **Last change:** 2027-01-01, new prices in effect for AUD, CNY, INR, NOK and NZD
+- **More info:** [November 2026 announcements - Partner Center announcements](https://learn.microsoft.com/en-us/partner-center/announcements/2026-november#annual-currency-adjustments-to-microsoft-commercial-cloud-pricing)
+
+Microsoft reviews the local currency prices of its commercial cloud services once a year, effective each January. For 2027 the changes are INR +15.7%, NZD +10%, AUD -4%, NOK -5.9% and CNY up to -8.5%. The Japanese yen keeps a separate review each April. Relevant for admins and buyers who plan budgets in these currencies.
 
 ### Attack simulation training reports and names
 - **Status:** Roadmap
@@ -243,8 +250,8 @@ Admins can edit the query string and user identity mapping rules of a Copilot co
 A usage report in the Microsoft 365 admin center shows how Copilot connectors are used in Microsoft 365 Copilot: overall connector activity, connector-powered responses over time and user-level adoption. Admins use it to monitor adoption and find usage patterns.
 
 ### Copilot Credit Capacity Pack price change
-- **Status:** Roadmap
-- **Last change:** 2026-12-16, announced; takes effect 2027-01-01
+- **Status:** GA
+- **Last change:** 2027-01-01, in effect; announced 2026-12-16
 - **More info:** [December 2026 announcements - Partner Center announcements](https://learn.microsoft.com/partner-center/announcements/2026-december)
 
 From 1 January 2027 the standard list price of a Copilot Credit Capacity Pack (25,000 Copilot Credits per tenant per month) rises from $200 to $250, Education and nonprofit discounts end for new purchases and renewals, and the CSP partner margin is removed. Copilot Credit, Agent and GitHub Pre-Purchase Plans can no longer be bought or renewed through MCA-E, direct online or CSP, and Enterprise Agreements lose built-in tiered volume discounts. Existing purchases and commitments keep their terms. Relevant for admins and buyers who plan Copilot Credit consumption.
@@ -445,6 +452,13 @@ Microsoft Purview improves detection accuracy for its 400+ built-in sensitive in
 
 Environment routing for Copilot Managed Runtime is on in every tenant and admins cannot turn it off. If a tenant has no routing rules, an Everyone rule and a default environment group are created, and makers get personal managed environments without Dataverse. If routing rules already exist, only makers in the rule security groups can build apps on Copilot Managed Runtime until admins add an Everyone rule. Admins can limit app creation in the Microsoft 365 admin center under Set up app creation spaces.
 
+### Exchange Online Admin API permissions
+- **Status:** Retiring
+- **Last change:** 2027-01-01, old permissions deprecated in government clouds; 2026-12-01, deprecated worldwide (Message Center post MC1540345)
+- **More info:** [Authentication and authorization](https://learn.microsoft.com/en-us/exchange/reference/admin-api-authentication)
+
+The permissions Exchange.ManageV2 and Exchange.ManageAsAppV2 for the Exchange Online Admin API v2.0 are being retired. Apps must use Exchange.AdminAPI.Manage for delegated access or Exchange.AdminAPI.ManageAsApp for app-only access, and an admin must grant consent to them. The API endpoints themselves are not retired.
+
 ### Expanded DLP enforcement in Edge for Business
 - **Status:** Roadmap
 - **Last change:** 2026-11-11, added to roadmap, planned for December 2026
@@ -626,6 +640,20 @@ Office Add-ins can load Office.js from officeapis.public.onecdn.static.microsoft
 - **More info:** [Overview of the Tools page in Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-tools-overview)
 
 Admins use the Tools page in the Microsoft 365 admin center to see and block plugins, skills, MCP servers and connectors, and to assign plugins and skills to users and groups for Copilot and Cowork. Before blocking an MCP server, admins can see which agents and plugins depend on it. Azure AI Gateway and LiteLLM support is in preview.
+
+### Power Apps license required to open apps
+- **Status:** Roadmap
+- **Last change:** 2027-01-01, added to this register; enforcement starts February 2027
+- **More info:** [Power Apps licensing FAQs](https://learn.microsoft.com/en-us/power-platform/admin/powerapps-licensing-faq#licensing-compliance-for-power-apps)
+
+From February 2027, users without an appropriate premium license can no longer open apps in managed environments, model-driven apps, or custom apps used outside a Dynamics 365 environment context. The license requirement is not new, but it was applied leniently. Admins can download a report of users who need a license in the Power Platform admin center, under Licensing, and can assign licenses by hand or with an auto-claim policy.
+
+### Power Apps Premium price increase
+- **Status:** GA
+- **Last change:** 2027-01-01, new prices in effect; announced 2026-09-09
+- **More info:** [New pricing for Power Apps Premium](https://www.microsoft.com/en-us/licensing/news/power-apps-premium-price-update)
+
+The list price of Power Apps Premium goes from $20 to $22 per user per month, and from $12 to $14 for the plan with a minimum of 2,000 seats. It applies to new purchases, renewals and co-terminations that start on or after 1 January 2027, and existing subscriptions keep their price until the end of the term. Other Power Apps and Power Platform products do not change.
 
 ### Power Platform Admin in Cowork
 - **Status:** Preview

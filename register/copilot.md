@@ -1,6 +1,6 @@
 # Microsoft 365 Copilot
 
-Last updated: 2026-12-29
+Last updated: 2027-01-01
 
 ## Current features
 
@@ -409,6 +409,13 @@ Researcher can add HubSpot data to its responses through the HubSpot connector. 
 - **More info:** [What's new in Copilot Cowork](https://learn.microsoft.com/en-us/copilot/cowork/whats-new)
 
 End users ask Cowork for an image in chat, and Cowork generates it and saves it to the conversation and their OneDrive output folder. It now uses ChatGPT Images 2.6. Where images are generated depends on the organization's OpenAI subprocessor setting, and no hosting option currently processes images in-country in Japan.
+
+### In-app browsing in the Copilot desktop app
+- **Status:** GA
+- **Last change:** 2027-01-01, on by default for work accounts from early to late January 2027 (Message Center post MC1560922)
+- **More info:** [Configure Microsoft Copilot policies](https://learn.microsoft.com/en-us/windows/client-management/configure-microsoft-copilot-policies)
+
+Links that end users select in Copilot chat open inside the Copilot desktop app for Windows and Mac, next to the conversation, instead of in the default browser. It was off by default for work accounts and becomes on by default in January 2027. Admins turn it off with the BrowsingEnabled policy, and can use other policies to control site access, downloads and sign-in. Browser actions by Cowork have a separate policy.
 
 ### Learning agent in Microsoft 365 Copilot
 - **Status:** Rolling out

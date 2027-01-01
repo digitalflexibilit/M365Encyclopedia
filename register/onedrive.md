@@ -1,6 +1,6 @@
 # OneDrive
 
-Last updated: 2026-12-22
+Last updated: 2027-01-01
 
 ## Current features
 
@@ -80,6 +80,13 @@ The OneDrive app for iPhone and iPad gets refreshed Home, Shared and Favorites v
 - **More info:** [Find your shared files faster: New libraries, shortcuts and mobile experiences in OneDrive](https://techcommunity.microsoft.com/blog/microsoftonedriveblog/find-your-shared-files-faster-new-libraries-shortcuts-and-mobile-experiences-in-onedrive/4579479)
 
 When users add their first shortcut to a shared folder, OneDrive can put shortcuts in a dedicated Shortcuts folder with its own color and icon. Users choose per shortcut whether it goes into that folder, the root of their OneDrive or another location.
+
+### Storage quota correction for combined licenses
+- **Status:** Roadmap
+- **Last change:** 2027-01-01, added to this register; rollout planned from early to late January 2027 (Message Center post MC1567261)
+- **More info:** [OneDrive for Business storage quota enforcement: Frequently asked questions](https://learn.microsoft.com/en-us/sharepoint/site-storage-overquota-enforcement-faq)
+
+Users with a small storage plan (2 GB to 100 GB) could wrongly get a 1 TB OneDrive when they also had a license such as Microsoft 365 Copilot, Clipchamp, Viva Amplify or Viva Connections. OneDrive will apply the quota of the storage plan instead. A OneDrive above its corrected quota becomes read-only until the user removes content or the admin assigns more storage. Admins can find users over their quota with a script linked from the FAQ.
 
 ## Retired / replaced
 

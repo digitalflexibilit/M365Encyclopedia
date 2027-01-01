@@ -1,6 +1,6 @@
 # Microsoft Teams
 
-Last updated: 2026-12-31
+Last updated: 2027-01-01
 
 ## Current features
 
@@ -62,7 +62,7 @@ For meetings where intelligent recap was on, Teams stores an AI-generated meetin
 
 ### AI-generated values in workflow fields
 - **Status:** Roadmap
-- **Last change:** 2026-12-05, added to the Microsoft 365 Roadmap, planned for January 2027
+- **Last change:** 2027-01-01, rollout planned from mid to late January 2027 (Message Center post MC1602135); 2026-12-05, added to the Microsoft 365 Roadmap, planned for January 2027
 - **More info:** [Microsoft 365 Roadmap item 582564](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582564)
 
 When building a workflow in the Workflows app in Teams, users can describe in plain language what a supported field should contain. AI fills in the value when the workflow runs, using information from earlier steps, so users do not have to pick the right dynamic content by hand.
