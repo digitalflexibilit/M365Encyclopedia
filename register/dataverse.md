@@ -1,6 +1,6 @@
 # Dataverse
 
-Last updated: 2026-12-16
+Last updated: 2027-01-02
 
 ## Current features
 
@@ -45,6 +45,13 @@ New Dataverse for Teams environments cannot be created from 15 November 2026. En
 - **More info:** [Manage data with governance policies in Dataverse](https://learn.microsoft.com/en-us/power-platform/admin/dataverse-governance-policies)
 
 Admins review Dataverse storage in the Power Platform admin center under Manage, Dataverse, and then choose bulk deletion for data with no remaining value or long-term retention for inactive data that must be kept read-only. Cleanup recommendations come from the storage advisor (preview). Long-term retention policies need a Managed Environment.
+
+### Dataverse storage validation
+- **Status:** Roadmap
+- **Last change:** 2026-12-16, phased rollout by region starts on 2027-01-13 (Message Center post MC1483519)
+- **More info:** [Dataverse capacity-based storage details](https://learn.microsoft.com/en-us/power-platform/admin/capacity-storage#storage-overage-lifecycle)
+
+Restricts tenants that use more Dataverse database, file or log storage than they are entitled to. Creating, copying, restoring, recovering and converting environments is blocked immediately; sandbox environments without pay-as-you-go become admin-only after 30 days and are disabled after 90 days. Production environments stay accessible, and tenants with Dynamics 365 Finance and Operations are excluded. Admins resolve an overage by freeing storage, adding capacity or turning on pay-as-you-go.
 
 ### Filter-based security
 - **Status:** Preview

@@ -1,6 +1,6 @@
 # Microsoft 365 Copilot
 
-Last updated: 2027-01-01
+Last updated: 2027-01-02
 
 ## Current features
 
@@ -59,6 +59,13 @@ Autopilot is a persistent, cloud-based agent in the Copilot app with its own Ent
 - **More info:** [What's new in Copilot Cowork at Ignite 2026](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/whats-new-in-copilot-cowork-at-ignite-2026/4572242)
 
 Cowork applies an organization's named brand kit, with colors, fonts and brand voice, when it builds content. It helps end users produce on-brand documents and decks without manual formatting.
+
+### Browser data sync between the Copilot desktop app and Edge
+- **Status:** Roadmap
+- **Last change:** 2026-12-18, rollout moved from December 2026 to mid-January through the end of February 2027 (Message Center post MC1562269)
+- **More info:** [Privacy FAQ for Microsoft Copilot](https://support.microsoft.com/en-us/microsoft-copilot/privacy-faq-for-microsoft-copilot)
+
+End users can choose to sync passwords, personal info, settings and browsing history between the Copilot desktop app for Windows and Mac and Microsoft Edge, for the account they are signed in with. This makes saved information available in both apps. Sync is opt-in and, in the rollout for organizations, excludes payment info. Users manage it in the Copilot app under Settings, Browsing settings, Sync and Import.
 
 ### Business Apps in Work IQ
 - **Status:** Preview

@@ -1,6 +1,6 @@
 # Admin and governance
 
-Last updated: 2027-01-01
+Last updated: 2027-01-02
 
 ## Current features
 
@@ -276,6 +276,13 @@ A Power Platform API that gives admins Copilot Credit usage from Copilot Studio 
 - **More info:** [Manage Copilot Studio costs in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/copilot/implement/usage-based-billing-manage-copilot-studio-costs)
 
 Admins manage Copilot Studio Copilot Credit spending in Copilot > Cost Management in the Microsoft 365 admin center, with resource-based policies per agent or per environment, monthly and per-agent limits, alerts and a billing method. For covered environments the policy replaces Power Platform admin center capacity allocations and linked billing plans; other environments keep their Power Platform settings. AI Builder credits are not covered.
+
+### Copilot welcome emails
+- **Status:** Roadmap
+- **Last change:** 2026-12-02, opt-out during license assignment is removed in early January 2027 (Message Center post MC1575964)
+- **More info:** [Welcome users, create organizational messages, and enable feedback for Microsoft Copilot](https://learn.microsoft.com/en-us/copilot/adopt/enable-users)
+
+Users who get a Microsoft 365 Copilot license receive up to two emails that introduce the Copilot features in their license. Admins who assign licenses in the Microsoft 365 admin center can no longer skip these emails from early January 2027. Later emails are sent only when both the organization and the user have opted in to promotional email.
 
 ### Cowork local browser use controls
 - **Status:** GA

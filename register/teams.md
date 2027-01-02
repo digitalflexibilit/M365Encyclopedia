@@ -1,6 +1,6 @@
 # Microsoft Teams
 
-Last updated: 2027-01-01
+Last updated: 2027-01-02
 
 ## Current features
 
@@ -89,11 +89,11 @@ Users can add alternative text to images they share in Teams from OneDrive and S
 In Teams mobile, typing in the search bar shows an option to ask Copilot next to the search results, and Ask Copilot on the results page turns the query into a Copilot conversation with follow-up questions.
 
 ### Audio announcement for recording and transcription
-- **Status:** Rolling out
-- **Last change:** 2026-12-16, Microsoft 365 Roadmap item 559609 rolling out, December 2026
-- **More info:** [Microsoft 365 Roadmap item 559609](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=559609)
+- **Status:** GA
+- **Last change:** 2026-12-30, listed in the Teams admin release notes; the roadmap item still shows rolling out; 2026-12-16, Microsoft 365 Roadmap item 559609 rolling out, December 2026
+- **More info:** [Audio announcements for recording and transcription](https://learn.microsoft.com/en-us/microsoftteams/manage-meeting-recording-options#audio-announcements-for-recording-and-transcription)
 
-Admins can turn on a policy that plays an audio announcement in a meeting when recording or transcription starts, for the whole tenant or specific groups. It makes sure all participants, including those not watching the screen, know the meeting is being recorded or transcribed. Available in worldwide, GCC, GCC High and DoD clouds.
+Admins can turn on a policy that plays an audio announcement in a meeting when recording or transcription starts, for the whole tenant or specific groups. It makes sure all participants, including those not watching the screen, know the meeting is being recorded or transcribed. Available in worldwide, GCC, GCC High and DoD clouds. It is off by default, with separate settings in the meeting policy and, for one-to-one VoIP calls, the calling policy. Whether a user hears it depends on that user's own policy.
 
 ### Automatic recording and transcription choices follow policy
 - **Status:** GA
@@ -146,10 +146,10 @@ Paired Teams Rooms on Android devices and Android-based touch boards can work to
 
 ### Copilot and AI controls for meetings
 - **Status:** Roadmap
-- **Last change:** 2026-12-12, general availability moved from January to February 2027, preview stays January 2027; 2026-12-10, preview moved from December 2026 to January 2027, general availability stays January 2027; 2026-12-09, on the Microsoft 365 Roadmap: preview December 2026, general availability January 2027
+- **Last change:** 2027-01-02, details from Message Center post MC1532253: preview late January to early February 2027, general availability mid to late February 2027; 2026-12-12, general availability moved from January to February 2027, preview stays January 2027; 2026-12-10, preview moved from December 2026 to January 2027, general availability stays January 2027; 2026-12-09, on the Microsoft 365 Roadmap: preview December 2026, general availability January 2027
 - **More info:** [Microsoft 365 Roadmap item 577399](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=577399)
 
-Meeting organizers get more control over who can turn on and use Copilot and other AI features in a meeting, and IT admins get a simpler policy model to govern AI in meetings and in post-meeting experiences. The aim is more predictable administration for compliance and governance scenarios.
+Meeting organizers get more control over who can turn on and use Copilot and other AI features in a meeting, and IT admins get a simpler policy model to govern AI in meetings and in post-meeting experiences. The aim is more predictable administration for compliance and governance scenarios. The Copilot meeting policy is replaced by two policies: MeetingAI for whether AI is available, and TranscriptionWithMeetingAI for whether transcription starts with it. Existing settings are converted automatically, but scripts that set the Copilot policy must be updated.
 
 ### Copilot Chat after a call in Queues
 - **Status:** Rolling out
@@ -244,14 +244,14 @@ Registration capacity for town halls and webinars grows with the event's attende
 
 ### Expanded Markdown support
 - **Status:** Roadmap
-- **Last change:** 2026-12-17, preview January 2027, general availability moved to February 2027, now also for GCC, GCC High and DoD; 2026-11-26, on the Microsoft 365 Roadmap, planned for January 2027
+- **Last change:** 2027-01-02, preview early to mid-January 2027, general availability early February to late March 2027 (Message Center post MC1562278); 2026-12-17, preview January 2027, general availability moved to February 2027, now also for GCC, GCC High and DoD; 2026-11-26, on the Microsoft 365 Roadmap, planned for January 2027
 - **More info:** [Microsoft 365 Roadmap item 576199](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=576199)
 
-The Teams compose box will accept more Markdown syntax, so users can structure and format messages while typing Markdown. Planned for Teams on Windows, Mac and web.
+The Teams compose box will accept more Markdown syntax, so users can structure and format messages while typing Markdown. Planned for Teams on Windows, Mac and web. Users can switch between Markdown and rich text and preview a message before sending.
 
 ### Explicit consent for phone (PSTN) participants
 - **Status:** Rolling out
-- **Last change:** 2026-12-05, explicit consent in one-to-one PSTN calls rolling out (item 577543, December 2026); coverage of Copilot added to the Microsoft 365 Roadmap (item 582700), planned for January 2027
+- **Last change:** 2027-01-02, coverage of Copilot planned from mid to late January 2027, until mid-February in government clouds (Message Center post MC1593027); 2026-12-05, explicit consent in one-to-one PSTN calls rolling out (item 577543, December 2026); coverage of Copilot added to the Microsoft 365 Roadmap (item 582700), planned for January 2027
 - **More info:** [Microsoft 365 Roadmap item 582700](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=582700)
 
 When an explicit consent policy applies, people who join a Teams call or meeting by phone hear a prompt and press 1 to consent and speak or 2 to decline and stay muted. This now works in one-to-one PSTN calls, and one decision will cover recording, transcription and Copilot, so participants are not asked again in the same call. Admins set it in the Teams calling and meeting policies.
@@ -530,9 +530,9 @@ AI-based detection uses the conversation context to find phishing and social eng
 Users pinch on their touchpad to zoom in on content shared in Teams calls and meetings and zoom out again for the full view. Existing zoom controls stay available.
 
 ### Policy control over who can record and transcribe
-- **Status:** Rolling out
-- **Last change:** 2026-12-18, rolling out (December 2026); 2026-11-14, added to the Microsoft 365 Roadmap
-- **More info:** [Microsoft 365 Roadmap item 579860](https://www.microsoft.com/microsoft-365/roadmap?filters=&searchterms=579860)
+- **Status:** GA
+- **Last change:** 2026-12-30, listed in the Teams admin release notes; the roadmap item still shows rolling out; 2026-12-18, rolling out (December 2026); 2026-11-14, added to the Microsoft 365 Roadmap
+- **More info:** [Release notes for Microsoft Teams admin features](https://learn.microsoft.com/en-us/officeupdates/teams-admin)
 
 Admins use meeting policies to decide who can start recording and transcription: only organizers and co-organizers, or presenters as well. They can also decide whether organizers may change these settings or whether the policy enforces them.
 
